@@ -1,0 +1,14 @@
+# Guida di sopravvivenza
+
+Web app installabile che funziona anche senza internet: allerte e alluvioni a Genova, frane, acqua potabile, fuoco, kit di emergenza, piano di famiglia, torcia SOS e GPS.
+
+**Sito:** https://icetrouble-sketch.github.io/guida-sopravvivenza/
+
+## File
+- `index.html` — tutta l'app (testi, disegni, strumenti)
+- `sw.js` — salva l'app sul telefono per l'uso offline. **A ogni aggiornamento cambia `VERSIONE`.**
+- `manifest.webmanifest`, `icon-192.png`, `icon-512.png` — installazione sul telefono
+- `fonts/` — caratteri Barlow (SIL Open Font License)
+- `aggiungi-icone.py` — inserisce in `index.html` le icone Tabler e Healthicons (MIT) usate
+
+I dati personali (kit, piano di famiglia) restano solo sul telefono di chi usa l'app.

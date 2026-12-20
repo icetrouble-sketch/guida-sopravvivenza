@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guida di sopravvivenza</title>
+<meta name="description" content="Guida di sopravvivenza e sicurezza che funziona anche senza internet: allerte meteo e alluvioni a Genova, frane, acqua potabile, fuoco, kit di emergenza, piano di famiglia, torcia SOS e GPS.">
+<meta name="theme-color" content="#123a55">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sopravvivenza">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#f3f0e8,#0f1417);--card:light-dark(#ffffff,#18212a);--ink:light-dark(#15191c,#eaeef0);--mute:light-dark(#56616b,#9ba8b2);--line:light-dark(#dcd6ca,#2b3741);--acc:#ff6a13;--acc2:light-dark(#b84300,#ff8a45);--ok:light-dark(#1f7a45,#4cc27d);--bad:light-dark(#c4261b,#ff6b5e);--sea:#123a55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-weight:700;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(36px,8vw,52px)}h2{font-size:clamp(30px,6vw,40px)}h3{font-size:24px;margin-top:1.3em}
+a{color:var(--acc2)}button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);padding:8px 14px;cursor:pointer;font-weight:600}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ic{width:1.2em;height:1.2em;vertical-align:-.22em;flex:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.page{display:none;padding-bottom:60px}.page.on{display:block}
+ul.steps{padding-left:1.2em}ul.steps li{margin:.4em 0}
+.note{border-left:5px solid var(--acc);background:var(--card);padding:12px 14px;border-radius:0 10px 10px 0;margin:14px 0}
+.note.bad{border-color:var(--bad)}
+.small{font-size:14px;color:var(--mute)}
+figure{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}figure svg{width:100%;height:auto;display:block}figcaption{font-size:14.5px;color:var(--mute);margin-top:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!--ICONS--><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="h-bacteria" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M20.953 10.462A7.4 7.4 0 0 0 16 8.022V5h-2v3.137a7.44 7.44 0 0 0-4.944 3.473L6.5 10.134l-1 1.732l2.763 1.596A7.4 7.4 0 0 0 8 15.429c0 2.015.243 3.973.7 5.847l-2.959.793l.518 1.932l2.995-.803a24.5 24.5 0 0 0 3.801 7.161l-2.762 2.762l1.414 1.415l2.633-2.634a24.7 24.7 0 0 0 5.313 4.432l-1.52 2.63l1.733 1l1.528-2.647A24.4 24.4 0 0 0 30 39.867V43h2v-3.007q.285.007.571.007a7.41 7.41 0 0 0 5.714-2.68l2.68 1.546l1-1.732l-2.619-1.511c.42-.931.654-1.964.654-3.052a7.43 7.43 0 0 0-3.67-6.409l1.536-2.662l-1.732-1l-1.667 2.887a7.4 7.4 0 0 0-1.896-.244a9.67 9.67 0 0 1-6.125-2.175l2.261-2.26l-1.414-1.415l-2.261 2.261a9.67 9.67 0 0 1-2.175-6.125a7.4 7.4 0 0 0-.762-3.281l2.44-2.44l-1.414-1.415zM15 15a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-3 1a3 3 0 1 1 6 0a3 3 0 0 1-6 0m12 13a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-3 1a3 3 0 1 1 6 0a3 3 0 0 1-6 0m-4-4a2 2 0 1 0 0-4a2 2 0 0 0 0 4m17 6a2 2 0 1 1-4 0a2 2 0 0 1 4 0" clip-rule="evenodd"/></symbol><symbol id="h-stomach" viewBox="0 0 48 48"><g fill="currentColor"><path d="M30.48 10.133h-1.638c-.713 0-1.397.278-1.898.771c-1.112 1.095-2.955 1.013-3.96-.176l-.376-.445a3.06 3.06 0 0 1-.727-1.96L21.875 7h-4.784v2.002c0 1.664.452 3.3 1.31 4.74l.053.09a9 9 0 0 0 2.078 2.39l2.358 1.901c1.877 1.514 2.44 4.08 1.36 6.205a5.23 5.23 0 0 1-3.241 2.646l-.536.153a6.8 6.8 0 0 1-2.452.23c-2.962-.266-5.776 1.393-6.875 4.078l-.535 1.306A8.2 8.2 0 0 0 10 35.842V41h4.773v-5.427c0-.86.337-1.687.944-2.314a3.55 3.55 0 0 1 4.106-.7l2.019.994c.91.448 1.917.682 2.938.682h3.416c1.402 0 2.791-.26 4.093-.764a10.96 10.96 0 0 0 5.4-4.482l.62-1.012A11.44 11.44 0 0 0 40 22c0-1.96-.507-3.889-1.474-5.608l-.984-1.749a8.75 8.75 0 0 0-2.55-2.83l-.617-.44a6.7 6.7 0 0 0-3.895-1.24"/><path fill-rule="evenodd" d="M16.076 6h6.833c.006 1.136-.303 2.7.494 3.643c1.748 2.07 4.656-.515 7.065-.515c4.33 0 7.006 3.353 8.929 6.774c2.195 3.903 2.102 8.784-.235 12.604c-1.6 2.616-3.577 4.768-6.514 5.907c-4.353 1.688-9.213 1.052-13.271-.946c-1.549-.762-3.55.318-3.55 2.087V42H9v-6.178a9.2 9.2 0 0 1 .687-3.484c2.143-5.24 5.636-4.814 10.511-6.205c3.178-.906 5.069-4.763 2.047-7.2c-1.74-1.403-3.554-2.693-4.718-4.649c-1.544-2.593-1.451-5.387-1.451-8.284" clip-rule="evenodd"/></g></symbol><symbol id="h-virus" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M14.832 13.419A13.94 13.94 0 0 1 23 10.035V12a1 1 0 0 0 2 0v-1.965a13.94 13.94 0 0 1 8.167 3.383l-1.39 1.39a1 1 0 0 0 1.415 1.414l1.39-1.39A13.94 13.94 0 0 1 37.964 23H36a1 1 0 0 0 0 2h1.965a13.94 13.94 0 0 1-3.384 8.167l-1.389-1.389a1 1 0 0 0-1.414 1.414l1.389 1.39A13.94 13.94 0 0 1 25 37.964V36a1 1 0 1 0-2 0v1.965a13.94 13.94 0 0 1-8.167-3.383l1.389-1.39a1 1 0 0 0-1.415-1.413l-1.389 1.388A13.94 13.94 0 0 1 10.035 25H12a1 1 0 1 0 0-2h-1.965a13.94 13.94 0 0 1 3.383-8.167l1.39 1.39a1 1 0 0 0 1.414-1.415zM20 25a2 2 0 1 1 0 4a2 2 0 0 1 0-4m5-6a2 2 0 1 0-4 0a2 2 0 0 0 4 0m4 5a2 2 0 1 1 0 4a2 2 0 0 1 0-4M21 5a1 1 0 0 1 1-1h4a1 1 0 0 1 0 2h-1v2a1 1 0 0 1-2 0V6h-1a1 1 0 0 1-1-1m3 34a1 1 0 0 1 1 1v2h1a1 1 0 0 1 0 2h-4a1 1 0 1 1 0-2h1v-2a1 1 0 0 1 1-1m-11.314.557a1 1 0 0 1-1.414 0l-2.829-2.829a1 1 0 1 1 1.415-1.414l.707.707l1.414-1.414a1 1 0 1 1 1.414 1.414l-1.414 1.414l.707.707a1 1 0 0 1 0 1.415m21.92-26.163a1 1 0 0 1 0-1.414l1.415-1.415l-.708-.707a1 1 0 0 1 1.415-1.414l2.828 2.828a1 1 0 0 1-1.414 1.415l-.707-.707l-1.414 1.414a1 1 0 0 1-1.415 0M5 27a1 1 0 0 1-1-1v-4a1 1 0 1 1 2 0v1h2a1 1 0 1 1 0 2H6v1a1 1 0 0 1-1 1m34-3a1 1 0 0 1 1-1h2v-1a1 1 0 1 1 2 0v4a1 1 0 0 1-2 0v-1h-2a1 1 0 0 1-1-1M8.443 12.687a1 1 0 0 1 0-1.415l2.829-2.828a1 1 0 1 1 1.414 1.414l-.707.707l1.414 1.415a1 1 0 0 1-1.414 1.414l-1.414-1.415l-.707.708a1 1 0 0 1-1.415 0m26.163 21.92a1 1 0 0 1 1.415 0l1.414 1.414l.707-.707a1 1 0 0 1 1.414 1.414l-2.828 2.829a1 1 0 0 1-1.415-1.415l.708-.707l-1.415-1.414a1 1 0 0 1 0-1.414" clip-rule="evenodd"/></symbol><symbol id="t-arrow-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12l6 6m-6-6l6-6"/></symbol><symbol id="t-backpack" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 18v-6a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v6a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3m5-12V5a2 2 0 1 1 4 0v1"/><path d="M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4m-4-11h2"/></g></symbol><symbol id="t-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0M3 6v13m9-13v13m9-13v13"/></symbol><symbol id="t-bottle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 5h4V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1z"/><path d="M14 3.5c0 1.626.507 3.212 1.45 4.537l.05.07a8.1 8.1 0 0 1 1.5 4.694V19a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-6.2c0-1.682.524-3.322 1.5-4.693l.05-.07A7.82 7.82 0 0 0 10 3.5"/><path d="M7 14.803A2.4 2.4 0 0 0 8 14a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 1-.805"/></g></symbol><symbol id="t-bucket-droplet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m5 16l1.465 1.638a2 2 0 1 1-3.015.099zm8.737-6.263c2.299-2.3 3.23-5.095 2.081-6.245s-3.945-.217-6.244 2.082s-3.231 5.095-2.082 6.244s3.946.218 6.245-2.081"/><path d="M7.492 11.818c.362.362.768.676 1.208.934l6.895 4.047c1.078.557 2.255-.075 3.692-1.512s2.07-2.614 1.512-3.692q-.557-1.077-4.047-6.895a6 6 0 0 0-.934-1.208"/></g></symbol><symbol id="t-campfire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m4 21l16-4m0 4L4 17m8-2a4 4 0 0 0 4-4c0-3-2-3-2-8c-4 2-6 5-6 8a4 4 0 0 0 4 4"/></symbol><symbol id="t-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="m9 12l2 2l4-4"/></g></symbol><symbol id="t-cloud-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.58 5.548q.361-.166.752-.286c1.88-.572 3.956-.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 .957-.383 1.824-1.003 2.454M18 18.004H6.657C4.085 18 2 15.993 2 13.517s2.085-4.482 4.657-4.482c.13-.582.37-1.128.7-1.62M3 3l18 18"/></symbol><symbol id="t-device-mobile" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zm5-1h2m-1 13v.01"/></symbol><symbol id="t-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 11l5 5l5-5m-5-7v12"/></symbol><symbol id="t-droplet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0s3.262-5.708 1.566-8.546l-4.89-7.26c-.42-.625-1.287-.803-1.936-.397a1.4 1.4 0 0 0-.41.397l-4.893 7.26C4.24 13.715 4.9 17.318 7.502 19.423"/></symbol><symbol id="t-filter" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h16v2.172a2 2 0 0 1-.586 1.414L15 12v7l-6 2v-8.5L4.52 7.572A2 2 0 0 1 4 6.227z"/></symbol><symbol id="t-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10.941c2.333-3.308.167-7.823-1-8.941c0 3.395-2.235 5.299-3.667 6.706C5.903 10.114 5 12 5 14.294C5 17.998 8.134 21 12 21s7-3.002 7-6.706c0-1.712-1.232-4.403-2.333-5.588c-2.084 3.353-3.257 3.353-4.667 2.235"/></symbol><symbol id="t-flood" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m3 10l9-7l9 7M6 7.75V12m12 0V7.75m-15 13A2.4 2.4 0 0 0 4 21a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1-.25m-18-4A2.4 2.4 0 0 0 4 17a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1-.25"/></symbol><symbol id="t-map-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0-6 0"/><path d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0"/></g></symbol><symbol id="t-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z"/></symbol><symbol id="t-mountain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 20h18L14.079 5.388a2.3 2.3 0 0 0-4.158 0z"/><path d="m7.5 11l2 2.5L12 11l2 3l2.5-2"/></g></symbol><symbol id="t-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol><symbol id="t-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0m18 11l-6-6"/></symbol><symbol id="t-sos" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a2 2 0 0 1 2 2v4a2 2 0 1 1-4 0v-4a2 2 0 0 1 2-2m5 7c.345.6 1.258 1 2 1a2 2 0 1 0 0-4a2 2 0 1 1 0-4c.746 0 1.656.394 2 1M3 15c.345.6 1.258 1 2 1a2 2 0 1 0 0-4a2 2 0 1 1 0-4c.746 0 1.656.394 2 1"/></symbol><symbol id="t-sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0m-5 0h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7l-.7.7m0 11.4l.7.7m-12.1-.7l-.7.7"/></symbol><symbol id="t-users-group" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1M15 5a2 2 0 1 0 4 0a2 2 0 0 0-4 0m2 5h2a2 2 0 0 1 2 2v1M5 5a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h2"/></symbol><symbol id="t-wifi-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01m-2.838-2.828a4 4 0 0 1 5.656 0m-8.485-2.829a7.96 7.96 0 0 1 3.864-2.14m4.163.155a8 8 0 0 1 3.287 2M3.515 9.515A12 12 0 0 1 7.059 7.06m3.101-.92a12 12 0 0 1 10.325 3.374M3 3l18 18"/></symbol></svg><!--/ICONS-->
+
+<style>
+header.top{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff;padding-top:env(safe-area-inset-top)}
+header.top .wrap{display:flex;align-items:center;gap:8px;height:60px}
+header.top .brand{font:700 23px "Barlow Condensed",sans-serif;text-decoration:none;color:#fff;flex:1;display:flex;align-items:center;gap:8px}
+header.top .brand .ic{width:30px;height:30px;color:var(--acc)}
+header.top button{background:transparent;color:#fff;border-color:#ffffff55;padding:8px 10px}
+.b112{background:#d62d20;color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;font-weight:700}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-sos"/></svg>Sopravvivenza</a>
+  <button id="themeBtn" aria-label="Cambia tema chiaro o scuro"><svg class="ic" aria-hidden="true"><use href="#t-moon"/></svg></button>
+  <a class="b112" href="tel:112"><svg class="ic" aria-hidden="true"><use href="#t-phone"/></svg>112</a>
+</div></header>
+
+<!-- ================= HOME ================= -->
+<style>
+.hero{background:var(--sea);color:#fff;padding:18px 0 26px}
+.hero p{margin:.2em 0 1em;font-size:17px;opacity:.95;max-width:60ch}
+.zone{display:inline-flex;align-items:center;gap:6px;background:#ffffff1f;border-radius:20px;padding:5px 12px;font-weight:600;margin-bottom:12px}
+.searchbox{position:relative}.searchbox .ic{position:absolute;left:14px;top:15px;color:#56616b}
+.search{width:100%;min-height:52px;border-radius:12px;border:0;padding:0 14px 0 44px;background:#fff;color:#15191c}
+.status{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:6px 12px;font-size:14.5px;font-weight:600;background:#ffffff1f;color:#fff;border:0;min-height:36px}
+.pill.ok{background:#1f7a45}
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0 24px}
+.now a{display:flex;flex-direction:column;gap:4px;min-height:96px;border-radius:14px;padding:12px;text-decoration:none;color:#fff;font:700 21px/1.05 "Barlow Condensed",sans-serif}
+.now a .ic{width:28px;height:28px}
+.now a small{font:500 13px Barlow,sans-serif;opacity:.92}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.tile{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;color:var(--ink)}
+.tile .bubble{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.tile .bubble .ic{width:28px;height:28px}
+.tile b{display:block;font:700 23px/1.05 "Barlow Condensed",sans-serif;margin-bottom:3px}
+.tile span{color:var(--mute);font-size:14.5px;line-height:1.35;display:block}
+.soon{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.soon li{border:1px dashed var(--line);border-radius:20px;padding:5px 12px;font-size:14px;color:var(--mute)}
+#results a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+#results a b{color:var(--acc2)}
+#installBox{display:none}
+</style>
+<section class="page" id="home">
+  <div class="hero"><div class="wrap">
+    <span class="zone"><svg class="ic" aria-hidden="true"><use href="#t-map-pin"/></svg>Zona: Genova · Sestri Ponente</span>
+    <h1>Pronto prima che serva.</h1>
+    <p>Allerte e alluvioni a Genova, acqua sicura, fuoco, kit e piano di famiglia. Una volta aperta, funziona anche senza internet.</p>
+    <div class="searchbox"><svg class="ic" aria-hidden="true"><use href="#t-search"/></svg><input class="search" id="q" type="search" placeholder="Cerca: acqua, frana, candeggina…" aria-label="Cerca nella guida"></div>
+    <div class="status">
+      <span class="pill" id="offPill"><svg class="ic" aria-hidden="true"><use href="#t-cloud-off"/></svg>Preparo l'uso offline…</span>
+      <button class="pill" id="installBtn" hidden><svg class="ic" aria-hidden="true"><use href="#t-download"/></svg>Installa sul telefono</button>
+      <a class="pill" href="#installa" style="text-decoration:none"><svg class="ic" aria-hidden="true"><use href="#t-device-mobile"/></svg>Come si installa</a>
+    </div>
+  </div></div>
+
+  <div class="wrap">
+    <div id="results" hidden></div>
+    <div class="now">
+      <a href="tel:112" style="background:#d62d20"><svg class="ic" aria-hidden="true"><use href="#t-phone"/></svg>Chiama 112<small>Tutte le emergenze</small></a>
+      <a href="#sos" style="background:#c4510f"><svg class="ic" aria-hidden="true"><use href="#t-sos"/></svg>Torcia e SOS<small>Luce e suono Morse</small></a>
+      <a href="#gps" style="background:#1d5f8a"><svg class="ic" aria-hidden="true"><use href="#t-map-pin"/></svg>Dove sono<small>Coordinate GPS</small></a>
+    </div>
+
+    <h2>Genova e Sestri Ponente</h2>
+    <div class="grid">
+      <a class="tile" href="#allerta"><span class="bubble" style="background:#d97a00"><svg class="ic" aria-hidden="true"><use href="#t-flood"/></svg></span><div><b>Allerta meteo e alluvioni</b><span>Colori, avvisi, cosa fare prima, durante e dopo</span></div></a>
+      <a class="tile" href="#frane"><span class="bubble" style="background:#8a5a2b"><svg class="ic" aria-hidden="true"><use href="#t-mountain"/></svg></span><div><b>Frane</b><span>Segnali da notare e come mettersi al sicuro</span></div></a>
+    </div>
+
+    <h2 style="margin-top:28px">Sopravvivenza</h2>
+    <div class="grid">
+      <a class="tile" href="#acqua"><span class="bubble" style="background:#1f78c1"><svg class="ic" aria-hidden="true"><use href="#t-droplet"/></svg></span><div><b>Acqua potabile</b><span>Perché l'acqua limpida inganna e come renderla sicura</span></div></a>
+      <a class="tile" href="#fuoco"><span class="bubble" style="background:#d9530f"><svg class="ic" aria-hidden="true"><use href="#t-campfire"/></svg></span><div><b>Accendere un fuoco</b><span>Posto, materiali, strutture e spegnimento</span></div></a>
+    </div>
+
+    <h2 style="margin-top:28px">Prepararsi</h2>
+    <div class="grid">
+      <a class="tile" href="#kit"><span class="bubble" style="background:#1f7a45"><svg class="ic" aria-hidden="true"><use href="#t-backpack"/></svg></span><div><b>Kit di emergenza</b><span>Checklist con scadenze e profili per bambini, anziani, farmaci, animali</span></div></a>
+      <a class="tile" href="#piano"><span class="bubble" style="background:#6a4fb3"><svg class="ic" aria-hidden="true"><use href="#t-users-group"/></svg></span><div><b>Piano di famiglia</b><span>Punti di ritrovo, contatti, chi fa cosa</span></div></a>
+      <a class="tile" href="#fonti"><span class="bubble" style="background:#56616b"><svg class="ic" aria-hidden="true"><use href="#t-book"/></svg></span><div><b>Fonti e versione</b><span>Da dove vengono le informazioni</span></div></a>
+    </div>
+
+    <h3>In arrivo</h3>
+    <ul class="soon"><li>Terremoto</li><li>Incendi boschivi</li><li>Mareggiate</li><li>Incidenti industriali</li><li>Blackout</li><li>Pandemie</li><li>Primo soccorso</li><li>Piante commestibili</li><li>Orientamento</li><li>Riparo</li><li>Pacchetti per l'estero</li></ul>
+  </div>
+</section>
+
+<!-- ================= INSTALLA ================= -->
+<section class="page" id="installa"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Installare l'app sul telefono</h2>
+  <p>Una volta installata, l'app si apre dall'icona come le altre e funziona anche senza internet. Quando c'è la rete si aggiorna da sola.</p>
+  <h3>Android (Chrome)</h3>
+  <ul class="steps"><li>Se in alto compare <strong>Installa sul telefono</strong>, premilo.</li><li>Altrimenti: menu con i tre puntini in alto a destra, poi <strong>Aggiungi a schermata Home</strong> o <strong>Installa app</strong>.</li></ul>
+  <h3>iPhone (Safari)</h3>
+  <ul class="steps"><li>Apri questa pagina con <strong>Safari</strong>.</li><li>Premi il tasto Condividi (il quadrato con la freccia in su).</li><li>Scegli <strong>Aggiungi alla schermata Home</strong>.</li></ul>
+  <div class="note"><strong>Prova subito:</strong> dopo l'installazione metti il telefono in modalità aereo e apri l'app. Se si apre, sei pronto.</div>
+</div></section>
+
+<!-- ================= ALLERTA ================= -->
+<style>
+.back{display:inline-flex;align-items:center;gap:4px;margin:16px 0 10px;text-decoration:none;font-weight:600;min-height:44px}
+.lv{display:grid;grid-template-columns:110px minmax(0,1fr);border-radius:12px;overflow:hidden;margin:6px 0;border:1px solid var(--line);background:var(--card)}
+.lv b{display:grid;place-items:center;font:700 20px "Barlow Condensed",sans-serif;color:#15191c}
+.lv div{padding:10px 12px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 16px 10px}
+.box h3{margin-top:.8em}
+</style>
+<section class="page" id="allerta"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Allerta meteo e alluvioni</h2>
+  <p>A Genova l'allerta serve a <strong>prepararsi prima</strong>: quando la Regione la dichiara, tutti devono seguire le norme di autoprotezione qui sotto.</p>
+
+  <h3>I colori dell'allerta</h3>
+  <div class="lv"><b style="background:#5cb85c">Verde</b><div>Nessun fenomeno significativo previsto.</div></div>
+  <div class="lv"><b style="background:#f2c500">Gialla</b><div>Fenomeni significativi.</div></div>
+  <div class="lv"><b style="background:#ff7a00">Arancione</b><div>Fenomeni intensi: danni moderati, diffusi sul territorio.</div></div>
+  <div class="lv"><b style="background:#d62d20;color:#fff">Rossa</b><div>Fenomeni molto intensi: danni gravi, estesi sul territorio.</div></div>
+  <p class="small">Per i soli temporali forti esistono solo gialla e arancione. Vento, mare e caldo hanno invece un <strong>avviso</strong>, che non è un'allerta.</p>
+
+  <figure>
+    <svg viewBox="0 0 420 250" role="img" aria-label="Sezione di un palazzo: la strada e il piano interrato sono pieni d'acqua; il piano interrato è barrato con una X rossa; una freccia arancione indica di salire ai piani alti usando le scale e non l'ascensore">
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor">
+        <!-- palazzo -->
+        <rect x="120" y="20" width="170" height="200" fill="none" stroke="currentColor" stroke-width="3"/>
+        <line x1="120" y1="80" x2="290" y2="80" stroke="currentColor" stroke-width="2"/>
+        <line x1="120" y1="140" x2="290" y2="140" stroke="currentColor" stroke-width="2"/>
+        <line x1="120" y1="180" x2="290" y2="180" stroke="currentColor" stroke-width="3"/>
+        <!-- acqua: strada e interrato -->
+        <rect x="0" y="162" width="120" height="58" fill="#3d8fd1" opacity=".55"/>
+        <rect x="290" y="162" width="130" height="58" fill="#3d8fd1" opacity=".55"/>
+        <rect x="121.5" y="181.5" width="167" height="37" fill="#3d8fd1" opacity=".75"/>
+        <line x1="0" y1="180" x2="120" y2="180" stroke="currentColor" stroke-width="3"/><line x1="290" y1="180" x2="420" y2="180" stroke="currentColor" stroke-width="3"/>
+        <path d="M185 188 L225 212 M225 188 L185 212" stroke="#d62d20" stroke-width="6" stroke-linecap="round"/>
+        <!-- scale -->
+        <path d="M140 178 l12 0 0 -12 12 0 0 -12 12 0 0 -12 12 0" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <!-- ascensore barrato -->
+        <rect x="245" y="92" width="30" height="40" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M253 104 l7 -7 7 7 M253 120 l7 7 7 -7" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M238 86 L282 138" stroke="#d62d20" stroke-width="5" stroke-linecap="round"/>
+        <!-- freccia -->
+        <path d="M170 150 L170 40" stroke="#ff6a13" stroke-width="8" stroke-linecap="round"/><path d="M152 60 L170 36 L188 60" fill="none" stroke="#ff6a13" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- etichette -->
+        <text x="300" y="54">Piani alti: qui</text>
+        <text x="300" y="112" fill="#d62d20" font-weight="600">No ascensore</text>
+        <text x="300" y="238">Strada allagata</text>
+        <text x="122" y="238" font-weight="600" fill="#d62d20">Interrato: mai</text>
+        <text x="6" y="150">Strada</text>
+      </g>
+    </svg>
+    <figcaption>Con l'acqua in strada si sale, non si scende: niente cantine, garage o seminterrati, e niente ascensore.</figcaption>
+  </figure>
+
+  <h3>Come sapere se c'è un'allerta</h3>
+  <ul class="steps">
+    <li>Canale Telegram <strong>@GenovaAlert</strong> del Comune e bot <strong>@ProtCivComuneGe_BOT</strong>.</li>
+    <li>SMS del Comune per allerta arancione e rossa: ti iscrivi dal Fascicolo del Cittadino.</li>
+    <li>Sito di Regione Liguria e ARPAL: <strong>allertaliguria.gov.it</strong>.</li>
+    <li>Numero verde Protezione Civile del Comune: <strong>800 177 797</strong>, attivo durante le allerte arancioni e rosse e nelle emergenze gravi.</li>
+    <li>Vicino ad alcuni rivi ci sono <strong>sirene</strong>: se le senti, mettiti al sicuro e informati.</li>
+  </ul>
+
+  <div class="cols">
+    <div class="box"><h3>Prima dell'allerta</h3><ul class="steps">
+      <li>Proteggi i locali al piano strada con paratie o sacchi di sabbia.</li>
+      <li>Chiudi le porte di cantine, garage e seminterrati.</li>
+      <li>Sposta auto e moto in una zona alta che non si allaga.</li>
+      <li>Tieni pronti in casa copie dei documenti, cassetta di pronto soccorso, torcia e radio a pile, e fai sapere a tutti dove sono.</li>
+    </ul></div>
+    <div class="box"><h3>Durante l'allerta</h3><ul class="steps">
+      <li>Non dormire e non stare nei piani seminterrati.</li>
+      <li>Se devi spostarti, controlla il percorso, evita le zone che si allagano e usa i mezzi pubblici.</li>
+      <li>Condividi solo notizie da fonti ufficiali.</li>
+    </ul></div>
+    <div class="box"><h3>Alluvione: se sei al chiuso</h3><ul class="steps">
+      <li>Non scendere in cantine, seminterrati o garage, nemmeno per l'auto.</li>
+      <li>Dal piano terra sali ai piani alti, senza ascensore.</li>
+      <li>Aiuta anziani e persone con disabilità.</li>
+      <li>Chiudi il gas e stacca la corrente, senza toccare apparecchi con mani o piedi bagnati.</li>
+      <li>Non bere l'acqua del rubinetto.</li>
+      <li>Usa poco il cellulare: le linee libere aiutano i soccorsi.</li>
+    </ul></div>
+    <div class="box"><h3>Alluvione: se sei all'aperto</h3><ul class="steps">
+      <li>Allontanati dall'acqua e vai nel punto alto più vicino, lontano da pendii e scarpate.</li>
+      <li>Attento a buche e tombini aperti, che l'acqua nasconde.</li>
+      <li>Non usare l'auto.</li>
+      <li>Evita sottopassi, argini e ponti.</li>
+    </ul></div>
+  </div>
+
+  <h3>Dopo l'alluvione</h3>
+  <ul class="steps">
+    <li>Rientra in casa o inizia a spalare solo quando le autorità lo dicono.</li>
+    <li>Non camminare in strade allagate: dove l'acqua si è ritirata il terreno può cedere.</li>
+    <li>Riattiva gas e corrente solo se è sicuro; se serve, chiama un tecnico.</li>
+    <li>Prima di usarli, controlla che fognature, fosse biologiche e pozzi non siano danneggiati.</li>
+    <li>Non bere l'acqua del rubinetto finché un avviso non lo permette, e butta il cibo che è stato a contatto con l'acqua dell'alluvione.</li>
+  </ul>
+
+  <div class="note"><strong>Sestri Ponente.</strong> Durante le allerte arancioni del 2026 il Comune ha chiuso gli ascensori del sottopasso della stazione (via Puccini): tieni pronto un altro percorso.</div>
+
+  <h3>Numeri utili</h3>
+  <ul class="steps">
+    <li><strong>112</strong>: numero unico per tutte le emergenze.</li>
+    <li><strong>010 5570</strong>: Polizia Locale di Genova, centrale operativa.</li>
+    <li><strong>800 177 797</strong>: Protezione Civile del Comune, durante le allerte arancioni e rosse.</li>
+  </ul>
+  <p class="small">Fonte: Comune di Genova, norme comportamentali di autoprotezione (ordinanza 308/2017 e aggiornamenti) e materiali informativi 2025-2026.</p>
+</div></section>
+
+<!-- ================= FRANE ================= -->
+<section class="page" id="frane"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Frane</h2>
+  <figure>
+    <svg viewBox="0 0 420 220" role="img" aria-label="Vista dall'alto di un pendio: la frana scende dritta verso valle; la persona deve spostarsi di lato rispetto alla frana e verso l'alto, non correre verso valle davanti alla frana">
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor">
+        <text x="210" y="16" text-anchor="middle" font-weight="600">MONTE</text>
+        <text x="210" y="214" text-anchor="middle" font-weight="600">VALLE</text>
+        <rect x="20" y="24" width="380" height="172" rx="10" fill="#7a9a5a" opacity=".35"/>
+        <!-- frana: lingua che scende -->
+        <path d="M180 30 C170 70 165 110 160 190 L260 190 C255 110 250 70 240 30Z" fill="#8a5a2b"/>
+        <g fill="#5b3a1a"><circle cx="195" cy="80" r="6"/><circle cx="225" cy="120" r="7"/><circle cx="200" cy="160" r="6"/><circle cx="235" cy="170" r="5"/></g>
+        <path d="M210 40 L210 180" stroke="#fff" stroke-width="3" stroke-dasharray="6 6" opacity=".8"/>
+        <path d="M200 168 L210 182 L220 168" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+        <!-- persona -->
+        <circle cx="300" cy="140" r="10" fill="#ff6a13"/>
+        <!-- giusto: di lato e in alto -->
+        <path d="M312 132 L360 80" stroke="#1f9a55" stroke-width="6" stroke-linecap="round"/><path d="M342 80 L362 78 L360 98" fill="none" stroke="#1f9a55" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="330" y="66" fill="#1f9a55" font-weight="700">SÌ</text>
+        <!-- sbagliato: verso valle -->
+        <path d="M300 154 L300 186" stroke="#d62d20" stroke-width="6" stroke-linecap="round"/><path d="M290 176 L300 188 L310 176" fill="none" stroke="#d62d20" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="314" y="186" fill="#d62d20" font-weight="700">NO</text>
+      </g>
+    </svg>
+    <figcaption>Vista dall'alto. La frana scende verso valle: spostati di lato e verso l'alto, mai giù davanti alla frana.</figcaption>
+  </figure>
+  <h3>Sempre</h3>
+  <ul class="steps">
+    <li>Scopri se la tua zona è a rischio frana (Geoportale del Comune di Genova).</li>
+    <li>Rispetta cartelli, transenne e divieti.</li>
+    <li>Osserva il terreno: piccoli movimenti, crepe, muri che si inclinano o si spostano.</li>
+    <li>Durante le piogge forti stai lontano dai torrenti e dai loro solchi.</li>
+  </ul>
+  <div class="cols">
+    <div class="box"><h3>Durante, all'aperto</h3><ul class="steps">
+      <li>Allontanati in fretta verso un punto più alto e stabile.</li>
+      <li>Se non puoi scappare, rannicchiati e proteggi la testa.</li>
+      <li>Guarda la frana per schivare i sassi che rimbalzano.</li>
+      <li>Non fermarti sotto pali o tralicci e non avvicinarti al bordo.</li>
+      <li>Se sei in strada, avvisa gli automobilisti e chiama il 112.</li>
+    </ul></div>
+    <div class="box"><h3>Durante, al chiuso</h3><ul class="steps">
+      <li>Riparati sotto un tavolo robusto, sotto un architrave o vicino a un muro portante.</li>
+      <li>Stai lontano da finestre, porte a vetri e armadi.</li>
+    </ul></div>
+  </div>
+  <h3>Dopo</h3>
+  <ul class="steps">
+    <li>Non entrare nell'area della frana: possono esserci altri movimenti.</li>
+    <li>Se vedi feriti o persone intrappolate, segnalali ai soccorritori.</li>
+    <li>Aiuta chi è in difficoltà, soprattutto bambini, anziani e persone con disabilità.</li>
+    <li>Segnala linee elettriche, tubi del gas o dell'acqua, strade e ferrovie danneggiati.</li>
+    <li>Se senti odore di gas, non entrare nel palazzo, chiudi l'interruttore generale esterno se c'è e chiama il 112.</li>
+  </ul>
+  <p class="small">Fonte: Comune di Genova, norme comportamentali di autoprotezione.</p>
+</div></section>
+
+<!-- ================= ACQUA ================= -->
+<style>
+.myth{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.myth>.ic{width:40px;height:40px;color:var(--bad)}
+.myth p{margin:.2em 0 0}.myth b{font-size:17px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0;counter-reset:s}
+.flow div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center;font-size:14.5px;line-height:1.3}
+.flow .ic{width:40px;height:40px;color:#1f78c1;display:block;margin:0 auto 6px}
+.flow b{display:block;font:700 19px "Barlow Condensed",sans-serif}
+@media(max-width:520px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ladder{margin:12px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.ladder div{display:grid;grid-template-columns:12px minmax(0,1fr);background:var(--card);border-bottom:1px solid var(--line)}
+.ladder div:last-child{border-bottom:0}
+.ladder i{display:block}
+.ladder p{margin:0;padding:10px 12px}
+.eff{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
+.eff th,.eff td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:center}
+.eff th:first-child,.eff td:first-child{text-align:left;padding-left:10px}
+.eff th{font-size:13px;color:var(--mute)}
+.y{color:var(--ok);font-weight:700}.n{color:var(--bad);font-weight:700}.m{color:var(--acc2);font-weight:700}
+.drops{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+.drops th,.drops td{padding:10px;border-bottom:1px solid var(--line);text-align:left}
+.drops th{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+</style>
+<section class="page" id="acqua"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Acqua potabile</h2>
+  <p><strong>A occhio non si può capire se l'acqua è potabile.</strong> L'acqua limpida, fresca e senza odore può contenere batteri, virus e parasiti. Fuori dall'acquedotto, trattala sempre.</p>
+
+  <h3>Cosa si crede e come stanno le cose</h3>
+  <div class="myth"><svg class="ic" aria-hidden="true"><use href="#h-bacteria"/></svg><div><b>"Il torrente di montagna è limpido e freddo, quindi è pulito."</b><p>Falso. Bere direttamente da un torrente limpido di montagna in genere non è sicuro. Animali che vivono vicino all'acqua la contaminano con le feci, e parassiti come la Giardia e il Cryptosporidium non si vedono.</p></div></div>
+  <div class="myth"><svg class="ic" aria-hidden="true"><use href="#h-virus"/></svg><div><b>"Il lago di montagna cristallino si può bere."</b><p>Falso. Laghi, fiumi e torrenti possono sembrare puliti ed essere comunque contaminati da virus, parassiti e batteri.</p></div></div>
+  <div class="myth"><svg class="ic" aria-hidden="true"><use href="#t-flame"/></svg><div><b>"Se la bollo, va sempre bene."</b><p>Quasi. La bollitura uccide tutti i germi, ma <strong>non toglie</strong> carburante, sostanze chimiche e tossine delle alghe. Se l'acqua sa di benzina o di chimico, o è verde come una zuppa di piselli, cerca un'altra fonte.</p></div></div>
+  <div class="myth"><svg class="ic" aria-hidden="true"><use href="#t-bottle"/></svg><div><b>"Con la candeggina uccido tutto."</b><p>No. Cloro e iodio funzionano bene su batteri e virus, poco sulla Giardia e per niente sul Cryptosporidium. Per questo il metodo migliore resta la bollitura.</p></div></div>
+  <div class="myth"><svg class="ic" aria-hidden="true"><use href="#h-stomach"/></svg><div><b>"Se ha un buon sapore è buona."</b><p>No. Aspetto, odore e sapore non dicono nulla sui germi. Chi beve acqua contaminata può avere diarrea, vomito e mal di pancia; rischiano di più bambini, donne in gravidanza, persone sopra i 65 anni e chi ha le difese immunitarie basse.</p></div></div>
+
+  <h3>Dalla fonte più sicura alla meno sicura</h3>
+  <div class="ladder">
+    <div><i style="background:#1f9a55"></i><p><strong>Bottiglie sigillate</strong> o acqua del rubinetto dell'acquedotto, se non ci sono avvisi contrari.</p></div>
+    <div><i style="background:#7cbf4a"></i><p><strong>Fontanelle pubbliche in città</strong> senza cartello "acqua non potabile". Con il cartello, o in montagna senza alcuna indicazione, considerala non potabile.</p></div>
+    <div><i style="background:#f2c500"></i><p><strong>Pioggia</strong> raccolta in contenitori puliti: da trattare.</p></div>
+    <div><i style="background:#ff9a2e"></i><p><strong>Sorgenti, torrenti e fiumi</strong>, meglio se l'acqua scorre e sei lontano da pascoli, campi, scarichi e paesi a monte: da trattare.</p></div>
+    <div><i style="background:#ff6a13"></i><p><strong>Laghi e stagni</strong>, acqua ferma: da trattare, e lasciala stare se vedi alghe, schiuma o patine.</p></div>
+    <div><i style="background:#d62d20"></i><p><strong>Mai</strong>: acqua di mare, di un'alluvione, con odore di carburante o di prodotti chimici, verde e torbida come vernice.</p></div>
+  </div>
+
+  <h3>Quale metodo elimina cosa</h3>
+  <div class="scroll"><table class="eff">
+    <thead><tr><th>Metodo</th><th>Batteri</th><th>Virus</th><th>Giardia</th><th>Crypto&shy;sporidium</th><th>Chimici</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Bollitura 1 min</strong></td><td class="y">Sì</td><td class="y">Sì</td><td class="y">Sì</td><td class="y">Sì</td><td class="n">No</td></tr>
+      <tr><td><strong>Candeggina</strong></td><td class="y">Sì</td><td class="y">Sì</td><td class="m">Poco</td><td class="n">No</td><td class="n">No</td></tr>
+      <tr><td><strong>Iodio</strong></td><td class="y">Sì</td><td class="y">Sì</td><td class="m">Poco</td><td class="n">No</td><td class="n">No</td></tr>
+      <tr><td><strong>Filtro 1 micron</strong></td><td class="m">Parziale</td><td class="n">No</td><td class="y">Sì</td><td class="y">Sì</td><td class="n">No</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">"Chimici" comprende carburanti, prodotti chimici e tossine delle alghe. Un filtro con pori da 0,3 micron o meno trattiene meglio anche i batteri. Nessun filtro da escursione ferma i virus: dopo il filtro aggiungi un disinfettante, o bolli.</p>
+
+  <h3>Il procedimento</h3>
+  <div class="flow">
+    <div><svg class="ic" aria-hidden="true"><use href="#t-bucket-droplet"/></svg><b>1 Riposa</b>Se è torbida, lascia scendere lo sporco sul fondo.</div>
+    <div><svg class="ic" aria-hidden="true"><use href="#t-filter"/></svg><b>2 Filtra</b>Versa la parte limpida in un panno pulito o un filtro da caffè.</div>
+    <div><svg class="ic" aria-hidden="true"><use href="#t-flame"/></svg><b>3 Bolli</b>Bollore pieno per 1 minuto (3 minuti sopra i 2.000 m circa).</div>
+    <div><svg class="ic" aria-hidden="true"><use href="#t-bottle"/></svg><b>4 Conserva</b>Raffredda e chiudi in contenitori puliti.</div>
+  </div>
+  <p>Se ha un sapore piatto, travasala più volte da un contenitore all'altro o aggiungi un pizzico di sale per litro.</p>
+
+  <h3>Candeggina (se non puoi bollire)</h3>
+  <p>Solo candeggina normale <strong>senza profumo e senza additivi</strong> (niente "delicata", "gel" o "con detergente"). Leggi sull'etichetta la percentuale di cloro.</p>
+  <table class="drops">
+    <thead><tr><th>Cloro in etichetta</th><th>Acqua limpida</th><th>Torbida o molto fredda</th></tr></thead>
+    <tbody>
+      <tr><td>5-9%</td><td><strong>2 gocce</strong> per litro</td><td>4 gocce per litro</td></tr>
+      <tr><td>circa 3%</td><td><strong>4 gocce</strong> per litro</td><td>8 gocce per litro</td></tr>
+      <tr><td>1%</td><td><strong>10 gocce</strong> per litro</td><td>20 gocce per litro</td></tr>
+      <tr><td>Non indicata</td><td colspan="2">Non usarla: bolli l'acqua.</td></tr>
+    </tbody>
+  </table>
+  <p>Mescola e aspetta <strong>almeno 30 minuti</strong> prima di bere. Un leggero odore di cloro è normale.</p>
+  <p class="small">La riga "circa 3%" è calcolata in proporzione dai dati CDC (2 gocce al 6%).</p>
+
+  <h3>Quanta acqua tenere in casa</h3>
+  <p>Circa <strong>4 litri a persona al giorno</strong>, per almeno <strong>3 giorni</strong> (indicazione FEMA/Ready.gov). Aggiungi la scorta per gli animali. Segna la scadenza nel <a href="#kit">kit</a>.</p>
+
+  <h3>Dove trovarla in casa durante un'emergenza</h3>
+  <ul class="steps">
+    <li>Bottiglie di scorta e cubetti di ghiaccio.</li>
+    <li>Acqua dello scaldabagno.</li>
+    <li>Acqua della cassetta del WC (non della tazza, e non se usi pastiglie detergenti nella cassetta): va trattata.</li>
+  </ul>
+
+  <div class="note bad"><strong>Iodio:</strong> da evitare in gravidanza, con problemi alla tiroide o allergia allo iodio, e comunque non per più di qualche settimana.</div>
+  <p class="small">Fonti: CDC "About Water Treatment Options When Hiking, Camping, or Traveling", "How to Make Water Safe in an Emergency", "Preventing Illnesses Caused by Harmful Algal Blooms"; Minnesota Department of Health, "Preventing Illness while Camping, Hiking, and Traveling"; US Forest Service, scheda Giardia; Illinois EPA sulle tossine delle alghe; EPA "Emergency Disinfection of Drinking Water".</p>
+</div></section>
+
+<!-- ================= FUOCO ================= -->
+<section class="page" id="fuoco"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Accendere un fuoco</h2>
+  <div class="note"><strong>Legge.</strong> Quando la Regione Liguria dichiara lo stato di grave pericolosità per gli incendi boschivi (di solito in estate) è vietato accendere qualsiasi fuoco vicino ai boschi. Accendilo solo in una vera emergenza, e sempre con le precauzioni qui sotto.</div>
+
+  <figure>
+    <svg viewBox="0 10 300 222" role="img" aria-label="Triangolo del fuoco: ai tre lati calore, combustibile e ossigeno; al centro una fiamma">
+      <path d="M150 30 L270 200 L30 200Z" fill="none" stroke="#ff6a13" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M150 105 C172 132 174 166 150 182 C126 166 130 136 150 105Z" fill="#ff6a13"/><path d="M150 140 C159 152 159 170 150 178 C141 170 142 154 150 140Z" fill="#ffd24a"/>
+      <g font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="17" fill="currentColor" text-anchor="middle">
+        <text x="150" y="222">COMBUSTIBILE</text>
+        <text x="64" y="104" transform="rotate(-55 64 104)">CALORE</text>
+        <text x="236" y="104" transform="rotate(55 236 104)">OSSIGENO</text>
+      </g>
+    </svg>
+    <figcaption>Il fuoco ha bisogno di tutti e tre: calore, combustibile (legna) e ossigeno (aria). Togline uno e si spegne. Per questo la legna non va schiacciata: deve passare aria.</figcaption>
+  </figure>
+
+  <h3>1. Scegli il posto</h3>
+  <ul class="steps">
+    <li>Riparato dal vento, lontano da alberi, rami bassi ed erba secca.</li>
+    <li>Ripulisci un cerchio di circa 3 metri fino alla terra nuda.</li>
+    <li>Fai un anello di pietre, ma non usare sassi di fiume bagnati: scaldandosi possono scoppiare.</li>
+    <li>Tieni vicino acqua o terra per spegnere.</li>
+  </ul>
+
+  <h3>2. Prepara tre tipi di materiale prima di accendere</h3>
+  <figure>
+    <svg viewBox="0 0 420 150" role="img" aria-label="Tre grandezze di materiale confrontate con un oggetto noto: esca fine come capelli, legnetti dallo spessore di un fiammifero a quello di un dito, legna spessa come un polso o più">
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor" text-anchor="middle">
+        <g stroke="#c9a24a" stroke-width="1.3" fill="none" stroke-linecap="round">
+          <path d="M30 70 q20 -14 40 -2 q20 12 40 -4"/><path d="M28 78 q22 -10 44 2 q18 8 38 -6"/><path d="M34 86 q18 -12 40 0 q20 10 36 -4"/><path d="M30 62 q24 -6 44 4 q16 8 36 -2"/><path d="M36 94 q20 -8 38 2 q20 8 34 -2"/>
+        </g>
+        <text x="70" y="124" font-weight="700" font-size="16">ESCA</text><text x="70" y="141">fine come capelli</text>
+        <g stroke="#a06c38" stroke-linecap="round"><path d="M160 58 L260 58" stroke-width="3"/><path d="M160 76 L260 76" stroke-width="6"/><path d="M160 96 L260 96" stroke-width="10"/></g>
+        <text x="210" y="124" font-weight="700" font-size="16">LEGNETTI</text><text x="210" y="141">da fiammifero a dito</text>
+        <g fill="#7a4a1e"><rect x="300" y="52" width="100" height="22" rx="11"/><rect x="300" y="80" width="100" height="30" rx="15"/></g>
+        <text x="350" y="124" font-weight="700" font-size="16">LEGNA</text><text x="350" y="141">da polso in su</text>
+      </g>
+    </svg>
+    <figcaption>Raccogli il doppio di quello che pensi ti serva: a fuoco acceso non hai tempo di cercare.</figcaption>
+  </figure>
+  <ul class="steps">
+    <li><strong>Esca</strong>: erba secchissima, aghi di pino secchi, corteccia di betulla, batuffoli di cotone con un po' di vaselina.</li>
+    <li><strong>Legnetti</strong>: rametti secchi che si spezzano con un "crac", dallo spessore di un fiammifero a quello di un dito.</li>
+    <li><strong>Legna</strong>: pezzi dallo spessore del polso in su, da aggiungere quando i legnetti bruciano bene.</li>
+  </ul>
+
+  <h3>3. Costruisci la struttura</h3>
+  <figure>
+    <svg viewBox="0 0 420 210" role="img" aria-label="Due strutture viste di lato. A sinistra la tenda: legnetti appoggiati l'uno all'altro a cono sopra l'esca. A destra la capanna: strati di legna incrociati, visti di lato si alternano un legno in lungo e due legni visti di punta, con l'esca e la tenda piccola al centro">
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor" text-anchor="middle">
+        <line x1="10" y1="170" x2="410" y2="170" stroke="currentColor" stroke-width="2"/>
+        <!-- tenda -->
+        <g stroke="#8a5a2b" stroke-width="5" stroke-linecap="round">
+          <path d="M100 40 L58 168"/><path d="M100 40 L142 168"/><path d="M100 40 L80 168"/><path d="M100 40 L120 168"/><path d="M100 40 L100 168"/>
+        </g>
+        <ellipse cx="100" cy="160" rx="22" ry="9" fill="#e8d28a" stroke="#c9a24a"/>
+        <path d="M78 160 L40 140" stroke="currentColor" stroke-width="1.5"/><text x="38" y="134" font-size="13" font-weight="600">esca</text>
+        <text x="100" y="192" font-weight="700" font-size="16">TENDA</text><text x="100" y="207">si accende in fretta</text>
+        <!-- capanna: vista di lato -->
+        <g fill="#a06c38"><rect x="250" y="150" width="120" height="14" rx="7"/><rect x="250" y="108" width="120" height="14" rx="7"/><rect x="250" y="66" width="120" height="14" rx="7"/></g>
+        <g fill="#7a4a1e"><circle cx="258" cy="136" r="8"/><circle cx="362" cy="136" r="8"/><circle cx="258" cy="94" r="8"/><circle cx="362" cy="94" r="8"/><circle cx="258" cy="52" r="8"/><circle cx="362" cy="52" r="8"/></g>
+        <g stroke="#8a5a2b" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M310 100 L294 146"/><path d="M310 100 L326 146"/></g>
+        <ellipse cx="310" cy="144" rx="14" ry="5" fill="#e8d28a"/>
+        <path d="M368 46 L382 30" stroke="currentColor" stroke-width="1.5"/><text x="412" y="24" font-size="13" font-weight="600" text-anchor="end">legni visti di punta</text>
+        <text x="310" y="192" font-weight="700" font-size="16">CAPANNA</text><text x="310" y="207">dura di più, per cucinare</text>
+        
+      </g>
+    </svg>
+    <figcaption>Viste di lato. Nella capanna ogni strato è girato di 90° rispetto a quello sotto, come i bastoncini di un gioco a incastro; al centro metti esca e una piccola tenda.</figcaption>
+  </figure>
+
+  <h3>4. Accendi</h3>
+  <ul class="steps">
+    <li>Accendi l'esca dal lato da cui arriva il vento, così la fiamma viene spinta verso la legna.</li>
+    <li>Soffia piano alla base quando vedi la brace, e aggiungi legna più grossa poco alla volta.</li>
+  </ul>
+
+  <h3>Senza fiammiferi</h3>
+  <ul class="steps">
+    <li><strong>Acciarino al ferrocerio</strong>: appoggia la punta sull'esca e raschia con forza verso il basso.</li>
+    <li><strong>Lente o fondo lucido</strong> con il sole forte: concentra il punto di luce sull'esca e tieni fermo.</li>
+    <li><strong>Batteria da 9 volt e lana d'acciaio fine</strong>: sfiora i due poli con la lana, che diventa rovente. Tieni il resto della lana lontano dalla batteria.</li>
+  </ul>
+
+  <h3>Con il tempo umido</h3>
+  <ul class="steps">
+    <li>Prendi i rami secchi ancora attaccati agli alberi, non quelli a terra.</li>
+    <li>Spacca i rami bagnati: dentro il legno è spesso asciutto.</li>
+    <li>Con un coltello ricava trucioli sottili lasciandoli attaccati al bastoncino: prendono fuoco meglio.</li>
+  </ul>
+
+  <h3>5. Spegni sempre del tutto</h3>
+  <p>Versa acqua, mescola braci e cenere, versa altra acqua. Avvicina il dorso della mano: se senti ancora calore, ricomincia. Non lasciare mai un fuoco acceso da solo.</p>
+
+  <div class="note bad"><strong>In casa, durante un blackout:</strong> non usare mai barbecue, bracieri o generatori al chiuso, nemmeno in garage. Producono monossido di carbonio, un gas che non si sente e uccide.</div>
+  <p class="small">Fonti: Regione Liguria, decreti sullo stato di grave pericolosità (L.R. 4/1999, art. 42); norme comuni di sicurezza per i fuochi all'aperto.</p>
+</div></section>
+
+<!-- ================= KIT ================= -->
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.chips label{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:22px;padding:6px 14px;min-height:44px;background:var(--card);cursor:pointer}
+.chips input{width:20px;height:20px;accent-color:var(--acc)}
+.item{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.item input[type=checkbox]{width:24px;height:24px;accent-color:var(--ok)}
+.item input[type=date]{min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 6px;font-size:15px;max-width:150px}
+.item .w{display:block;font-size:13px;font-weight:600}
+.w.late{color:var(--bad)}.w.soon{color:var(--acc2)}.w.okd{color:var(--ok)}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0 4px}.bar i{display:block;height:100%;background:var(--ok)}
+.grp{font:700 21px "Barlow Condensed",sans-serif;margin:20px 0 2px;color:var(--acc2)}
+</style>
+<section class="page" id="kit"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Kit di emergenza</h2>
+  <p>Spunta quello che hai già. Per cibo, acqua, farmaci e batterie inserisci la scadenza: l'app ti avvisa 30 giorni prima. Tutto resta salvato solo su questo telefono.</p>
+  <div class="bar"><i id="kitBar" style="width:0%"></i></div>
+  <p class="small" id="kitCount"></p>
+  <div id="kitAlert"></div>
+  <strong>In casa ci sono anche:</strong>
+  <div class="chips" id="profiles"></div>
+  <div id="kitList"></div>
+  <p class="small">Lista basata sulle indicazioni della Protezione Civile e del Comune di Genova (torcia, radio a pile, pronto soccorso, copie dei documenti) e di FEMA/Ready.gov per le quantità d'acqua.</p>
+</div></section>
+
+<!-- ================= PIANO ================= -->
+<style>
+.form label{display:block;font-weight:600;margin:14px 0 4px}
+.form input,.form textarea{width:100%;min-height:46px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 12px}
+.form textarea{min-height:80px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+</style>
+<section class="page" id="piano"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Piano di famiglia</h2>
+  <p>Compilatelo insieme, con calma. Si salva solo su questo telefono: usa "Copia il piano" per mandarlo agli altri.</p>
+  <div class="note"><strong>Numeri da sapere a memoria:</strong> 112 emergenze · 010 5570 Polizia Locale Genova · 800 177 797 Protezione Civile del Comune (allerte arancioni e rosse).</div>
+  <form class="form" id="planForm" onsubmit="return false">
+    <label for="p_ritrovo1">Punto di ritrovo vicino a casa</label><input id="p_ritrovo1">
+    <label for="p_ritrovo2">Punto di ritrovo fuori dal quartiere (zona alta, che non si allaga)</label><input id="p_ritrovo2">
+    <label for="p_contatto">Contatto fuori Genova che tutti chiamano per dire "sto bene"</label><input id="p_contatto">
+    <label for="p_bimbi">Chi va a prendere i bambini, e dove</label><input id="p_bimbi">
+    <label for="p_gas">Dove si chiude il gas</label><input id="p_gas">
+    <label for="p_acqua">Dove si chiude l'acqua</label><input id="p_acqua">
+    <label for="p_luce">Dove si stacca la corrente (quadro elettrico)</label><input id="p_luce">
+    <label for="p_salute">Farmaci, allergie e bisogni di ognuno</label><textarea id="p_salute"></textarea>
+    <label for="p_animali">Animali: chi li prende e dove vanno</label><input id="p_animali">
+    <label for="p_note">Altre note (vie di fuga, vicini da aiutare)</label><textarea id="p_note"></textarea>
+  </form>
+  <div class="row"><button id="copyPlan">Copia il piano</button><span id="copyMsg" class="small" aria-live="polite"></span></div>
+</div></section>
+
+<!-- ================= SOS ================= -->
+<style>
+#flash{position:fixed;inset:0;z-index:20;background:#000;display:none;align-items:flex-end;justify-content:center;padding:30px 30px calc(30px + env(safe-area-inset-bottom))}
+#flash.on{display:flex}#flash.lit{background:#fff}
+#flash button{background:#d62d20;color:#fff;border-color:#d62d20;font-size:20px;padding:12px 28px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.big button{min-height:90px;font:700 21px/1.1 "Barlow Condensed",sans-serif}
+.morse{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.morse i{display:block;height:14px;border-radius:7px;background:var(--acc)}
+.morse span{width:16px}
+</style>
+<section class="page" id="sos"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Torcia e segnale SOS</h2>
+  <div class="morse" role="img" aria-label="SOS in codice Morse: tre segnali brevi, tre lunghi, tre brevi">
+    <i style="width:14px"></i><i style="width:14px"></i><i style="width:14px"></i><span></span>
+    <i style="width:42px"></i><i style="width:42px"></i><i style="width:42px"></i><span></span>
+    <i style="width:14px"></i><i style="width:14px"></i><i style="width:14px"></i>
+  </div>
+  <p class="small">S = tre brevi · O = tre lunghi · S = tre brevi, poi una pausa e si ripete.</p>
+  <div class="big">
+    <button id="bLight">Torcia fissa</button>
+    <button id="bSos">SOS luce</button>
+    <button id="bSosS">SOS luce + suono</button>
+  </div>
+  <p>Lo schermo diventa bianco. Alza al massimo la luminosità. Per fermare tocca <strong>Ferma</strong>.</p>
+  <h3>Altri segnali di soccorso</h3>
+  <ul class="steps">
+    <li>Tre segnali uguali ripetuti (fischi, colpi, lampi) sono riconosciuti come richiesta di aiuto.</li>
+    <li>In montagna il segnale alpino è di 6 segnali al minuto, poi un minuto di pausa; la risposta è 3 segnali al minuto.</li>
+    <li>Un fischietto si sente più lontano della voce e consuma meno energie.</li>
+  </ul>
+</div></section>
+<div id="flash" role="dialog" aria-label="Segnale luminoso attivo"><button id="bStop">Ferma</button></div>
+
+<!-- ================= GPS ================= -->
+<style>
+.coord{font:700 30px/1.2 "Barlow Condensed",sans-serif;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.coord small{display:block;font:500 15px Barlow,sans-serif;color:var(--mute);margin-top:6px}
+</style>
+<section class="page" id="gps"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Dove sono</h2>
+  <p>Il GPS funziona anche senza rete dati: all'aperto trova la posizione più in fretta. Detta queste coordinate al 112.</p>
+  <button id="bGps" style="background:var(--acc);color:#fff;border-color:var(--acc);font-size:18px">Trova la mia posizione</button>
+  <div class="coord" id="coord">—<small>Premi il pulsante e consenti l'accesso alla posizione.</small></div>
+  <div class="row"><button id="copyGps">Copia coordinate</button><span id="gpsMsg" class="small" aria-live="polite"></span></div>
+  <p class="small">Al telefono di' prima "latitudine", poi "longitudine", leggendo le cifre una per una.</p>
+</div></section>
+
+<!-- ================= FONTI ================= -->
+<section class="page" id="fonti"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Fonti e versione</h2>
+  <p><strong>Versione <span id="ver"></span></strong> — dicembre 2026.</p>
+  <ul class="steps">
+    <li>Comune di Genova: norme comportamentali di autoprotezione (ordinanza 308/2017 e aggiornamenti), opuscoli informativi sull'allerta 2025-2026.</li>
+    <li>Regione Liguria: decreti sullo stato di grave pericolosità per gli incendi boschivi.</li>
+    <li>CDC (USA): trattamento dell'acqua in emergenza e in escursione; alghe tossiche; Yellow Book 2026.</li>
+    <li>Minnesota Department of Health; US Forest Service; Illinois EPA; EPA (USA).</li>
+    <li>FEMA / Ready.gov: scorte d'acqua consigliate.</li>
+    <li>Icone: Tabler Icons e Healthicons (licenza MIT). Caratteri: Barlow (SIL Open Font License).</li>
+  </ul>
+  <div class="note">Questa guida aiuta a prepararsi ma non sostituisce le indicazioni delle autorità. In un'emergenza segui sempre la Protezione Civile e chiama il 112.</div>
+</div></section>
+
+<script>
+{
+const VERSION='0.2';
+const $=id=>document.getElementById(id);
+$('ver').textContent=VERSION;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* tema */
+const root=document.documentElement;
+const savedTheme=store.get('gs_theme',null);
+if(savedTheme)root.dataset.theme=savedTheme;
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+const setThemeIcon=()=>$('themeBtn').querySelector('use').setAttribute('href',isDark()?'#t-sun':'#t-moon');
+setThemeIcon();
+$('themeBtn').addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';store.set('gs_theme',root.dataset.theme);setThemeIcon()});
+
+/* navigazione */
+const pages=[...document.querySelectorAll('.page')];
+function route(){
+  const id=(location.hash||'#home').slice(1);
+  const el=document.getElementById(id);
+  const p=el&&el.classList.contains('page')?id:'home';
+  pages.forEach(s=>s.classList.toggle('on',s.id===p));
+  window.scrollTo(0,0);setTimeout(()=>window.scrollTo(0,0),0);
+}
+addEventListener('hashchange',route);route();
+
+/* ricerca */
+const titles={allerta:'Allerta meteo e alluvioni',frane:'Frane',acqua:'Acqua potabile',fuoco:'Accendere un fuoco',kit:'Kit di emergenza',piano:'Piano di famiglia',sos:'Torcia e SOS',gps:'Dove sono',installa:'Installare l\'app',fonti:'Fonti'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('q').addEventListener('input',e=>{
+  const t=e.target.value.trim().toLowerCase(),out=$('results');
+  if(t.length<3){out.hidden=true;out.innerHTML='';return}
+  const hits=[];
+  Object.keys(titles).forEach(id=>{
+    $(id).querySelectorAll('li,p,td,figcaption,.myth b').forEach(n=>{
+      const tx=n.textContent.replace(/\s+/g,' ').trim();
+      if(tx.toLowerCase().includes(t)&&hits.length<15)hits.push({id,tx});
+    });
+  });
+  out.hidden=false;
+  out.innerHTML=hits.length?'<h3>Risultati</h3>'+hits.map(h=>`<a href="#${h.id}"><b>${titles[h.id]}</b> — ${esc(h.tx.slice(0,140))}</a>`).join(''):'<p class="small">Nessun risultato. Prova con un\'altra parola.</p>';
+});
+
+/* kit */
+const PROFILES=[['bambini','Bambini'],['anziani','Anziani o mobilità ridotta'],['farmaci','Chi prende farmaci'],['animali','Animali domestici']];
+const KIT={
+  base:[['acqua','Acqua: circa 4 litri a persona al giorno, per almeno 3 giorni',1],['cibo','Cibo a lunga conservazione che si mangia senza cuocere',1],['apri','Apriscatole manuale'],['torcia','Torcia'],['batt','Batterie di ricambio',1],['radio','Radio a pile o a manovella'],['power','Power bank carico e cavi'],['ps','Cassetta di pronto soccorso',1],['doc','Copie dei documenti in una busta impermeabile'],['soldi','Contanti in banconote piccole'],['fischio','Fischietto'],['coltello','Coltellino multiuso'],['coperta','Coperta isotermica o coperta pesante'],['masch','Mascherine FFP2 e gel igienizzante',1],['vestiti','Vestiti di ricambio e impermeabile'],['chiavi','Chiavi di riserva di casa e auto'],['numeri','Numeri utili scritti su carta'],['candeggina','Candeggina senza profumo o pastiglie per l\'acqua',1]],
+  bambini:[['pannolini','Pannolini e salviette'],['latte','Latte in polvere o pappe pronte',1],['biberon','Biberon e cucchiaini puliti'],['gioco','Un gioco o un peluche che lo tranquillizza'],['fotob','Foto recente del bambino (se vi separate)']],
+  anziani:[['occhiali','Occhiali di scorta'],['udito','Batterie per apparecchi acustici',1],['ausili','Ausili per camminare (bastone, deambulatore)'],['patol','Elenco delle malattie e dei medici di riferimento']],
+  farmaci:[['scorta','Scorta di farmaci per alcuni giorni (chiedi al medico)',1],['ricette','Ricette e piano terapeutico'],['frigo','Borsa frigo, se un farmaco va tenuto al fresco'],['elenco','Elenco farmaci con dosi e orari']],
+  animali:[['cibopet','Cibo e acqua per l\'animale',1],['trasp','Trasportino o guinzaglio'],['libretto','Libretto sanitario e numero del microchip'],['fotop','Foto recente dell\'animale']]
+};
+let kit=store.get('gs_kit',{p:{},c:{},d:{}});
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+function daysTo(s){const [y,m,d]=s.split('-').map(Number);return Math.round((new Date(y,m-1,d)-today())/864e5)}
+function drawKit(){
+  $('profiles').innerHTML=PROFILES.map(([k,l])=>`<label><input type="checkbox" data-p="${k}" ${kit.p[k]?'checked':''}>${l}</label>`).join('');
+  const groups=[['base','Per tutti']].concat(PROFILES.filter(([k])=>kit.p[k]));
+  let tot=0,done=0;const warn=[];
+  $('kitList').innerHTML=groups.map(([g,l])=>'<div class="grp">'+l+'</div>'+KIT[g].map(([id,txt,exp])=>{
+    tot++;if(kit.c[id])done++;
+    let w='';
+    if(exp&&kit.d[id]){const n=daysTo(kit.d[id]);
+      if(n<0){w='<span class="w late">Scaduto</span>';warn.push(txt)}
+      else if(n<=30){w=`<span class="w soon">Scade tra ${n} giorni</span>`;warn.push(txt)}
+      else w=`<span class="w okd">Scade tra ${n} giorni</span>`}
+    return `<div class="item"><input type="checkbox" id="k_${id}" data-c="${id}" ${kit.c[id]?'checked':''}><label for="k_${id}">${txt}${w}</label>${exp?`<input type="date" aria-label="Scadenza: ${txt}" data-d="${id}" value="${esc(kit.d[id]||'')}">`:'<span></span>'}</div>`}).join('')).join('');
+  $('kitBar').style.width=(tot?Math.round(done/tot*100):0)+'%';
+  $('kitCount').textContent=`Pronto: ${done} su ${tot}`;
+  $('kitAlert').innerHTML=warn.length?`<div class="note bad"><strong>Da sostituire presto:</strong> ${warn.map(esc).join(' · ')}</div>`:'';
+}
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.dataset.p){kit.p[t.dataset.p]=t.checked}
+  else if(t.dataset.c){kit.c[t.dataset.c]=t.checked}
+  else if(t.dataset.d!==undefined){kit.d[t.dataset.d]=t.value}
+  else return;
+  store.set('gs_kit',kit);drawKit();
+});
+drawKit();
+
+/* piano */
+const planIds=[...document.querySelectorAll('#planForm input,#planForm textarea')].map(n=>n.id);
+const plan=store.get('gs_plan',{});
+planIds.forEach(id=>{if(plan[id])$(id).value=plan[id]});
+$('planForm').addEventListener('input',e=>{plan[e.target.id]=e.target.value;store.set('gs_plan',plan)});
+$('copyPlan').addEventListener('click',async()=>{
+  const txt='PIANO DI FAMIGLIA\n'+planIds.map(id=>document.querySelector(`label[for=${id}]`).textContent+': '+($(id).value||'—')).join('\n')+'\nNumeri: 112 · 010 5570 · 800 177 797';
+  try{await navigator.clipboard.writeText(txt);$('copyMsg').textContent='Copiato: incollalo in un messaggio.'}catch(e){$('copyMsg').textContent='Non riesco a copiare qui: seleziona il testo a mano.'}
+});
+
+/* SOS */
+const U=220,SOS=[1,1,1,3,3,3,1,1,1];
+let timer=null,ac=null,osc=null,running=false,wake=null;
+function beep(on){
+  if(!ac)return;
+  if(on&&!osc){osc=ac.createOscillator();osc.frequency.value=880;osc.connect(ac.destination);osc.start()}
+  if(!on&&osc){osc.stop();osc.disconnect();osc=null}
+}
+function lit(on,sound){$('flash').classList.toggle('lit',on);if(sound)beep(on)}
+function runSos(sound){
+  running=true;let i=0;
+  const step=()=>{
+    if(!running)return;
+    if(i<SOS.length){const d=SOS[i]*U;lit(true,sound);timer=setTimeout(()=>{lit(false,sound);const gap=(i===2||i===5)?3*U:U;i++;timer=setTimeout(step,gap)},d)}
+    else{i=0;timer=setTimeout(step,7*U)}
+  };step();
+}
+async function openFlash(){
+  $('flash').classList.add('on');
+  try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
+  try{wake=navigator.wakeLock?await navigator.wakeLock.request('screen'):null}catch(e){wake=null}
+}
+function stop(){running=false;clearTimeout(timer);beep(false);$('flash').classList.remove('on','lit');try{document.fullscreenElement&&document.exitFullscreen()}catch(e){}try{wake&&wake.release()}catch(e){}wake=null}
+$('bLight').addEventListener('click',()=>{openFlash();lit(true,false)});
+$('bSos').addEventListener('click',()=>{openFlash();runSos(false)});
+$('bSosS').addEventListener('click',()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){ac=null}openFlash();runSos(true)});
+$('bStop').addEventListener('click',stop);
+
+/* GPS */
+let last='';
+const dms=(v,p,n)=>{const a=Math.abs(v),d=Math.floor(a),m=Math.floor((a-d)*60),s=((a-d-m/60)*3600).toFixed(1);return `${d}° ${m}' ${s}" ${v>=0?p:n}`};
+$('bGps').addEventListener('click',()=>{
+  const c=$('coord');
+  if(!navigator.geolocation){c.innerHTML='Posizione non disponibile<small>Questo browser non dà accesso al GPS.</small>';return}
+  c.innerHTML='Cerco…<small>All\'aperto ci vuole meno tempo.</small>';
+  navigator.geolocation.getCurrentPosition(p=>{
+    const la=p.coords.latitude,lo=p.coords.longitude;
+    last=`Latitudine ${la.toFixed(5)}, Longitudine ${lo.toFixed(5)}`;
+    c.innerHTML=`${la.toFixed(5)}, ${lo.toFixed(5)}<small>${dms(la,'N','S')} · ${dms(lo,'E','O')} · precisione circa ${Math.round(p.coords.accuracy)} m</small>`;
+  },err=>{
+    c.innerHTML='Posizione non trovata<small>'+(err.code===1?'Accesso alla posizione negato: abilitalo nelle impostazioni del telefono.':'Riprova all\'aperto, lontano dai palazzi.')+'</small>';
+  },{enableHighAccuracy:true,timeout:30000,maximumAge:0});
+});
+$('copyGps').addEventListener('click',async()=>{
+  if(!last){$('gpsMsg').textContent='Prima trova la posizione.';return}
+  try{await navigator.clipboard.writeText(last);$('gpsMsg').textContent='Copiate.'}catch(e){$('gpsMsg').textContent='Non riesco a copiare: leggile dallo schermo.'}
+});
+
+/* offline e installazione */
+const pill=$('offPill');
+function offlineReady(){pill.classList.add('ok');pill.innerHTML='<svg class="ic" aria-hidden="true"><use href="#t-circle-check"/></svg>Pronta anche offline'}
+if('serviceWorker' in navigator&&location.protocol==='https:'){
+  navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(offlineReady).catch(()=>{pill.textContent='Uso offline non disponibile'});
+}else{pill.innerHTML='<svg class="ic" aria-hidden="true"><use href="#t-wifi-off"/></svg>Offline attivo solo dal sito'}
+let deferred=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('installBtn').hidden=false});
+$('installBtn').addEventListener('click',async()=>{if(!deferred)return;deferred.prompt();await deferred.userChoice;deferred=null;$('installBtn').hidden=true});
+}
+</script>
+</body>
+</html>
