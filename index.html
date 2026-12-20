@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guida di sopravvivenza</title>
-<meta name="description" content="Guida di sopravvivenza e sicurezza che funziona anche senza internet: allerte meteo e alluvioni a Genova, frane, acqua potabile, fuoco, kit di emergenza, piano di famiglia, torcia SOS e GPS.">
+<meta name="description" content="Guida di sopravvivenza e sicurezza che funziona anche senza internet: allerte e alluvioni a Genova, frane, terremoto, incendi, mareggiate, incidenti industriali, blackout, pandemie, acqua, fuoco, kit, piano di famiglia, torcia SOS e GPS.">
 <meta name="theme-color" content="#123a55">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -28,7 +28,7 @@ button{min-height:44px;border-radius:10px;border:2px solid var(--line);backgroun
 .ic{width:1.2em;height:1.2em;vertical-align:-.22em;flex:none}
 .wrap{max-width:1000px;margin:0 auto;padding:0 16px}
 .page{display:none;padding-bottom:60px}.page.on{display:block}
-ul.steps{padding-left:1.2em}ul.steps li{margin:.4em 0}
+ul.steps,ol.steps{padding-left:1.3em}ul.steps li,ol.steps li{margin:.4em 0}
 .note{border-left:5px solid var(--acc);background:var(--card);padding:12px 14px;border-radius:0 10px 10px 0;margin:14px 0}
 .note.bad{border-color:var(--bad)}
 .small{font-size:14px;color:var(--mute)}
@@ -37,7 +37,7 @@ figure{margin:18px 0;background:var(--card);border:1px solid var(--line);border-
 </style>
 </head>
 <body>
-<!--ICONS--><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="h-bacteria" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M20.953 10.462A7.4 7.4 0 0 0 16 8.022V5h-2v3.137a7.44 7.44 0 0 0-4.944 3.473L6.5 10.134l-1 1.732l2.763 1.596A7.4 7.4 0 0 0 8 15.429c0 2.015.243 3.973.7 5.847l-2.959.793l.518 1.932l2.995-.803a24.5 24.5 0 0 0 3.801 7.161l-2.762 2.762l1.414 1.415l2.633-2.634a24.7 24.7 0 0 0 5.313 4.432l-1.52 2.63l1.733 1l1.528-2.647A24.4 24.4 0 0 0 30 39.867V43h2v-3.007q.285.007.571.007a7.41 7.41 0 0 0 5.714-2.68l2.68 1.546l1-1.732l-2.619-1.511c.42-.931.654-1.964.654-3.052a7.43 7.43 0 0 0-3.67-6.409l1.536-2.662l-1.732-1l-1.667 2.887a7.4 7.4 0 0 0-1.896-.244a9.67 9.67 0 0 1-6.125-2.175l2.261-2.26l-1.414-1.415l-2.261 2.261a9.67 9.67 0 0 1-2.175-6.125a7.4 7.4 0 0 0-.762-3.281l2.44-2.44l-1.414-1.415zM15 15a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-3 1a3 3 0 1 1 6 0a3 3 0 0 1-6 0m12 13a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-3 1a3 3 0 1 1 6 0a3 3 0 0 1-6 0m-4-4a2 2 0 1 0 0-4a2 2 0 0 0 0 4m17 6a2 2 0 1 1-4 0a2 2 0 0 1 4 0" clip-rule="evenodd"/></symbol><symbol id="h-stomach" viewBox="0 0 48 48"><g fill="currentColor"><path d="M30.48 10.133h-1.638c-.713 0-1.397.278-1.898.771c-1.112 1.095-2.955 1.013-3.96-.176l-.376-.445a3.06 3.06 0 0 1-.727-1.96L21.875 7h-4.784v2.002c0 1.664.452 3.3 1.31 4.74l.053.09a9 9 0 0 0 2.078 2.39l2.358 1.901c1.877 1.514 2.44 4.08 1.36 6.205a5.23 5.23 0 0 1-3.241 2.646l-.536.153a6.8 6.8 0 0 1-2.452.23c-2.962-.266-5.776 1.393-6.875 4.078l-.535 1.306A8.2 8.2 0 0 0 10 35.842V41h4.773v-5.427c0-.86.337-1.687.944-2.314a3.55 3.55 0 0 1 4.106-.7l2.019.994c.91.448 1.917.682 2.938.682h3.416c1.402 0 2.791-.26 4.093-.764a10.96 10.96 0 0 0 5.4-4.482l.62-1.012A11.44 11.44 0 0 0 40 22c0-1.96-.507-3.889-1.474-5.608l-.984-1.749a8.75 8.75 0 0 0-2.55-2.83l-.617-.44a6.7 6.7 0 0 0-3.895-1.24"/><path fill-rule="evenodd" d="M16.076 6h6.833c.006 1.136-.303 2.7.494 3.643c1.748 2.07 4.656-.515 7.065-.515c4.33 0 7.006 3.353 8.929 6.774c2.195 3.903 2.102 8.784-.235 12.604c-1.6 2.616-3.577 4.768-6.514 5.907c-4.353 1.688-9.213 1.052-13.271-.946c-1.549-.762-3.55.318-3.55 2.087V42H9v-6.178a9.2 9.2 0 0 1 .687-3.484c2.143-5.24 5.636-4.814 10.511-6.205c3.178-.906 5.069-4.763 2.047-7.2c-1.74-1.403-3.554-2.693-4.718-4.649c-1.544-2.593-1.451-5.387-1.451-8.284" clip-rule="evenodd"/></g></symbol><symbol id="h-virus" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M14.832 13.419A13.94 13.94 0 0 1 23 10.035V12a1 1 0 0 0 2 0v-1.965a13.94 13.94 0 0 1 8.167 3.383l-1.39 1.39a1 1 0 0 0 1.415 1.414l1.39-1.39A13.94 13.94 0 0 1 37.964 23H36a1 1 0 0 0 0 2h1.965a13.94 13.94 0 0 1-3.384 8.167l-1.389-1.389a1 1 0 0 0-1.414 1.414l1.389 1.39A13.94 13.94 0 0 1 25 37.964V36a1 1 0 1 0-2 0v1.965a13.94 13.94 0 0 1-8.167-3.383l1.389-1.39a1 1 0 0 0-1.415-1.413l-1.389 1.388A13.94 13.94 0 0 1 10.035 25H12a1 1 0 1 0 0-2h-1.965a13.94 13.94 0 0 1 3.383-8.167l1.39 1.39a1 1 0 0 0 1.414-1.415zM20 25a2 2 0 1 1 0 4a2 2 0 0 1 0-4m5-6a2 2 0 1 0-4 0a2 2 0 0 0 4 0m4 5a2 2 0 1 1 0 4a2 2 0 0 1 0-4M21 5a1 1 0 0 1 1-1h4a1 1 0 0 1 0 2h-1v2a1 1 0 0 1-2 0V6h-1a1 1 0 0 1-1-1m3 34a1 1 0 0 1 1 1v2h1a1 1 0 0 1 0 2h-4a1 1 0 1 1 0-2h1v-2a1 1 0 0 1 1-1m-11.314.557a1 1 0 0 1-1.414 0l-2.829-2.829a1 1 0 1 1 1.415-1.414l.707.707l1.414-1.414a1 1 0 1 1 1.414 1.414l-1.414 1.414l.707.707a1 1 0 0 1 0 1.415m21.92-26.163a1 1 0 0 1 0-1.414l1.415-1.415l-.708-.707a1 1 0 0 1 1.415-1.414l2.828 2.828a1 1 0 0 1-1.414 1.415l-.707-.707l-1.414 1.414a1 1 0 0 1-1.415 0M5 27a1 1 0 0 1-1-1v-4a1 1 0 1 1 2 0v1h2a1 1 0 1 1 0 2H6v1a1 1 0 0 1-1 1m34-3a1 1 0 0 1 1-1h2v-1a1 1 0 1 1 2 0v4a1 1 0 0 1-2 0v-1h-2a1 1 0 0 1-1-1M8.443 12.687a1 1 0 0 1 0-1.415l2.829-2.828a1 1 0 1 1 1.414 1.414l-.707.707l1.414 1.415a1 1 0 0 1-1.414 1.414l-1.414-1.415l-.707.708a1 1 0 0 1-1.415 0m26.163 21.92a1 1 0 0 1 1.415 0l1.414 1.414l.707-.707a1 1 0 0 1 1.414 1.414l-2.828 2.829a1 1 0 0 1-1.415-1.415l.708-.707l-1.415-1.414a1 1 0 0 1 0-1.414" clip-rule="evenodd"/></symbol><symbol id="t-activity" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h4l3 8l4-16l3 8h4"/></symbol><symbol id="t-arrow-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12l6 6m-6-6l6-6"/></symbol><symbol id="t-backpack" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 18v-6a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v6a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3m5-12V5a2 2 0 1 1 4 0v1"/><path d="M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4m-4-11h2"/></g></symbol><symbol id="t-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0M3 6v13m9-13v13m9-13v13"/></symbol><symbol id="t-bottle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 5h4V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1z"/><path d="M14 3.5c0 1.626.507 3.212 1.45 4.537l.05.07a8.1 8.1 0 0 1 1.5 4.694V19a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-6.2c0-1.682.524-3.322 1.5-4.693l.05-.07A7.82 7.82 0 0 0 10 3.5"/><path d="M7 14.803A2.4 2.4 0 0 0 8 14a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 1-.805"/></g></symbol><symbol id="t-bucket-droplet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m5 16l1.465 1.638a2 2 0 1 1-3.015.099zm8.737-6.263c2.299-2.3 3.23-5.095 2.081-6.245s-3.945-.217-6.244 2.082s-3.231 5.095-2.082 6.244s3.946.218 6.245-2.081"/><path d="M7.492 11.818c.362.362.768.676 1.208.934l6.895 4.047c1.078.557 2.255-.075 3.692-1.512s2.07-2.614 1.512-3.692q-.557-1.077-4.047-6.895a6 6 0 0 0-.934-1.208"/></g></symbol><symbol id="t-campfire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m4 21l16-4m0 4L4 17m8-2a4 4 0 0 0 4-4c0-3-2-3-2-8c-4 2-6 5-6 8a4 4 0 0 0 4 4"/></symbol><symbol id="t-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12l5 5L20 7"/></symbol><symbol id="t-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="m9 12l2 2l4-4"/></g></symbol><symbol id="t-cloud-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.58 5.548q.361-.166.752-.286c1.88-.572 3.956-.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 .957-.383 1.824-1.003 2.454M18 18.004H6.657C4.085 18 2 15.993 2 13.517s2.085-4.482 4.657-4.482c.13-.582.37-1.128.7-1.62M3 3l18 18"/></symbol><symbol id="t-device-mobile" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zm5-1h2m-1 13v.01"/></symbol><symbol id="t-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 11l5 5l5-5m-5-7v12"/></symbol><symbol id="t-droplet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0s3.262-5.708 1.566-8.546l-4.89-7.26c-.42-.625-1.287-.803-1.936-.397a1.4 1.4 0 0 0-.41.397l-4.893 7.26C4.24 13.715 4.9 17.318 7.502 19.423"/></symbol><symbol id="t-filter" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h16v2.172a2 2 0 0 1-.586 1.414L15 12v7l-6 2v-8.5L4.52 7.572A2 2 0 0 1 4 6.227z"/></symbol><symbol id="t-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10.941c2.333-3.308.167-7.823-1-8.941c0 3.395-2.235 5.299-3.667 6.706C5.903 10.114 5 12 5 14.294C5 17.998 8.134 21 12 21s7-3.002 7-6.706c0-1.712-1.232-4.403-2.333-5.588c-2.084 3.353-3.257 3.353-4.667 2.235"/></symbol><symbol id="t-flood" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m3 10l9-7l9 7M6 7.75V12m12 0V7.75m-15 13A2.4 2.4 0 0 0 4 21a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1-.25m-18-4A2.4 2.4 0 0 0 4 17a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1-.25"/></symbol><symbol id="t-map-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0-6 0"/><path d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0"/></g></symbol><symbol id="t-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z"/></symbol><symbol id="t-mountain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 20h18L14.079 5.388a2.3 2.3 0 0 0-4.158 0z"/><path d="m7.5 11l2 2.5L12 11l2 3l2.5-2"/></g></symbol><symbol id="t-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol><symbol id="t-ripple" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7q4.5-3 9 0c4.5 3 6 2 9 0M3 17q4.5-3 9 0c4.5 3 6 2 9 0M3 12q4.5-3 9 0c4.5 3 6 2 9 0"/></symbol><symbol id="t-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0m18 11l-6-6"/></symbol><symbol id="t-sos" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a2 2 0 0 1 2 2v4a2 2 0 1 1-4 0v-4a2 2 0 0 1 2-2m5 7c.345.6 1.258 1 2 1a2 2 0 1 0 0-4a2 2 0 1 1 0-4c.746 0 1.656.394 2 1M3 15c.345.6 1.258 1 2 1a2 2 0 1 0 0-4a2 2 0 1 1 0-4c.746 0 1.656.394 2 1"/></symbol><symbol id="t-sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0m-5 0h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7l-.7.7m0 11.4l.7.7m-12.1-.7l-.7.7"/></symbol><symbol id="t-trees" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16 5l3 3l-2 1l4 4l-3 1l4 4h-9m2 3v-3m-7-5l-2-2m2 1l2-2M8 21V8m-2.176 8a3 3 0 0 1-2.743-3.69a3 3 0 0 1 .304-4.833A3 3 0 0 1 8 3.77a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833A3 3 0 0 1 10 16.005H6z"/></symbol><symbol id="t-users-group" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1M15 5a2 2 0 1 0 4 0a2 2 0 0 0-4 0m2 5h2a2 2 0 0 1 2 2v1M5 5a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h2"/></symbol><symbol id="t-wifi-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01m-2.838-2.828a4 4 0 0 1 5.656 0m-8.485-2.829a7.96 7.96 0 0 1 3.864-2.14m4.163.155a8 8 0 0 1 3.287 2M3.515 9.515A12 12 0 0 1 7.059 7.06m3.101-.92a12 12 0 0 1 10.325 3.374M3 3l18 18"/></symbol><symbol id="t-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/></symbol></svg><!--/ICONS-->
+<!--ICONS--><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="h-bacteria" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M20.953 10.462A7.4 7.4 0 0 0 16 8.022V5h-2v3.137a7.44 7.44 0 0 0-4.944 3.473L6.5 10.134l-1 1.732l2.763 1.596A7.4 7.4 0 0 0 8 15.429c0 2.015.243 3.973.7 5.847l-2.959.793l.518 1.932l2.995-.803a24.5 24.5 0 0 0 3.801 7.161l-2.762 2.762l1.414 1.415l2.633-2.634a24.7 24.7 0 0 0 5.313 4.432l-1.52 2.63l1.733 1l1.528-2.647A24.4 24.4 0 0 0 30 39.867V43h2v-3.007q.285.007.571.007a7.41 7.41 0 0 0 5.714-2.68l2.68 1.546l1-1.732l-2.619-1.511c.42-.931.654-1.964.654-3.052a7.43 7.43 0 0 0-3.67-6.409l1.536-2.662l-1.732-1l-1.667 2.887a7.4 7.4 0 0 0-1.896-.244a9.67 9.67 0 0 1-6.125-2.175l2.261-2.26l-1.414-1.415l-2.261 2.261a9.67 9.67 0 0 1-2.175-6.125a7.4 7.4 0 0 0-.762-3.281l2.44-2.44l-1.414-1.415zM15 15a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-3 1a3 3 0 1 1 6 0a3 3 0 0 1-6 0m12 13a1 1 0 1 0 0 2a1 1 0 0 0 0-2m-3 1a3 3 0 1 1 6 0a3 3 0 0 1-6 0m-4-4a2 2 0 1 0 0-4a2 2 0 0 0 0 4m17 6a2 2 0 1 1-4 0a2 2 0 0 1 4 0" clip-rule="evenodd"/></symbol><symbol id="h-stomach" viewBox="0 0 48 48"><g fill="currentColor"><path d="M30.48 10.133h-1.638c-.713 0-1.397.278-1.898.771c-1.112 1.095-2.955 1.013-3.96-.176l-.376-.445a3.06 3.06 0 0 1-.727-1.96L21.875 7h-4.784v2.002c0 1.664.452 3.3 1.31 4.74l.053.09a9 9 0 0 0 2.078 2.39l2.358 1.901c1.877 1.514 2.44 4.08 1.36 6.205a5.23 5.23 0 0 1-3.241 2.646l-.536.153a6.8 6.8 0 0 1-2.452.23c-2.962-.266-5.776 1.393-6.875 4.078l-.535 1.306A8.2 8.2 0 0 0 10 35.842V41h4.773v-5.427c0-.86.337-1.687.944-2.314a3.55 3.55 0 0 1 4.106-.7l2.019.994c.91.448 1.917.682 2.938.682h3.416c1.402 0 2.791-.26 4.093-.764a10.96 10.96 0 0 0 5.4-4.482l.62-1.012A11.44 11.44 0 0 0 40 22c0-1.96-.507-3.889-1.474-5.608l-.984-1.749a8.75 8.75 0 0 0-2.55-2.83l-.617-.44a6.7 6.7 0 0 0-3.895-1.24"/><path fill-rule="evenodd" d="M16.076 6h6.833c.006 1.136-.303 2.7.494 3.643c1.748 2.07 4.656-.515 7.065-.515c4.33 0 7.006 3.353 8.929 6.774c2.195 3.903 2.102 8.784-.235 12.604c-1.6 2.616-3.577 4.768-6.514 5.907c-4.353 1.688-9.213 1.052-13.271-.946c-1.549-.762-3.55.318-3.55 2.087V42H9v-6.178a9.2 9.2 0 0 1 .687-3.484c2.143-5.24 5.636-4.814 10.511-6.205c3.178-.906 5.069-4.763 2.047-7.2c-1.74-1.403-3.554-2.693-4.718-4.649c-1.544-2.593-1.451-5.387-1.451-8.284" clip-rule="evenodd"/></g></symbol><symbol id="h-virus" viewBox="0 0 48 48"><path fill="currentColor" fill-rule="evenodd" d="M14.832 13.419A13.94 13.94 0 0 1 23 10.035V12a1 1 0 0 0 2 0v-1.965a13.94 13.94 0 0 1 8.167 3.383l-1.39 1.39a1 1 0 0 0 1.415 1.414l1.39-1.39A13.94 13.94 0 0 1 37.964 23H36a1 1 0 0 0 0 2h1.965a13.94 13.94 0 0 1-3.384 8.167l-1.389-1.389a1 1 0 0 0-1.414 1.414l1.389 1.39A13.94 13.94 0 0 1 25 37.964V36a1 1 0 1 0-2 0v1.965a13.94 13.94 0 0 1-8.167-3.383l1.389-1.39a1 1 0 0 0-1.415-1.413l-1.389 1.388A13.94 13.94 0 0 1 10.035 25H12a1 1 0 1 0 0-2h-1.965a13.94 13.94 0 0 1 3.383-8.167l1.39 1.39a1 1 0 0 0 1.414-1.415zM20 25a2 2 0 1 1 0 4a2 2 0 0 1 0-4m5-6a2 2 0 1 0-4 0a2 2 0 0 0 4 0m4 5a2 2 0 1 1 0 4a2 2 0 0 1 0-4M21 5a1 1 0 0 1 1-1h4a1 1 0 0 1 0 2h-1v2a1 1 0 0 1-2 0V6h-1a1 1 0 0 1-1-1m3 34a1 1 0 0 1 1 1v2h1a1 1 0 0 1 0 2h-4a1 1 0 1 1 0-2h1v-2a1 1 0 0 1 1-1m-11.314.557a1 1 0 0 1-1.414 0l-2.829-2.829a1 1 0 1 1 1.415-1.414l.707.707l1.414-1.414a1 1 0 1 1 1.414 1.414l-1.414 1.414l.707.707a1 1 0 0 1 0 1.415m21.92-26.163a1 1 0 0 1 0-1.414l1.415-1.415l-.708-.707a1 1 0 0 1 1.415-1.414l2.828 2.828a1 1 0 0 1-1.414 1.415l-.707-.707l-1.414 1.414a1 1 0 0 1-1.415 0M5 27a1 1 0 0 1-1-1v-4a1 1 0 1 1 2 0v1h2a1 1 0 1 1 0 2H6v1a1 1 0 0 1-1 1m34-3a1 1 0 0 1 1-1h2v-1a1 1 0 1 1 2 0v4a1 1 0 0 1-2 0v-1h-2a1 1 0 0 1-1-1M8.443 12.687a1 1 0 0 1 0-1.415l2.829-2.828a1 1 0 1 1 1.414 1.414l-.707.707l1.414 1.415a1 1 0 0 1-1.414 1.414l-1.414-1.415l-.707.708a1 1 0 0 1-1.415 0m26.163 21.92a1 1 0 0 1 1.415 0l1.414 1.414l.707-.707a1 1 0 0 1 1.414 1.414l-2.828 2.829a1 1 0 0 1-1.415-1.415l.708-.707l-1.415-1.414a1 1 0 0 1 0-1.414" clip-rule="evenodd"/></symbol><symbol id="t-activity" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h4l3 8l4-16l3 8h4"/></symbol><symbol id="t-arrow-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12l6 6m-6-6l6-6"/></symbol><symbol id="t-backpack" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 18v-6a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v6a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3m5-12V5a2 2 0 1 1 4 0v1"/><path d="M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4m-4-11h2"/></g></symbol><symbol id="t-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0M3 6v13m9-13v13m9-13v13"/></symbol><symbol id="t-bottle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M10 5h4V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1z"/><path d="M14 3.5c0 1.626.507 3.212 1.45 4.537l.05.07a8.1 8.1 0 0 1 1.5 4.694V19a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-6.2c0-1.682.524-3.322 1.5-4.693l.05-.07A7.82 7.82 0 0 0 10 3.5"/><path d="M7 14.803A2.4 2.4 0 0 0 8 14a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 1-.805"/></g></symbol><symbol id="t-bucket-droplet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m5 16l1.465 1.638a2 2 0 1 1-3.015.099zm8.737-6.263c2.299-2.3 3.23-5.095 2.081-6.245s-3.945-.217-6.244 2.082s-3.231 5.095-2.082 6.244s3.946.218 6.245-2.081"/><path d="M7.492 11.818c.362.362.768.676 1.208.934l6.895 4.047c1.078.557 2.255-.075 3.692-1.512s2.07-2.614 1.512-3.692q-.557-1.077-4.047-6.895a6 6 0 0 0-.934-1.208"/></g></symbol><symbol id="t-building-factory-2" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 21h18M5 21V9l5 4V9l5 4h4"/><path d="M19 21v-8l-1.436-9.574A.5.5 0 0 0 17.069 3h-1.145a.5.5 0 0 0-.494.418L14 12m-5 5h1m4 0h1"/></g></symbol><symbol id="t-bulb-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7l-.7.7m-6.611.783a5 5 0 0 1 5.826 5.84m-1.378 2.611A5 5 0 0 1 15 16a3.5 3.5 0 0 0-1 3a2 2 0 1 1-4 0a3.5 3.5 0 0 0-1-3a5 5 0 0 1-.528-7.544M9.7 17h4.6M3 3l18 18"/></symbol><symbol id="t-campfire" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m4 21l16-4m0 4L4 17m8-2a4 4 0 0 0 4-4c0-3-2-3-2-8c-4 2-6 5-6 8a4 4 0 0 0 4 4"/></symbol><symbol id="t-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12l5 5L20 7"/></symbol><symbol id="t-circle-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="m9 12l2 2l4-4"/></g></symbol><symbol id="t-cloud-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.58 5.548q.361-.166.752-.286c1.88-.572 3.956-.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.913 0 3.464 1.56 3.464 3.486c0 .957-.383 1.824-1.003 2.454M18 18.004H6.657C4.085 18 2 15.993 2 13.517s2.085-4.482 4.657-4.482c.13-.582.37-1.128.7-1.62M3 3l18 18"/></symbol><symbol id="t-device-mobile" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zm5-1h2m-1 13v.01"/></symbol><symbol id="t-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2M7 11l5 5l5-5m-5-7v12"/></symbol><symbol id="t-droplet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0s3.262-5.708 1.566-8.546l-4.89-7.26c-.42-.625-1.287-.803-1.936-.397a1.4 1.4 0 0 0-.41.397l-4.893 7.26C4.24 13.715 4.9 17.318 7.502 19.423"/></symbol><symbol id="t-filter" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4h16v2.172a2 2 0 0 1-.586 1.414L15 12v7l-6 2v-8.5L4.52 7.572A2 2 0 0 1 4 6.227z"/></symbol><symbol id="t-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10.941c2.333-3.308.167-7.823-1-8.941c0 3.395-2.235 5.299-3.667 6.706C5.903 10.114 5 12 5 14.294C5 17.998 8.134 21 12 21s7-3.002 7-6.706c0-1.712-1.232-4.403-2.333-5.588c-2.084 3.353-3.257 3.353-4.667 2.235"/></symbol><symbol id="t-flood" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m3 10l9-7l9 7M6 7.75V12m12 0V7.75m-15 13A2.4 2.4 0 0 0 4 21a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1-.25m-18-4A2.4 2.4 0 0 0 4 17a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2-1a2.4 2.4 0 0 1 2-1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1-.25"/></symbol><symbol id="t-map-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0-6 0"/><path d="M17.657 16.657L13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0"/></g></symbol><symbol id="t-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3h.393a7.5 7.5 0 0 0 7.92 12.446A9 9 0 1 1 12 2.992z"/></symbol><symbol id="t-mountain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 20h18L14.079 5.388a2.3 2.3 0 0 0-4.158 0z"/><path d="m7.5 11l2 2.5L12 11l2 3l2.5-2"/></g></symbol><symbol id="t-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol><symbol id="t-ripple" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7q4.5-3 9 0c4.5 3 6 2 9 0M3 17q4.5-3 9 0c4.5 3 6 2 9 0M3 12q4.5-3 9 0c4.5 3 6 2 9 0"/></symbol><symbol id="t-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0m18 11l-6-6"/></symbol><symbol id="t-sos" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8a2 2 0 0 1 2 2v4a2 2 0 1 1-4 0v-4a2 2 0 0 1 2-2m5 7c.345.6 1.258 1 2 1a2 2 0 1 0 0-4a2 2 0 1 1 0-4c.746 0 1.656.394 2 1M3 15c.345.6 1.258 1 2 1a2 2 0 1 0 0-4a2 2 0 1 1 0-4c.746 0 1.656.394 2 1"/></symbol><symbol id="t-sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0m-5 0h1m8-9v1m8 8h1m-9 8v1M5.6 5.6l.7.7m12.1-.7l-.7.7m0 11.4l.7.7m-12.1-.7l-.7.7"/></symbol><symbol id="t-trees" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m16 5l3 3l-2 1l4 4l-3 1l4 4h-9m2 3v-3m-7-5l-2-2m2 1l2-2M8 21V8m-2.176 8a3 3 0 0 1-2.743-3.69a3 3 0 0 1 .304-4.833A3 3 0 0 1 8 3.77a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833A3 3 0 0 1 10 16.005H6z"/></symbol><symbol id="t-users-group" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1M15 5a2 2 0 1 0 4 0a2 2 0 0 0-4 0m2 5h2a2 2 0 0 1 2 2v1M5 5a2 2 0 1 0 4 0a2 2 0 0 0-4 0m-2 8v-1a2 2 0 0 1 2-2h2"/></symbol><symbol id="t-virus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0m5-5V3m-1 0h2m2.536 5.464l2.828-2.828m-.707-.707l1.414 1.414M17 12h4m0-1v2m-5.465 2.536l2.829 2.828m.707-.707l-1.414 1.414M12 17v4m1 0h-2m-2.535-5.464l-2.829 2.828m.707.707L4.93 17.657M7 12H3m0 1v-2m5.464-2.536L5.636 5.636m-.707.707L6.343 4.93"/></symbol><symbol id="t-wifi-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01m-2.838-2.828a4 4 0 0 1 5.656 0m-8.485-2.829a7.96 7.96 0 0 1 3.864-2.14m4.163.155a8 8 0 0 1 3.287 2M3.515 9.515A12 12 0 0 1 7.059 7.06m3.101-.92a12 12 0 0 1 10.325 3.374M3 3l18 18"/></symbol><symbol id="t-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6L6 18M6 6l12 12"/></symbol></svg><!--/ICONS-->
 
 <style>
 header.top{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff;padding-top:env(safe-area-inset-top)}
@@ -107,6 +107,9 @@ header.top button{background:transparent;color:#fff;border-color:#ffffff55;paddi
       <a class="tile" href="#terremoto"><span class="bubble" style="background:#5b4636"><svg class="ic" aria-hidden="true"><use href="#t-activity"/></svg></span><div><b>Terremoto</b><span>Dove ripararsi, cosa fare prima e dopo la scossa</span></div></a>
       <a class="tile" href="#incendi"><span class="bubble" style="background:#b3261e"><svg class="ic" aria-hidden="true"><use href="#t-trees"/></svg></span><div><b>Incendi boschivi</b><span>Chi chiamare e da che parte scappare</span></div></a>
       <a class="tile" href="#mareggiate"><span class="bubble" style="background:#1d5f8a"><svg class="ic" aria-hidden="true"><use href="#t-ripple"/></svg></span><div><b>Mareggiate e maremoto</b><span>Moli e scogliere, i tre segnali del maremoto</span></div></a>
+      <a class="tile" href="#industriale"><span class="bubble" style="background:#6b4c8a"><svg class="ic" aria-hidden="true"><use href="#t-building-factory-2"/></svg></span><div><b>Incidenti industriali</b><span>Depositi di Multedo, rifugio al chiuso ed evacuazione</span></div></a>
+      <a class="tile" href="#blackout"><span class="bubble" style="background:#3b4650"><svg class="ic" aria-hidden="true"><use href="#t-bulb-off"/></svg></span><div><b>Blackout</b><span>Cosa fare senza corrente, cibo in frigo, generatori</span></div></a>
+      <a class="tile" href="#pandemie"><span class="bubble" style="background:#1d7a72"><svg class="ic" aria-hidden="true"><use href="#t-virus"/></svg></span><div><b>Pandemie</b><span>Scorte, mani, mascherina, quando chiamare il 112</span></div></a>
     </div>
 
     <h2 style="margin-top:28px">Sopravvivenza</h2>
@@ -123,7 +126,7 @@ header.top button{background:transparent;color:#fff;border-color:#ffffff55;paddi
     </div>
 
     <h3>In arrivo</h3>
-    <ul class="soon"><li>Incidenti industriali</li><li>Blackout</li><li>Pandemie</li><li>Primo soccorso</li><li>Piante commestibili</li><li>Orientamento</li><li>Riparo</li><li>Pacchetti per l'estero</li></ul>
+    <ul class="soon"><li>Primo soccorso</li><li>Piante commestibili</li><li>Orientamento</li><li>Riparo</li><li>Pacchetti per l'estero</li></ul>
   </div>
 </section>
 
@@ -812,6 +815,288 @@ header.top button{background:transparent;color:#fff;border-color:#ffffff55;paddi
   <p class="small">Fonti: Comune di Genova, ordinanze e norme per l'avviso di mareggiata intensa (2023-2026) e glossario meteo; Dipartimento della Protezione Civile, campagna "Io non rischio – Maremoto".</p>
 </div></section>
 
+<!-- ================= INCIDENTI INDUSTRIALI ================= -->
+<section class="page" id="industriale"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Incidenti industriali</h2>
+  <p>Un incidente in un impianto che tratta sostanze pericolose può provocare un incendio, un'esplosione o una <strong>nube tossica</strong>. Quasi sempre la cosa giusta da fare non è scappare, ma <strong>restare al chiuso</strong>: un edificio ben chiuso ti protegge dai fumi e dalle sostanze nell'aria.</p>
+  <div class="note"><strong>Genova ponente.</strong> A Multedo, al confine con Sestri Ponente, i depositi costieri di prodotti chimici e petroliferi (Superba e Carmagnani) sono a ridosso delle case; altri impianti a rischio di incidente rilevante sono a Fegino, in Val Polcevera. Per questi impianti la Prefettura prepara un <strong>piano di emergenza esterno</strong> e il Comune pubblica una <strong>scheda di informazione</strong> per chi abita vicino.</div>
+
+  <figure>
+    <svg viewBox="0 0 440 262" role="img" aria-label="Stanza vista dall'interno durante un incidente industriale. Porta chiusa con un panno bagnato steso sotto. Finestra chiusa con le fessure coperte da nastro adesivo. Condizionatore spento. Radio a pile accesa su un tavolino. Tutte e quattro le azioni sono segnate in verde">
+      <g font-family="Barlow,sans-serif" font-size="12.5" fill="currentColor">
+        <line x1="8" y1="24" x2="432" y2="24" stroke="currentColor" stroke-width="3"/>
+        <line x1="8" y1="190" x2="432" y2="190" stroke="currentColor" stroke-width="3"/>
+        <!-- porta con panno bagnato -->
+        <rect x="28" y="62" width="58" height="128" fill="#a06c38" stroke="currentColor" stroke-width="2"/>
+        <circle cx="77" cy="128" r="3.5" fill="currentColor"/>
+        <rect x="20" y="177" width="74" height="13" rx="6.5" fill="#3d8fd1" stroke="currentColor" stroke-width="1.5"/>
+        <g fill="#3d8fd1"><path d="M36 164 q4 6 0 9 q-4 -3 0 -9z"/><path d="M58 160 q4 6 0 9 q-4 -3 0 -9z"/><path d="M80 164 q4 6 0 9 q-4 -3 0 -9z"/></g>
+        <circle cx="57" cy="44" r="11" fill="#1f9a55"/><path d="M52 44 l4 4 7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- finestra con nastro -->
+        <rect x="126" y="62" width="80" height="80" fill="#8fc1e3" stroke="currentColor" stroke-width="2"/>
+        <line x1="166" y1="62" x2="166" y2="142" stroke="currentColor" stroke-width="2"/>
+        <g fill="#e9b949" opacity=".88" stroke="#b8892a" stroke-width="1"><rect x="114" y="58" width="104" height="8"/><rect x="114" y="138" width="104" height="8"/><rect x="122" y="50" width="8" height="104"/><rect x="202" y="50" width="8" height="104"/></g>
+        <circle cx="166" cy="44" r="11" fill="#1f9a55"/><path d="M161 44 l4 4 7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- condizionatore spento -->
+        <rect x="240" y="62" width="80" height="30" rx="6" fill="#e6e9ec" stroke="currentColor" stroke-width="2"/>
+        <line x1="248" y1="84" x2="312" y2="84" stroke="#56616b" stroke-width="2"/>
+        <text x="280" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#15191c">OFF</text>
+        <circle cx="280" cy="44" r="11" fill="#1f9a55"/><path d="M275 44 l4 4 7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- radio a pile -->
+        <rect x="350" y="150" width="72" height="6" fill="#8a5a2b"/><rect x="356" y="156" width="5" height="34" fill="#8a5a2b"/><rect x="411" y="156" width="5" height="34" fill="#8a5a2b"/>
+        <line x1="404" y1="124" x2="416" y2="98" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="362" y="122" width="48" height="28" rx="4" fill="#56616b" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="376" cy="136" r="8" fill="#9aa6af"/><rect x="390" y="130" width="14" height="4" fill="#ffd24a"/>
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M352 128 q-6 8 0 16"/><path d="M345 124 q-9 12 0 24"/></g>
+        <circle cx="386" cy="44" r="11" fill="#1f9a55"/><path d="M381 44 l4 4 7 -8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- etichette -->
+        <g text-anchor="middle" font-weight="600">
+          <text x="57" y="210">Porta chiusa,</text><text x="57" y="225">panno bagnato</text>
+          <text x="166" y="210">Finestre chiuse,</text><text x="166" y="225">fessure col nastro</text>
+          <text x="280" y="210">Condizionatore e</text><text x="280" y="225">ventilazione spenti</text>
+          <text x="386" y="210">Radio a pile</text><text x="386" y="225">accesa</text>
+        </g>
+        <text x="220" y="254" text-anchor="middle" font-weight="700">Resta dentro finché le autorità non dicono che è finita</text>
+      </g>
+    </svg>
+    <figcaption>Rifugio al chiuso: chiudi porte e finestre e tappa le fessure con nastro adesivo o panni bagnati, spegni condizionatori e ventilazione, ascolta la radio.</figcaption>
+  </figure>
+
+  <h3>Prima: informati</h3>
+  <ul class="steps">
+    <li>Chiedi al Comune se vicino a casa, al lavoro o alla scuola dei figli ci sono impianti a rischio e se per quegli impianti c'è un piano di emergenza esterno.</li>
+    <li>Leggi la scheda di informazione dell'impianto sul sito del Comune di Genova: dice quali sono i pericoli e come si comporta la popolazione.</li>
+    <li>L'avviso può arrivare con altoparlanti, sirene o messaggi delle autorità: controlla sulla scheda quale segnale è previsto nella tua zona.</li>
+    <li>Se in famiglia qualcuno avrà bisogno di aiuto o potrebbe non sentire l'allarme, segnalalo al Comune.</li>
+    <li>Tieni nel <a href="#kit">kit</a> nastro adesivo largo e una radio a pile.</li>
+  </ul>
+
+  <h3>Segnale di rifugio al chiuso</h3>
+  <div class="cols">
+    <div class="box"><h3>Se sei all'aperto</h3><ul class="steps">
+      <li>Non tornare a casa: entra nell'edificio più vicino.</li>
+      <li>Se sei in auto, parcheggia senza bloccare la strada ai soccorsi ed entra in un edificio.</li>
+    </ul></div>
+    <div class="box"><h3>Se sei al chiuso</h3><ul class="steps">
+      <li>Chiudi porte e finestre e tappa le fessure con nastro adesivo o panni bagnati.</li>
+      <li>Spegni condizionatori, ventilazione e riscaldamento.</li>
+      <li>Chiudi gas, luce e acqua. Prima di chiudere l'acqua usala per le necessità urgenti.</li>
+      <li>Spegni ogni fiamma e non fumare.</li>
+    </ul></div>
+  </div>
+  <ul class="steps">
+    <li>Se senti odori forti o bruciore, copri naso e bocca con un panno bagnato e sciacqua gli occhi con acqua.</li>
+    <li>Ascolta radio e TV locali (a pile, se hai staccato la luce) e segui i canali ufficiali. Usa il telefono solo se serve davvero.</li>
+    <li><strong>Non andare a prendere i bambini a scuola</strong> e non guidare: la scuola li protegge, e in strada intralceresti i soccorsi.</li>
+    <li>Non avvicinarti al luogo dell'incidente.</li>
+    <li>Esci solo quando le autorità annunciano la fine dell'emergenza. Poi apri le finestre per cambiare l'aria.</li>
+  </ul>
+
+  <h3>Se viene ordinata l'evacuazione</h3>
+  <ul class="steps">
+    <li>Quando il rischio è alto il Prefetto può ordinare di lasciare la zona: vie di fuga e aree di raccolta sono scritte nel piano di emergenza esterno.</li>
+    <li>Segui le indicazioni delle autorità e dei soccorritori e non uscire prima che te lo dicano.</li>
+    <li>Porta solo l'essenziale: documenti, medicine, occhiali.</li>
+  </ul>
+  <p class="small">Fonti: Dipartimento della Protezione Civile, campagna "Io non rischio – Rischio industriale" e "In caso di incidente industriale"; Comune di Genova, schede di informazione alla popolazione sugli stabilimenti a rischio di incidente rilevante e mozione sui piani di emergenza esterna di Multedo e Fegino (2019).</p>
+</div></section>
+
+<!-- ================= BLACKOUT ================= -->
+<section class="page" id="blackout"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Blackout</h2>
+  <p>Di solito la corrente torna in poco tempo e il guasto lo ripara il distributore. Un blackout esteso però può durare molte ore, come è successo in Spagna e Portogallo il 28 aprile 2025. Senza corrente si fermano ascensori, semafori, bancomat e le pompe che portano l'acqua ai piani alti dei palazzi; se il blackout si allunga, anche la rete dei cellulari può smettere di funzionare.</p>
+  <div class="note"><strong>Genova.</strong> La rete elettrica è di e-distribuzione: per segnalare un guasto chiama l'<a href="tel:803500"><strong>803 500</strong></a> (gratis, 24 ore su 24). Il numero del tuo distributore è scritto anche sulla bolletta.</div>
+
+  <h3>Prima</h3>
+  <ul class="steps">
+    <li>Tieni pronte torce con pile di ricambio, una radio a pile o a manovella e un power bank carico (sono già nel <a href="#kit">kit</a>).</li>
+    <li>Tieni in casa un po' di contanti: senza corrente carte e bancomat possono non funzionare.</li>
+    <li>Se il palazzo ha l'autoclave, l'acqua ai piani alti può mancare: tieni la scorta d'acqua del kit.</li>
+    <li>Se in casa qualcuno usa apparecchi medici elettrici o farmaci da tenere in frigo, prepara con il medico un piano di riserva (batterie, borsa frigo).</li>
+    <li>Impara dov'è l'interruttore generale e come si sbloccano a mano il cancello o la porta del box elettrici.</li>
+  </ul>
+
+  <h3>Durante</h3>
+  <ul class="steps">
+    <li>Prima capisci se manca solo a te: controlla l'interruttore generale (il salvavita) e guarda se i vicini e i lampioni hanno luce. Se manca solo a te e il salvavita non risale, serve un elettricista; se manca a tutta la zona, segnalalo al distributore.</li>
+    <li>Spegni o stacca gli apparecchi che erano accesi (computer, lavatrice, forno, condizionatore): quando la corrente torna, gli sbalzi possono rovinarli. Lascia accesa una sola lampada, per accorgerti quando torna la luce.</li>
+    <li>Tieni chiusi frigorifero e congelatore (vedi sotto).</li>
+    <li>Non usare l'ascensore. Se resti bloccato, premi il pulsante d'allarme e chiama il 112: non provare a uscire forzando le porte.</li>
+    <li>Usa il telefono solo per le emergenze, per non scaricarlo e non intasare le linee. Per le notizie ascolta la radio.</li>
+    <li>Meglio le torce delle candele. Se usi candele, mettile su un portacandele stabile, lontano da tende e da cose che bruciano, e non lasciarle mai accese senza nessuno.</li>
+    <li>Se un apparecchio medico salvavita si ferma, chiama subito il 112.</li>
+    <li>In strada i semafori possono essere spenti: rallenta, rispetta i cartelli di precedenza e, dove non ci sono, dai la precedenza a destra.</li>
+  </ul>
+
+  <figure>
+    <svg viewBox="0 0 440 236" role="img" aria-label="Quanto tempo resta freddo il cibo senza corrente, se le porte restano chiuse: frigorifero 4 ore, congelatore pieno 48 ore, congelatore mezzo pieno 24 ore">
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor">
+        <!-- frigorifero -->
+        <rect x="30" y="22" width="100" height="150" rx="8" fill="var(--card)" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="116" y1="40" x2="116" y2="80" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <text x="80" y="112" text-anchor="middle" font-family="'Barlow Condensed',Barlow,sans-serif" font-size="29" font-weight="700" fill="#1f78c1">4 ore</text>
+        <text x="80" y="192" text-anchor="middle" font-weight="700">Frigorifero</text>
+        <!-- congelatore pieno -->
+        <rect x="170" y="22" width="100" height="150" rx="8" fill="var(--card)" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="256" y1="40" x2="256" y2="80" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <g stroke="#1f78c1" stroke-width="2.5" stroke-linecap="round"><path d="M202 40 v22 M191 45 l22 12 M191 57 l22 -12"/></g>
+        <rect x="182" y="120" width="16" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="184" y="122" width="12" height="36" fill="#1f78c1"/>
+        <text x="220" y="112" text-anchor="middle" font-family="'Barlow Condensed',Barlow,sans-serif" font-size="29" font-weight="700" fill="#1f78c1">48 ore</text>
+        <text x="220" y="192" text-anchor="middle" font-weight="700">Congelatore</text><text x="220" y="207" text-anchor="middle" font-weight="700">pieno</text>
+        <!-- congelatore mezzo pieno -->
+        <rect x="310" y="22" width="100" height="150" rx="8" fill="var(--card)" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="396" y1="40" x2="396" y2="80" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+        <g stroke="#1f78c1" stroke-width="2.5" stroke-linecap="round"><path d="M342 40 v22 M331 45 l22 12 M331 57 l22 -12"/></g>
+        <rect x="322" y="120" width="16" height="40" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="324" y="140" width="12" height="18" fill="#1f78c1"/>
+        <text x="360" y="112" text-anchor="middle" font-family="'Barlow Condensed',Barlow,sans-serif" font-size="29" font-weight="700" fill="#1f78c1">24 ore</text>
+        <text x="360" y="192" text-anchor="middle" font-weight="700">Congelatore</text><text x="360" y="207" text-anchor="middle" font-weight="700">mezzo pieno</text>
+        <text x="220" y="230" text-anchor="middle" font-weight="700" fill="var(--bad)">Valgono solo se non apri le porte</text>
+      </g>
+    </svg>
+    <figcaption>Senza corrente il cibo resta al sicuro per circa 4 ore nel frigorifero, 48 ore nel congelatore pieno e 24 ore in quello mezzo pieno, ma solo se tieni le porte chiuse.</figcaption>
+  </figure>
+
+  <h3>Il cibo dopo il blackout</h3>
+  <ul class="steps">
+    <li>Dopo 4 ore senza corrente butta i cibi deperibili del frigorifero: carne, pesce, uova, latte, avanzi.</li>
+    <li>I cibi scongelati si possono ricongelare o cuocere solo se hanno ancora cristalli di ghiaccio o sono a 4 °C o meno.</li>
+    <li>Butta i cibi con colore, odore o consistenza strani e non assaggiarli per capire se sono buoni. Nel dubbio, butta.</li>
+    <li>Un termometro da frigorifero ti dice subito se il cibo è rimasto al freddo.</li>
+  </ul>
+
+  <div class="note bad"><strong>Monossido di carbonio: può uccidere in pochi minuti.</strong> Generatori, barbecue, fornelli da campeggio e bracieri producono un gas che non si vede e non ha odore. Non usarli mai in casa, in garage, nel box o in cantina, nemmeno con porte e finestre aperte, e non scaldarti con il forno o i fornelli a gas. Mal di testa, capogiri, nausea o sonnolenza improvvisa: esci subito all'aria aperta e chiama il 112.</div>
+
+  <figure>
+    <svg viewBox="0 0 440 214" role="img" aria-label="Generatore: a sinistra, croce rossa, generatore acceso dentro un box chiuso con i fumi che restano dentro. A destra, segno verde, generatore all'aperto ad almeno 6 metri da porte e finestre della casa, con lo scarico rivolto dalla parte opposta">
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor">
+        <!-- NO: nel box -->
+        <path d="M14 70 L104 26 L194 70 V166 H14 Z" fill="var(--card)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="58" y="96" width="92" height="70" fill="none" stroke="currentColor" stroke-width="2"/>
+        <g stroke="currentColor" stroke-width="1.5"><line x1="58" y1="110" x2="150" y2="110"/><line x1="58" y1="124" x2="150" y2="124"/><line x1="58" y1="138" x2="150" y2="138"/><line x1="58" y1="152" x2="150" y2="152"/></g>
+        <g transform="translate(24 128)"><rect x="0" y="8" width="44" height="28" rx="3" fill="#d9a400" stroke="currentColor" stroke-width="1.5"/><rect x="6" y="14" width="18" height="12" fill="#56616b"/><path d="M-4 36 V4 H48 V36" fill="none" stroke="currentColor" stroke-width="2.5"/></g>
+        <g fill="#9aa6af" opacity=".85"><circle cx="40" cy="112" r="9"/><circle cx="56" cy="98" r="11"/><circle cx="34" cy="92" r="8"/><circle cx="76" cy="84" r="10"/></g>
+        <circle cx="166" cy="56" r="13" fill="#d62d20"/><path d="M159 49 l14 14 M173 49 l-14 14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <text x="104" y="188" text-anchor="middle" font-weight="700" fill="var(--bad)">NO: in casa, nel box,</text><text x="104" y="203" text-anchor="middle" font-weight="700" fill="var(--bad)">in cantina</text>
+        <!-- SÌ: fuori, lontano -->
+        <rect x="226" y="58" width="66" height="108" fill="var(--card)" stroke="currentColor" stroke-width="2.5"/>
+        <rect x="238" y="72" width="26" height="24" fill="#8fc1e3" stroke="currentColor" stroke-width="1.5"/>
+        <rect x="262" y="112" width="22" height="54" fill="#a06c38" stroke="currentColor" stroke-width="1.5"/>
+        <line x1="216" y1="166" x2="436" y2="166" stroke="currentColor" stroke-width="2.5"/>
+        <g transform="translate(360 128)"><rect x="0" y="8" width="44" height="28" rx="3" fill="#d9a400" stroke="currentColor" stroke-width="1.5"/><rect x="6" y="14" width="18" height="12" fill="#56616b"/><path d="M-4 36 V4 H48 V36" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M48 14 h8" stroke="currentColor" stroke-width="3"/></g>
+        <g fill="#9aa6af" opacity=".85"><circle cx="422" cy="132" r="6"/><circle cx="428" cy="119" r="5"/></g>
+        <g stroke="#1f9a55" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M300 120 H354"/><path d="M308 113 l-8 7 8 7"/><path d="M346 113 l8 7 -8 7"/></g>
+        <text x="328" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f9a55">almeno 6 m</text>
+        <circle cx="390" cy="78" r="13" fill="#1f9a55"/><path d="M384 78 l5 5 8 -9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="330" y="188" text-anchor="middle" font-weight="700" fill="#1f9a55">SÌ: all'aperto, lontano</text><text x="330" y="203" text-anchor="middle" font-weight="700" fill="#1f9a55">da porte e finestre</text>
+      </g>
+    </svg>
+    <figcaption>Il generatore si usa solo all'aperto, ad almeno 6 metri da porte e finestre e con lo scarico rivolto lontano dalla casa. Non collegarlo all'impianto di casa: attacca gli apparecchi direttamente al generatore.</figcaption>
+  </figure>
+
+  <h3>Quando torna la corrente</h3>
+  <ul class="steps">
+    <li>Riaccendi gli apparecchi uno alla volta, non tutti insieme.</li>
+    <li>Aspetta a usare l'ascensore finché non viene annunciato che la corrente è tornata del tutto: durante le riparazioni può andare e venire.</li>
+  </ul>
+  <p class="small">Fonti: Comune di Ravenna, manuale di protezione civile sul rischio blackout elettrico (2025); CDC e USDA (USA), sicurezza degli alimenti dopo un'interruzione di corrente e prevenzione dell'avvelenamento da monossido di carbonio; FEMA / Ready.gov, interruzioni di corrente; e-distribuzione, canali di contatto.</p>
+</div></section>
+
+<!-- ================= PANDEMIE ================= -->
+<section class="page" id="pandemie"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Pandemie</h2>
+  <p>Una pandemia è un'epidemia che si diffonde in tutto il mondo. Le più probabili sono causate da virus che si trasmettono con il respiro, come quelli dell'influenza o i coronavirus. Il 30 aprile 2026 la Conferenza Stato-Regioni ha approvato il nuovo <strong>Piano pandemico 2025-2029</strong>: le misure, per esempio mascherine o lavoro da casa, vengono decise in base alla gravità della situazione. Segui sempre le indicazioni di Ministero della Salute, Regione Liguria e ASL3.</p>
+
+  <h3>Prima</h3>
+  <ul class="steps">
+    <li>Fai le vaccinazioni raccomandate per te: chiedi al medico di famiglia.</li>
+    <li>Tieni in casa una scorta dei farmaci che prendi ogni giorno, un termometro, mascherine FFP2 e gel per le mani con alcol tra il 60 e l'80%.</li>
+    <li>Tieni cibo e acqua per restare a casa alcuni giorni senza uscire (vedi <a href="#kit">kit</a>).</li>
+    <li>Metti d'accordo con un vicino, un parente o un amico chi ti porta spesa e medicine se ti ammali.</li>
+    <li>Scrivi nel <a href="#piano">piano di famiglia</a> il numero del medico di famiglia e della guardia medica (lo trovi sul sito di ASL3).</li>
+  </ul>
+
+  <h3>Quando circola il virus</h3>
+  <ul class="steps">
+    <li>Lavati spesso le mani con acqua e sapone per 40-60 secondi, soprattutto dopo essere stato in luoghi pubblici o sui mezzi, prima di mangiare e dopo aver tossito o starnutito. Se non hai acqua, usa il gel per 20-30 secondi.</li>
+    <li>Tossisci e starnutisci nel gomito piegato o in un fazzoletto, mai nella mano. Butta subito il fazzoletto e lavati le mani.</li>
+    <li>Apri spesso le finestre: cambiare l'aria riduce i virus che restano sospesi nelle stanze.</li>
+    <li>Se non puoi evitare luoghi chiusi e affollati o il contatto con persone malate, indossa una FFP2 ben aderente e restaci il meno possibile.</li>
+    <li>I guanti non sostituiscono il lavaggio delle mani: le mani si sporcano anche quando li togli.</li>
+  </ul>
+
+  <figure>
+    <svg viewBox="0 0 440 232" role="img" aria-label="Come si indossa la mascherina FFP2. A sinistra, segno verde: copre naso e mento e lo stringinaso è premuto sul naso. Al centro, croce rossa: mascherina sotto il naso. A destra, croce rossa: mascherina abbassata sul mento">
+      <defs>
+        <g id="viso">
+          <ellipse cx="-42" cy="0" rx="7" ry="13" fill="#d9cfc0" stroke="currentColor" stroke-width="2"/>
+          <ellipse cx="42" cy="0" rx="7" ry="13" fill="#d9cfc0" stroke="currentColor" stroke-width="2"/>
+          <ellipse cx="0" cy="0" rx="42" ry="54" fill="#d9cfc0" stroke="currentColor" stroke-width="2"/>
+          <circle cx="-15" cy="-16" r="4" fill="#15191c"/><circle cx="15" cy="-16" r="4" fill="#15191c"/>
+          <path d="M0 -8 L-6 10 H5" fill="none" stroke="#15191c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M-9 26 H9" stroke="#15191c" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+      </defs>
+      <g font-family="Barlow,sans-serif" font-size="13" fill="currentColor">
+        <!-- giusta -->
+        <g transform="translate(75 92)">
+          <use href="#viso"/>
+          <path d="M-42 -2 L-36 -2 M36 -2 L42 -2 M-42 30 L-32 30 M32 30 L42 30" stroke="#56616b" stroke-width="2"/>
+          <path d="M-36 -2 Q0 -14 36 -2 L32 32 Q0 58 -32 32 Z" fill="#f4f6f8" stroke="#56616b" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M-11 -7 Q0 -10 11 -7" fill="none" stroke="#3a4650" stroke-width="3.5" stroke-linecap="round"/>
+        </g>
+        <circle cx="117" cy="40" r="13" fill="#1f9a55"/><path d="M111 40 l5 5 8 -9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- sotto il naso -->
+        <g transform="translate(220 92)">
+          <use href="#viso"/>
+          <path d="M-42 14 L-36 14 M36 14 L42 14 M-42 34 L-32 34 M32 34 L42 34" stroke="#56616b" stroke-width="2"/>
+          <path d="M-36 16 Q0 8 36 16 L32 36 Q0 60 -32 36 Z" fill="#f4f6f8" stroke="#56616b" stroke-width="2" stroke-linejoin="round"/>
+        </g>
+        <circle cx="262" cy="40" r="13" fill="#d62d20"/><path d="M255 33 l14 14 M269 33 l-14 14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <!-- sul mento -->
+        <g transform="translate(365 92)">
+          <use href="#viso"/>
+          <path d="M-36 40 L-42 40 M36 40 L42 40" stroke="#56616b" stroke-width="2"/>
+          <path d="M-34 38 Q0 32 34 38 L28 58 Q0 74 -28 58 Z" fill="#f4f6f8" stroke="#56616b" stroke-width="2" stroke-linejoin="round"/>
+        </g>
+        <circle cx="407" cy="40" r="13" fill="#d62d20"/><path d="M400 33 l14 14 M414 33 l-14 14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <g text-anchor="middle" font-weight="700">
+          <text x="75" y="186" fill="#1f9a55">SÌ: copre naso e mento,</text><text x="75" y="201" fill="#1f9a55">stringinaso premuto</text>
+          <text x="220" y="186" fill="var(--bad)">NO: naso</text><text x="220" y="201" fill="var(--bad)">scoperto</text>
+          <text x="365" y="186" fill="var(--bad)">NO: abbassata</text><text x="365" y="201" fill="var(--bad)">sul mento</text>
+        </g>
+        <text x="220" y="226" text-anchor="middle" font-size="12.5">Con la barba la FFP2 non aderisce bene.</text>
+      </g>
+    </svg>
+    <figcaption>La FFP2 protegge solo se aderisce al viso: deve coprire naso, bocca e mento, con lo stringinaso (la barretta in alto) premuto sul naso.</figcaption>
+  </figure>
+
+  <h3>Come lavarsi le mani (40-60 secondi)</h3>
+  <ol class="steps">
+    <li>Bagna le mani e prendi sapone a sufficienza per coprirle tutte.</li>
+    <li>Strofina i palmi tra loro.</li>
+    <li>Strofina il palmo destro sul dorso della mano sinistra con le dita intrecciate, poi il contrario.</li>
+    <li>Palmo contro palmo, con le dita intrecciate.</li>
+    <li>Il dorso delle dita contro il palmo opposto, con le dita agganciate tra loro.</li>
+    <li>Stringi il pollice destro nel palmo sinistro e ruotalo, poi il contrario.</li>
+    <li>Ruota la punta delle dita della mano destra nel palmo sinistro, poi il contrario.</li>
+    <li>Sciacqua, asciuga con una salvietta usa e getta e usala per chiudere il rubinetto.</li>
+  </ol>
+  <p class="small">Con il gel i movimenti sono gli stessi, senza acqua, per 20-30 secondi, finché le mani sono asciutte.</p>
+
+  <h3>Se ti ammali</h3>
+  <ul class="steps">
+    <li>Resta a casa ed evita i contatti, soprattutto con anziani, malati e donne in gravidanza.</li>
+    <li>Telefona al medico prima di andare in ambulatorio o al pronto soccorso. Se devi uscire, metti la mascherina.</li>
+    <li>Non dare aspirina (acido acetilsalicilico) a bambini e ragazzi con febbre o influenza: chiedi al medico o al farmacista cosa usare.</li>
+  </ul>
+  <div class="note bad"><strong>Chiama il 112 se compaiono:</strong> fatica a respirare o fiato corto; dolore o peso al petto che non passa; capogiri continui, confusione o difficoltà a svegliarsi; convulsioni. Nei bambini anche: respiro veloce, labbra o viso bluastri, costole che rientrano a ogni respiro.</div>
+  <p>Informati solo da fonti ufficiali: Ministero della Salute, Istituto Superiore di Sanità, Regione Liguria, ASL3. Nelle emergenze sanitarie il Ministero della Salute può attivare il numero di pubblica utilità <strong>1500</strong>.</p>
+  <p class="small">Fonti: Organizzazione Mondiale della Sanità, consigli per la popolazione sulle infezioni respiratorie; Istituto Superiore di Sanità (EpiCentro), igiene delle mani; ECDC, misure preventive contro l'influenza; CDC (USA), segni di allarme dell'influenza; Ministero della Salute, numero di pubblica utilità 1500; Conferenza Stato-Regioni, Piano pandemico 2025-2029 (30 aprile 2026).</p>
+</div></section>
+
 <!-- ================= FONTI ================= -->
 <section class="page" id="fonti"><div class="wrap">
   <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
@@ -821,7 +1106,11 @@ header.top button{background:transparent;color:#fff;border-color:#ffffff55;paddi
     <li>Comune di Genova: norme comportamentali di autoprotezione (ordinanza 308/2017 e aggiornamenti), opuscoli informativi sull'allerta 2025-2026.</li>
     <li>Regione Liguria: decreti sullo stato di grave pericolosità per gli incendi boschivi; classificazione sismica (DGR 216/2017).</li>
     <li>Dipartimento della Protezione Civile: campagna "Io non rischio" (terremoto, incendi boschivi, maremoto).</li>
-    <li>Comune di Genova: ordinanze per l'avviso di mareggiata intensa.</li>
+    <li>Comune di Genova: ordinanze per l'avviso di mareggiata intensa; schede di informazione sugli stabilimenti a rischio di incidente rilevante.</li>
+    <li>Dipartimento della Protezione Civile: "Io non rischio – Rischio industriale" e "In caso di incidente industriale".</li>
+    <li>Comune di Ravenna: manuale di protezione civile sul rischio blackout elettrico. e-distribuzione: canali di contatto.</li>
+    <li>CDC e USDA (USA): alimenti dopo un'interruzione di corrente, monossido di carbonio, segni di allarme dell'influenza. FEMA / Ready.gov: interruzioni di corrente.</li>
+    <li>Organizzazione Mondiale della Sanità; Istituto Superiore di Sanità (EpiCentro, igiene delle mani); ECDC (misure preventive contro l'influenza); Ministero della Salute (numero 1500); Piano pandemico 2025-2029.</li>
     <li>CDC (USA): trattamento dell'acqua in emergenza e in escursione; alghe tossiche; Yellow Book 2026.</li>
     <li>Minnesota Department of Health; US Forest Service; Illinois EPA; EPA (USA).</li>
     <li>FEMA / Ready.gov: scorte d'acqua consigliate.</li>
@@ -832,7 +1121,7 @@ header.top button{background:transparent;color:#fff;border-color:#ffffff55;paddi
 
 <script>
 {
-const VERSION='0.3';
+const VERSION='0.4';
 const $=id=>document.getElementById(id);
 $('ver').textContent=VERSION;
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -858,14 +1147,14 @@ function route(){
 addEventListener('hashchange',route);route();
 
 /* ricerca */
-const titles={allerta:'Allerta meteo e alluvioni',frane:'Frane',acqua:'Acqua potabile',fuoco:'Accendere un fuoco',kit:'Kit di emergenza',piano:'Piano di famiglia',sos:'Torcia e SOS',gps:'Dove sono',installa:'Installare l\'app',terremoto:'Terremoto',incendi:'Incendi boschivi',mareggiate:'Mareggiate e maremoto',fonti:'Fonti'};
+const titles={allerta:'Allerta meteo e alluvioni',frane:'Frane',acqua:'Acqua potabile',fuoco:'Accendere un fuoco',kit:'Kit di emergenza',piano:'Piano di famiglia',sos:'Torcia e SOS',gps:'Dove sono',installa:'Installare l\'app',terremoto:'Terremoto',incendi:'Incendi boschivi',mareggiate:'Mareggiate e maremoto',industriale:'Incidenti industriali',blackout:'Blackout',pandemie:'Pandemie',fonti:'Fonti'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 $('q').addEventListener('input',e=>{
   const t=e.target.value.trim().toLowerCase(),out=$('results');
   if(t.length<3){out.hidden=true;out.innerHTML='';return}
   const hits=[];
   Object.keys(titles).forEach(id=>{
-    $(id).querySelectorAll('li,p,td,figcaption,.myth b').forEach(n=>{
+    $(id).querySelectorAll('li,p,td,figcaption,.myth b,.note').forEach(n=>{
       const tx=n.textContent.replace(/\s+/g,' ').trim();
       if(tx.toLowerCase().includes(t)&&hits.length<15)hits.push({id,tx});
     });
@@ -877,7 +1166,7 @@ $('q').addEventListener('input',e=>{
 /* kit */
 const PROFILES=[['bambini','Bambini'],['anziani','Anziani o mobilità ridotta'],['farmaci','Chi prende farmaci'],['animali','Animali domestici']];
 const KIT={
-  base:[['acqua','Acqua: circa 4 litri a persona al giorno, per almeno 3 giorni',1],['cibo','Cibo a lunga conservazione che si mangia senza cuocere',1],['apri','Apriscatole manuale'],['torcia','Torcia'],['batt','Batterie di ricambio',1],['radio','Radio a pile o a manovella'],['power','Power bank carico e cavi'],['ps','Cassetta di pronto soccorso',1],['doc','Copie dei documenti in una busta impermeabile'],['soldi','Contanti in banconote piccole'],['fischio','Fischietto'],['coltello','Coltellino multiuso'],['coperta','Coperta isotermica o coperta pesante'],['masch','Mascherine FFP2 e gel igienizzante',1],['vestiti','Vestiti di ricambio e impermeabile'],['chiavi','Chiavi di riserva di casa e auto'],['numeri','Numeri utili scritti su carta'],['candeggina','Candeggina senza profumo o pastiglie per l\'acqua',1]],
+  base:[['acqua','Acqua: circa 4 litri a persona al giorno, per almeno 3 giorni',1],['cibo','Cibo a lunga conservazione che si mangia senza cuocere',1],['apri','Apriscatole manuale'],['torcia','Torcia'],['batt','Batterie di ricambio',1],['radio','Radio a pile o a manovella'],['power','Power bank carico e cavi'],['ps','Cassetta di pronto soccorso',1],['doc','Copie dei documenti in una busta impermeabile'],['soldi','Contanti in banconote piccole'],['fischio','Fischietto'],['nastro','Nastro adesivo largo (per sigillare porte e finestre)'],['termo','Termometro'],['coltello','Coltellino multiuso'],['coperta','Coperta isotermica o coperta pesante'],['masch','Mascherine FFP2 e gel igienizzante',1],['vestiti','Vestiti di ricambio e impermeabile'],['chiavi','Chiavi di riserva di casa e auto'],['numeri','Numeri utili scritti su carta'],['candeggina','Candeggina senza profumo o pastiglie per l\'acqua',1]],
   bambini:[['pannolini','Pannolini e salviette'],['latte','Latte in polvere o pappe pronte',1],['biberon','Biberon e cucchiaini puliti'],['gioco','Un gioco o un peluche che lo tranquillizza'],['fotob','Foto recente del bambino (se vi separate)']],
   anziani:[['occhiali','Occhiali di scorta'],['udito','Batterie per apparecchi acustici',1],['ausili','Ausili per camminare (bastone, deambulatore)'],['patol','Elenco delle malattie e dei medici di riferimento']],
   farmaci:[['scorta','Scorta di farmaci per alcuni giorni (chiedi al medico)',1],['ricette','Ricette e piano terapeutico'],['frigo','Borsa frigo, se un farmaco va tenuto al fresco'],['elenco','Elenco farmaci con dosi e orari']],

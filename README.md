@@ -1,6 +1,6 @@
 # Guida di sopravvivenza
 
-Web app installabile che funziona anche senza internet: allerte e alluvioni a Genova, frane, acqua potabile, fuoco, kit di emergenza, piano di famiglia, torcia SOS e GPS.
+Web app installabile che funziona anche senza internet: allerte e alluvioni a Genova, frane, terremoto, incendi boschivi, mareggiate, incidenti industriali, blackout, pandemie, acqua potabile, fuoco, kit di emergenza, piano di famiglia, torcia SOS e GPS.
 
 **Sito:** https://icetrouble-sketch.github.io/guida-sopravvivenza/
 
