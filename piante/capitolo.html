@@ -1,0 +1,51 @@
+<!-- ================= PIANTE COMMESTIBILI ================= -->
+<style>
+.pianta{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:16px 0}
+.pianta img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--line)}
+.pianta .cr{font-size:12px;color:var(--mute);padding:4px 12px 0}
+.pianta .tx{padding:4px 14px 12px}
+.pianta h3{margin:.4em 0 .1em}.pianta .sci{font-style:italic;color:var(--mute);margin:0 0 .4em}
+.pianta dl{margin:0}.pianta dt{font-weight:700;margin-top:.5em}.pianta dd{margin:0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.duo figure{margin:0;padding:8px}.duo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}
+</style>
+<section class="page" id="piante"><div class="wrap">
+  <a class="back" href="#home"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg> Indietro</a>
+  <h2>Piante commestibili</h2>
+  <p>Ogni anno in Italia ci sono intossicazioni, anche gravi, di persone convinte di aver raccolto una verdura e che invece avevano in mano una pianta velenosa. Questa pagina riporta solo <strong>dieci piante comuni in Liguria, facili da riconoscere e senza sosia velenosi pericolosi</strong>. Non sostituisce un esperto.</p>
+
+  <div class="note bad"><strong>Regola numero uno:</strong> mangia una pianta solo se sei sicuro al cento per cento di cosa sia. Nel dubbio, non mangiarla.</div>
+
+  <h3>Le regole d'oro</h3>
+  <ul class="steps">
+    <li>Riconosci la pianta da più caratteri insieme: foglie, fiori, fusto, odore. Uno solo non basta.</li>
+    <li>Controlla <strong>una foglia alla volta</strong>: basta una foglia velenosa finita nel mazzo per stare male. È così che succedono molte intossicazioni da mandragora.</li>
+    <li>Non raccogliere vicino a strade trafficate, binari, campi trattati, discariche, scarichi e dove passano i cani.</li>
+    <li>Lava tutto con acqua potabile (vedi <a href="#acqua">Acqua</a>).</li>
+    <li>La prima volta mangiane poco: anche una pianta commestibile può dare allergia.</li>
+    <li>In gravidanza, con bambini piccoli o se prendi farmaci, chiedi prima al medico.</li>
+    <li>Prendi solo una parte delle foglie e non sradicare la pianta. In Liguria alcune specie sono protette (legge regionale 9/1984) e nei parchi la raccolta può essere vietata.</li>
+  </ul>
+
+  <h3>Mai</h3>
+  <div class="ladder">
+    <div><i style="background:#d62d20"></i><p><strong>Piante con i fiori a ombrello</strong> (come il prezzemolo, la carota o il finocchio): in questa famiglia ci sono la cicuta e la cicuta acquatica, mortali e facili da confondere.</p></div>
+    <div><i style="background:#d62d20"></i><p><strong>Funghi</strong>: mai, nemmeno se ti sembrano conosciuti. Se li raccogli, falli controllare dall'ispettorato micologico dell'ASL prima di mangiarli. In Liguria la raccolta dei funghi ha regole e limiti di legge.</p></div>
+    <div><i style="background:#d62d20"></i><p><strong>Bacche che non conosci</strong>, anche se le mangiano gli uccelli. Tienile lontane dai bambini.</p></div>
+    <div><i style="background:#d62d20"></i><p><strong>"Aglio selvatico" e foglie larghe e lisce a ciuffo</strong>: l'aglio orsino si confonde con il mughetto e il colchico, entrambi velenosi.</p></div>
+    <div><i style="background:#d62d20"></i><p><strong>Borragine</strong>: è commestibile, ma da giovane la sua rosetta di foglie si confonde con quella della mandragora, molto velenosa. Per questo non è in questa guida.</p></div>
+  </div>
+  {{duo}}
+
+  <h3>Le dieci piante</h3>
+  {{schede}}
+
+  <h3>Se qualcuno sta male dopo aver mangiato una pianta</h3>
+  <ul class="steps">
+    <li>Vomito, diarrea, bocca secca, pupille dilatate, confusione, battito molto veloce: chiama subito il 112.</li>
+    <li>Per un consiglio puoi chiamare un Centro Antiveleni, attivo 24 ore su 24: Milano Niguarda <a href="tel:0266101029">02 6610 1029</a>, Pavia <a href="tel:038224444">0382 24444</a>.</li>
+    <li>Non provocare il vomito e conserva i resti della pianta e del piatto: servono ai medici per capire cosa è stato mangiato.</li>
+  </ul>
+  <p class="small">Fonti: Centro Antiveleni di Milano, ATS della Brianza e IZSLER con il Ministero della Salute, "Le intossicazioni alimentari" (2016); ATS Val Padana, allerta mandragora (2022) e "Commestibile o velenosa?"; Istituto Superiore di Sanità, elenco dei Centri Antiveleni; letteratura dermatologica sulla fotodermatite da fico (Dermatology Online Journal, 2023); Regione Liguria, L.R. 9/1984 sulla flora spontanea e L.R. 17/2014 sui funghi.</p>
+</div></section>
+

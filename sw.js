@@ -1,5 +1,5 @@
 // Cambia VERSIONE a ogni aggiornamento dell'app
-const VERSIONE='v0.7';
+const VERSIONE='v0.8';
 const FILE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',
  'fonts/barlow-latin-400-normal.woff2','fonts/barlow-latin-600-normal.woff2','fonts/barlow-condensed-latin-700-normal.woff2',
  'img/allerta.webp',
