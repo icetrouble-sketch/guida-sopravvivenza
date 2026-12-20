@@ -1,7 +1,25 @@
 // Cambia VERSIONE a ogni aggiornamento dell'app
-const VERSIONE='v0.6';
+const VERSIONE='v0.7';
 const FILE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',
- 'fonts/barlow-latin-400-normal.woff2','fonts/barlow-latin-600-normal.woff2','fonts/barlow-condensed-latin-700-normal.woff2'];
+ 'fonts/barlow-latin-400-normal.woff2','fonts/barlow-latin-600-normal.woff2','fonts/barlow-condensed-latin-700-normal.woff2',
+ 'img/allerta.webp',
+ 'img/bastone.webp',
+ 'img/dove.webp',
+ 'img/frane.webp',
+ 'img/fuoco_mat.webp',
+ 'img/fuoco_str.webp',
+ 'img/generatore.webp',
+ 'img/incendi.webp',
+ 'img/industriale.webp',
+ 'img/laccio.webp',
+ 'img/mareggiate.webp',
+ 'img/maschera.webp',
+ 'img/pls.webp',
+ 'img/rcp.webp',
+ 'img/soff_addome.webp',
+ 'img/soff_colpi.webp',
+ 'img/terremoto.webp',
+ 'img/tettoia.webp'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSIONE).then(c=>c.addAll(FILE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==VERSIONE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 // Pagina: prima la rete (così si aggiorna), se non c'è rete usa la copia salvata.
