@@ -1,6 +1,7 @@
 # Inserisce in index.html solo le icone usate (#t- = Tabler, #h- = Healthicons)
 import json,re,sys
-P='/home/claude/.iconpkgs/@iconify-json/'
+# Prima: npm i @iconify-json/tabler @iconify-json/healthicons
+P='node_modules/@iconify-json/'
 src={'t':json.load(open(P+'tabler/icons.json')),'h':json.load(open(P+'healthicons/icons.json'))}
 f=sys.argv[1];s=open(f).read()
 used=sorted(set(re.findall(r'#([th])-([a-z0-9-]+)',s)))
