@@ -25,7 +25,7 @@ for s in m.SPECIE:
         im.save(f'{REPO}/img/piante/{k}.webp', quality=80, method=6)
         lic = f'<a href="{e(c["licurl"])}">{e(c["lic"])}</a>' if c['licurl'] else e(c['lic'])
         img = (f'<img src="img/piante/{k}.webp" width="800" height="600" loading="lazy" alt="Foto di {e(s["nome"].lower())}">'
-               f'<p class="cr">Foto: {e(c["artist"] or "autore non indicato")}, <a href="{e(c["url"])}">Wikimedia Commons</a>, {lic}</p>')
+               f'<p class="cr">Foto: {e(c["artist"] or "autore non indicato")}, <a href="{e(c["url"])}">Wikimedia Commons</a>, {lic}, ritagliata</p>')
     li = ''.join(f'<li>{e(x)}</li>' for x in s['come'])
     cards.append(f'''<article class="pianta" id="p-{k}">{img}<div class="tx">
     <h3>{e(s["nome"])}</h3><p class="sci">{e(s["sci"])}</p>
