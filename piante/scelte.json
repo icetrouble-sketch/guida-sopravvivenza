@@ -5,11 +5,23 @@
  },
  "ortica": {
   "file": "cand/ortica.jpg",
-  "title": "File:2026 Estruga maior (Urtica dioica) Bosque do Banquete de Conxo. Galiza.jpg"
+  "title": "File:2026 Estruga maior (Urtica dioica) Bosque do Banquete de Conxo. Galiza.jpg",
+  "extra": {
+   "file": "cand/ortica2.jpg",
+   "title": "File:Détail d'une ortie à Grez-Doiceau 001.jpg",
+   "cy": 0.4,
+   "didascalia": "Foglie a coppie, fusto squadrato e peli urticanti",
+   "ratio": 1
+  }
  },
  "piantaggine": {
   "file": "cand/piantaggine.jpg",
-  "title": "File:20190424Plantago lanceolata1.jpg"
+  "title": "File:20190424Plantago lanceolata1.jpg",
+  "extra": {
+   "file": "cand/piantaggine2.jpg",
+   "title": "File:Plantago lanceolata plant5 (14939599861).jpg",
+   "didascalia": "La rosetta di foglie con le nervature parallele"
+  }
  },
  "rovo": {
   "file": "cand/rovo.jpg",
@@ -38,5 +50,40 @@
  "rosmarino": {
   "file": "cand/rosmarino.jpg",
   "title": "File:P1090247(4x3)-Rosmarinus officinalis (41960388224).jpg"
+ },
+ "cicuta": {
+  "file": "cand/cicuta.jpg",
+  "title": "File:Conium maculatum stem (08).jpg",
+  "didascalia": "Il fusto con le macchie rosso-viola"
+ },
+ "mandragora": {
+  "file": "cand/mandragora.jpg",
+  "title": "File:Mandragora autumnalis 255804273.jpg",
+  "cx": 0.72,
+  "ratio": 1,
+  "didascalia": "Foglie grandi e grinzose a terra, fiore viola"
+ },
+ "tasso": {
+  "file": "cand/tasso.jpg",
+  "title": "File:Taxus baccata Lviv.JPG"
+ },
+ "mughetto": {
+  "file": "cand/mughetto.jpg",
+  "title": "File:Lelietje-van-dalen (Convallaria majalis). d.j.b.jpg",
+  "cy": 0.35,
+  "ratio": 1
+ },
+ "falloide": {
+  "file": "cand/falloide.jpg",
+  "title": "File:Grüner Knollenblätterpilz Amanita phalloides.jpg",
+  "didascalia": "A sinistra si vedono lamelle bianche, anello e base a sacco"
+ },
+ "muscaria": {
+  "file": "cand/muscaria.jpg",
+  "title": "File:Fliegenpilz fly agaric Amanita muscaria.JPG"
+ },
+ "olivo": {
+  "file": "cand/olivo.jpg",
+  "title": "File:Omphalotus olearius.JPG"
  }
 }
