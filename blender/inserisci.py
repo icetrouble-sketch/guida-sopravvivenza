@@ -138,7 +138,7 @@ for key, names in PLACE:
 k = s.index('<p class="small">Se il respiro peggiora o diventa a singhiozzo')
 s = s[:k] + '<figure class="pls3d">' + svg('pls') + '<figcaption>Posizione laterale di sicurezza vista dall\'alto: testa inclinata indietro, mano sotto la guancia, braccio a terra e gamba di sopra piegati ad angolo retto.</figcaption></figure>\n  ' + s[k:]
 css = ('.v3d{margin-top:12px}.v3d svg{border-radius:10px}.pls3d .v3d{margin-top:0}'
-       '.l3{font:700 42px Barlow,system-ui,sans-serif;fill:#15191c;paint-order:stroke;stroke:#fff;stroke-width:11px;stroke-linejoin:round}'
+       '.l3{font:700 42px Archivo,sans-serif;fill:#15191c;paint-order:stroke;stroke:#fff;stroke-width:11px;stroke-linejoin:round}'
        '.l3.ok{fill:#16753f}.l3.no{fill:#b3261e}.l3.bl{fill:#1d5f8a}'
        '.v3d .ln{stroke:#15191c;stroke-width:4;fill:none}.v3d .ld{stroke:#fff;stroke-width:11;fill:none;stroke-linecap:round}.v3d .dt{fill:#15191c;stroke:#fff;stroke-width:4}'
        '.v3d .ar{stroke:#2b3741;stroke-width:12;fill:none;stroke-linecap:round;stroke-linejoin:round}')
