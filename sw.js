@@ -1,5 +1,5 @@
 // Cambia VERSIONE a ogni aggiornamento dell'app
-const VERSIONE='v2.0';
+const VERSIONE='v2.1';
 const FILE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',
  'fonts/archivo-latin-wdth-normal.woff2','fonts/source-serif-4-latin-400-italic.woff2','carta/sestri.json','carta/ombra.webp','carta/curve.svg',
  'img/piante/cicoria.webp','img/piante/cicuta.webp','img/piante/corbezzolo.webp','img/piante/falloide.webp','img/piante/fico.webp','img/piante/fragola.webp','img/piante/malva.webp','img/piante/mandragora.webp','img/piante/mughetto.webp','img/piante/muscaria.webp','img/piante/olivo.webp','img/piante/ortica.webp','img/piante/ortica2.webp','img/piante/piantaggine.webp','img/piante/piantaggine2.webp','img/piante/rosmarino.webp','img/piante/rovo.webp','img/piante/tarassaco.webp','img/piante/tasso.webp','img/allerta.webp',
@@ -20,15 +20,26 @@ const FILE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.pn
  'img/soff_colpi.webp',
  'img/terremoto.webp',
  'img/tettoia.webp'];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSIONE).then(c=>c.addAll(FILE)).then(()=>self.skipWaiting()))});
+self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSIONE).then(c=>c.addAll(FILE.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==VERSIONE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
-// Pagina: prima la rete (così si aggiorna), se non c'è rete usa la copia salvata.
+// Pagina dell'app: prima la rete (così si aggiorna). Se la rete manca, è lenta (oltre 4 secondi)
+// o risponde con un errore, si apre la copia salvata. Si salva solo la pagina dell'app, e solo se è arrivata bene.
 // Altri file: prima la copia salvata.
+const CASA=new URL('./',location).pathname;
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
+  const u=new URL(r.url);if(u.origin!==location.origin)return;
   if(r.mode==='navigate'){
-    e.respondWith(fetch(r).then(res=>{const c=res.clone();caches.open(VERSIONE).then(x=>x.put('index.html',c));return res}).catch(()=>caches.match('index.html')));
+    if(u.pathname!==CASA&&u.pathname!==CASA+'index.html')return;
+    const salvata=()=>caches.match('index.html');
+    const rete=fetch(r).then(async res=>{if(res.ok&&!res.redirected){const c=res.clone(),x=await caches.open(VERSIONE);await x.put('index.html',c)}return res});
+    e.waitUntil(rete.catch(()=>{}));
+    e.respondWith((async()=>{
+      const res=await Promise.race([rete.catch(()=>null),new Promise(f=>setTimeout(f,4000,null))]);
+      if(res&&res.ok)return res;
+      return await salvata()||res||rete;
+    })());
     return;
   }
-  e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok&&new URL(r.url).origin===location.origin){const c=res.clone();caches.open(VERSIONE).then(x=>x.put(r,c))}return res})));
+  e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>{if(res.ok){const c=res.clone();caches.open(VERSIONE).then(x=>x.put(r,c))}return res})));
 });
