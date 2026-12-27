@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guida di sopravvivenza</title>
 <meta name="description" content="Guida di sopravvivenza e sicurezza che funziona anche senza internet: allerte e alluvioni a Genova, frane, terremoto, incendi, mareggiate, incidenti industriali, blackout, pandemie, acqua, fuoco, kit, piano di famiglia, torcia SOS e GPS.">
-<meta name="theme-color" content="#1b3328">
+<meta name="theme-color" content="#20282c">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,12 +14,12 @@
 <style>
 @font-face{font-family:Archivo;src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-/* Regola cartografica: Archivo (dritto) = terra, titoli, azioni. Source Serif corsivo = acqua, natura, note a margine.
+/* Caratteri: Archivo ovunque. Source Serif corsivo solo per i nomi latini e per le acque sulla carta.
    Colori: segnale = dove sei e cosa fare adesso; rosso = pericolo o divieto; verde = sicuro. Nessun altro uso. */
 :root{color-scheme:light dark;
---fondo:light-dark(#efece0,#141b18);--card:light-dark(#f8f5ec,#1b2420);--ink:light-dark(#1d2522,#e8e5d7);--mute:light-dark(#566058,#a5afa3);--line:light-dark(#cbc9b7,#36443c);
---foresta:light-dark(#1b3328,#0e1512);--foresta2:light-dark(#2a4a3b,#1f2e27);--avorio:#f1eddf;--salvia:light-dark(#7f927d,#8da08a);--tinta:light-dark(#dbe0d0,#25322c);--sabbia:light-dark(#e2dac5,#2b2d26);
---segnale:#c4470e;--segno:light-dark(#c4470e,#eb9a63);--acc:#c4470e;--acc2:light-dark(#96400f,#eb9a63);--ok:light-dark(#22693f,#6fc592);--bad:light-dark(#b02a1c,#ff8a7c);
+--fondo:light-dark(#fff,#161c1f);--card:light-dark(#f1f4f4,#20282c);--ink:light-dark(#1b2326,#edf2f2);--mute:light-dark(#55626a,#bac6ca);--line:light-dark(#cbd4d6,#3a474d);
+--foresta:#20282c;--avorio:#fff;--salvia:light-dark(#73868e,#8fa1a8);--tinta:light-dark(#e6eced,#2a3439);
+--segnale:#c4470e;--segno:light-dark(#c4470e,#ff9f66);--acc2:light-dark(#a63a08,#ff9f66);--ok:light-dark(#22693f,#6fc592);--bad:light-dark(#b02a1c,#ff8a7c);
 --barra:0px;--testa:56px;--largo:16px;--curva:cubic-bezier(.2,.7,.2,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -30,7 +30,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 a{color:var(--acc2);text-underline-offset:.18em;text-decoration-thickness:1px}
 strong,b{font-weight:660}
 button,input,select,textarea{font:inherit;font-size:17px;color:inherit}
-.az{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 18px;border:1.5px solid var(--ink);border-radius:3px;background:none;color:var(--ink);font-weight:640;text-decoration:none;cursor:pointer;transition:transform .12s var(--curva),background-color .15s}
+.az{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:10px 18px;border:1.5px solid var(--ink);border-radius:6px;background:none;color:var(--ink);font-weight:640;text-decoration:none;cursor:pointer;transition:transform .12s var(--curva),background-color .15s}
 .az:active,.bar a:active,.riga:active{transform:scale(.975)}
 .az.forte{background:var(--segnale);border-color:var(--segnale);color:#fff}
 @media(hover:hover){.az:hover{background:var(--tinta)}.az.forte:hover{background:#a83b0a}}
@@ -49,12 +49,12 @@ button,input,select,textarea{font:inherit;font-size:17px;color:inherit}
 .brand{flex:1;display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:680;font-stretch:112%;font-size:17px;white-space:nowrap;overflow:hidden}
 .brand svg{width:27px;height:27px;flex:none}
 .brand span{overflow:hidden;text-overflow:ellipsis;transition:opacity .15s}
-.tasto{width:48px;height:48px;display:grid;place-items:center;border:0;background:none;color:inherit;cursor:pointer;border-radius:3px}
+.tasto{width:48px;height:48px;display:grid;place-items:center;border:0;background:none;color:inherit;cursor:pointer;border-radius:6px}
 .tasto .ic{width:23px;height:23px}
 @media(hover:hover){.tasto:hover{background:#ffffff14}}
 .atlante,.top .chiama{display:none}
 .bar{position:fixed;inset:auto 0 0;z-index:9;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1.15fr;background:var(--foresta);color:var(--avorio);padding-bottom:env(safe-area-inset-bottom);view-transition-name:barra}
-.bar a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:66px;color:#c3cdbf;text-decoration:none;font-size:13px;font-weight:560;transition:transform .12s var(--curva),color .15s}
+.bar a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:66px;color:#bac6ca;text-decoration:none;font-size:13px;font-weight:560;transition:transform .12s var(--curva),color .15s}
 .bar a .ic{width:24px;height:24px}
 .bar a::before{content:"";position:absolute;top:0;left:22%;right:22%;height:3px;background:var(--avorio);transform:scaleX(0);transition:transform .28s var(--curva)}
 .bar a[aria-current]{color:var(--avorio)}.bar a[aria-current]::before{transform:none}
@@ -63,12 +63,6 @@ button,input,select,textarea{font:inherit;font-size:17px;color:inherit}
 .bar :focus-visible{outline-offset:-5px;outline-color:var(--avorio)}
 
 /* ---- qui (home) ---- */
-.sito{position:relative;height:min(56svh,470px);background:var(--tinta);overflow:hidden}
-.sito canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.sito>a.apri{position:absolute;inset:0;z-index:1}
-.cartiglio{position:absolute;left:0;bottom:0;z-index:2;background:var(--fondo);padding:14px 20px 4px var(--largo);max-width:86%;pointer-events:none}
-.cartiglio h1{font-size:clamp(33px,9.4vw,52px);font-stretch:116%;font-weight:720;line-height:1}
-.cartiglio p{margin:7px 0 0;font-size:16px;color:var(--mute)}
 .due{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 0}
 .due .az{min-height:56px;padding:8px}
 .blocco{margin-top:52px}
@@ -85,11 +79,11 @@ button,input,select,textarea{font:inherit;font-size:17px;color:inherit}
 .assetto a{color:inherit;text-decoration:none;display:block}
 .quadro{display:grid;gap:30px}
 .quadro b.dato{display:block;font-size:22px;font-weight:660;font-stretch:108%;line-height:1.2}
-.quadro .nota{display:block;font-size:15.5px;color:#b9c5b6;margin-top:4px;line-height:1.4}
+.quadro .nota{display:block;font-size:15.5px;color:#bac6ca;margin-top:4px;line-height:1.4}
 .regolo{display:flex;gap:3px;height:30px;align-items:flex-end;margin-bottom:11px}
 .regolo i{flex:1;height:14px;background:#ffffff38;transition:height .3s var(--curva),background-color .2s}
 .regolo i:nth-child(5n+1){height:20px}
-.regolo i.si{background:#dfe6d2;height:30px}
+.regolo i.si{background:#fff;height:30px}
 .luce svg{display:block;width:100%;height:auto;margin-bottom:8px;overflow:visible}
 .elenco{font-size:clamp(23px,6.3vw,34px);font-weight:640;font-stretch:108%;line-height:1.32;letter-spacing:-.01em;margin:16px 0 0;text-wrap:wrap}
 .elenco a{color:var(--ink);text-decoration-color:var(--salvia);text-decoration-thickness:2px;text-underline-offset:.2em}
@@ -112,7 +106,7 @@ button,input,select,textarea{font:inherit;font-size:17px;color:inherit}
 @media(hover:hover){.voce b{transition:color .15s}.voce:hover b{color:var(--acc2)}}
 .pronto{background:var(--foresta);color:var(--avorio);margin:0 calc(var(--largo)*-1) 34px;padding:26px var(--largo) 28px}
 .pronto h2{font-size:33px;font-stretch:114%}.pronto h2 a{color:inherit;text-decoration:none}
-.pronto p{color:#b9c5b6;margin:8px 0 16px;max-width:52ch}
+.pronto p{color:#bac6ca;margin:8px 0 16px;max-width:52ch}
 .pronto ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px}
 .pronto li{break-inside:avoid;border-top:1px solid #ffffff2b}
 .pronto li a{display:flex;align-items:center;min-height:50px;padding:6px 0;color:inherit;text-decoration:none;font-weight:600;line-height:1.2}
@@ -133,7 +127,7 @@ button,input,select,textarea{font:inherit;font-size:17px;color:inherit}
 .cap::before{content:"";position:absolute;inset:0;background:var(--foresta);opacity:.8}
 .cap .wrap{position:relative;padding-top:8px;padding-bottom:26px}
 .cap h2{font-size:clamp(37px,10.4vw,66px);font-stretch:116%;font-weight:720;line-height:1;margin-top:26px;overflow-wrap:break-word;hyphens:auto}
-.back{display:inline-flex;align-items:center;gap:6px;min-height:48px;color:#cbd5c6;text-decoration:none;font-weight:560}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:48px;color:#bac6ca;text-decoration:none;font-weight:560}
 @media(hover:hover){.back:hover{color:#fff}}
 .corpo{max-width:1120px;margin:0 auto;padding:0 var(--largo) 64px}
 .testo{max-width:720px}
@@ -172,7 +166,7 @@ figcaption{font-size:16px;line-height:1.5;margin-top:14px;padding-top:12px;borde
 .l3{font:700 42px Archivo,sans-serif;font-stretch:86%;fill:#15191c;paint-order:stroke;stroke:#fff;stroke-width:11px;stroke-linejoin:round}.l3.ok{fill:#16753f}.l3.no{fill:#b3261e}.l3.bl{fill:#1d5f8a}.v3d .ln{stroke:#15191c;stroke-width:4;fill:none}.v3d .ld{stroke:#fff;stroke-width:11;fill:none;stroke-linecap:round}.v3d .dt{fill:#15191c;stroke:#fff;stroke-width:4}.v3d .ar{stroke:#2b3741;stroke-width:12;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .myth{display:block;border-top:1px solid var(--line);padding:18px 0 4px}
 .myth>.ic{display:none}
-.myth b{display:block;font:italic 400 24px/1.25 "Source Serif 4",Georgia,serif;color:var(--mute)}
+.myth b{display:block;font-size:21px;line-height:1.25;font-weight:620;color:var(--mute)}
 .myth p{margin:8px 0 14px}
 .flow{display:grid;grid-template-columns:1fr 1fr;gap:24px 16px;margin:20px 0}
 .flow div{border-top:4px solid var(--salvia);padding-top:12px;font-size:16px;line-height:1.4}
@@ -216,9 +210,9 @@ th:first-child,td:first-child{padding-left:0}
 .misura .regolo i{background:var(--line);height:10px}.misura .regolo i:nth-child(5n+1){height:15px}.misura .regolo i.si{background:var(--ok);height:24px}
 .misura p{margin:0;font-weight:640}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 8px}
-.chips label{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 12px;border:1.5px solid var(--line);border-radius:3px;cursor:pointer;line-height:1.2;font-weight:580;font-size:16px;transition:background-color .15s,border-color .15s}
+.chips label{display:flex;align-items:center;gap:10px;min-height:54px;padding:8px 12px;border:1.5px solid var(--line);border-radius:6px;cursor:pointer;line-height:1.2;font-weight:580;font-size:16px;transition:background-color .15s,border-color .15s}
 .chips label:has(:checked){background:var(--tinta);border-color:var(--ink)}
-input[type=checkbox]{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:3px;background:var(--card);cursor:pointer;display:grid;place-items:center;transition:background-color .15s,border-color .15s}
+input[type=checkbox]{appearance:none;flex:none;width:28px;height:28px;margin:0;border:2px solid var(--mute);border-radius:6px;background:var(--card);cursor:pointer;display:grid;place-items:center;transition:background-color .15s,border-color .15s}
 input[type=checkbox]::after{content:"";width:14px;height:7px;border:solid var(--fondo);border-width:0 0 3px 3px;transform:translateY(-2px) rotate(-45deg) scale(0);transition:transform .22s var(--curva)}
 input[type=checkbox]:checked{background:var(--ok);border-color:var(--ok)}
 input[type=checkbox]:checked::after{transform:translateY(-2px) rotate(-45deg) scale(1)}
@@ -228,7 +222,7 @@ input[type=checkbox]:checked::after{transform:translateY(-2px) rotate(-45deg) sc
 .item>label{padding:9px 0;cursor:pointer;line-height:1.35;transition:color .15s}
 .item:has(>:checked)>label{color:var(--mute)}
 .item .scad{grid-column:2;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mute);padding-bottom:8px;flex-wrap:wrap}
-.item input[type=date]{min-height:44px;border:1px solid var(--line);border-radius:3px;background:var(--card);padding:0 10px;font-size:16px}
+.item input[type=date]{min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--card);padding:0 10px;font-size:16px}
 .item .w{font-size:15px;font-weight:640}
 .w.late{color:var(--bad)}.w.soon{color:var(--acc2)}.w.okd{color:var(--ok)}
 
@@ -250,9 +244,9 @@ input[type=checkbox]:checked::after{transform:translateY(-2px) rotate(-45deg) sc
 /* ---- torcia e SOS ---- */
 .lampada{background:var(--foresta);color:var(--avorio);margin:0 calc(var(--largo)*-1);padding:26px var(--largo) 30px}
 .morse{display:flex;gap:7px;align-items:center;margin:0 0 10px}
-.morse i{display:block;height:15px;background:#f3d9a4;flex:1}.morse i.l{flex:3}
+.morse i{display:block;height:15px;background:#ffd9c2;flex:1}.morse i.l{flex:3}
 .morse span{flex:1.4}
-.lampada .small{color:#b9c5b6}
+.lampada .small{color:#bac6ca}
 .big{display:grid;gap:10px;margin:20px 0 0}
 .big button{text-align:left;line-height:1.2;min-height:76px;justify-content:flex-start;padding:10px 20px;font-size:22px;font-stretch:108%;color:var(--avorio);border-color:#ffffff66}
 .big button .ic{width:30px;height:30px;margin-right:6px}
@@ -268,9 +262,9 @@ input[type=checkbox]:checked::after{transform:translateY(-2px) rotate(-45deg) sc
 .tavola canvas:active{cursor:grabbing}.tavola.punta canvas{cursor:crosshair}
 .tavola canvas:focus-visible{outline-offset:-4px}
 .comandi{position:absolute;right:12px;top:34px;display:grid;gap:8px;z-index:2}
-.comandi button{width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:3px;background:var(--foresta);color:var(--avorio);cursor:pointer;transition:transform .12s}
+.comandi button{width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:6px;background:var(--foresta);color:var(--avorio);cursor:pointer;transition:transform .12s}
 .comandi button:active{transform:scale(.93)}
-.comandi button[aria-expanded=true]{background:var(--avorio);color:#1b3328}
+.comandi button[aria-expanded=true]{background:var(--avorio);color:#20282c}
 .io{position:absolute;left:0;top:0;width:20px;height:20px;margin:-10px;border-radius:50%;background:var(--segnale);border:3px solid #fff;pointer-events:none;z-index:1}
 .io::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid var(--segnale);animation:eco 2.2s var(--curva) infinite}
 @keyframes eco{from{transform:scale(1);opacity:.9}to{transform:scale(3);opacity:0}}
@@ -302,13 +296,13 @@ dialog.cerca{border:0;padding:0;margin:0;width:100%;max-width:none;height:100dvh
 dialog.cerca[open]{animation:cala .22s var(--curva)}@keyframes cala{from{opacity:0;transform:translateY(-14px)}}
 .cerca .campo{position:sticky;top:0;background:var(--foresta);color:var(--avorio);display:flex;align-items:center;gap:4px;padding:calc(6px + env(safe-area-inset-top)) 6px 6px var(--largo);z-index:1}
 .cerca input{flex:1;min-height:54px;border:0;background:none;color:inherit;font-size:20px;font-weight:560;outline:none}
-.cerca input::placeholder{color:#a9b8a8}.cerca input::-webkit-search-cancel-button{display:none}
+.cerca input::placeholder{color:#bac6ca}.cerca input::-webkit-search-cancel-button{display:none}
 .esiti{max-width:760px;margin:0 auto;padding:12px var(--largo) 60px}
 .esiti a{display:block;padding:15px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.4}
 .esiti a b{display:block;font-stretch:106%;color:var(--acc2);margin-bottom:2px}
 mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 .trovato{animation:trova 2.4s ease-out}@keyframes trova{0%,45%{background:light-dark(#f3cf9a,#6b4418)}to{background:transparent}}
-.toast{position:fixed;left:50%;top:calc(66px + env(safe-area-inset-top));z-index:15;transform:translate(-50%,-20px);opacity:0;visibility:hidden;background:var(--ink);color:var(--fondo);padding:13px 20px;font-weight:600;width:max-content;max-width:calc(100vw - 32px);transition:opacity .18s,transform .25s var(--curva),visibility .25s}
+.toast{position:fixed;box-shadow:0 0 0 1px #ffffff40;left:50%;top:calc(66px + env(safe-area-inset-top));z-index:15;transform:translate(-50%,-20px);opacity:0;visibility:hidden;background:var(--ink);color:var(--fondo);padding:13px 20px;font-weight:600;width:max-content;max-width:calc(100vw - 32px);transition:opacity .18s,transform .25s var(--curva),visibility .25s}
 .toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
 
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.18s}
@@ -342,14 +336,12 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
  .wrap,.corpo{margin-left:0;max-width:1180px}.lettura{margin-left:0}
  .atlante{display:block;padding:4px 24px 20px;flex:1}
  .atlante h2{font-size:15px;font-stretch:100%;font-weight:560;letter-spacing:0;margin:18px 0 4px}
- .atlante h2 a{color:#a9b8a8;text-decoration:none}.atlante h2 a:hover,.atlante h2 a[aria-current]{color:#fff}
- .atlante a.v{display:block;padding:5px 0 5px 14px;margin-left:-14px;color:#dfe4d6;text-decoration:none;font-size:16px;font-weight:520;line-height:1.3;border-left:3px solid transparent;transition:border-color .2s,color .15s}
+ .atlante h2 a{color:#bac6ca;text-decoration:none}.atlante h2 a:hover,.atlante h2 a[aria-current]{color:#fff}
+ .atlante a.v{display:block;padding:5px 0 5px 14px;margin-left:-14px;color:#bac6ca;text-decoration:none;font-size:16px;font-weight:520;line-height:1.3;border-left:3px solid transparent;transition:border-color .2s,color .15s}
  .atlante a.v:hover{color:#fff;border-color:#ffffff55}
- .atlante a.v[aria-current]{color:#fff;font-weight:660;border-color:#e27a3f}
+ .atlante a.v[aria-current]{color:#fff;font-weight:660;border-color:#ff9f66}
  .top .chiama{display:flex;position:sticky;bottom:0;flex:none;align-items:center;justify-content:center;gap:10px;min-height:62px;background:var(--segnale);color:#fff;text-decoration:none;font-weight:700;font-size:20px;font-stretch:106%}
  .top :focus-visible{outline-color:var(--avorio);outline-offset:-3px}
- .sito{height:min(62vh,600px)}
- .cartiglio{padding:22px 36px 4px var(--largo)}
  .corpo{display:grid;grid-template-columns:minmax(0,720px) minmax(0,1fr);gap:0 56px}
  .testo{grid-column:1;grid-row:1}
  .salti{grid-column:2;grid-row:1;position:sticky;top:28px;align-self:start;flex-direction:column;gap:0;margin:30px 0 0;padding:0;border:0;max-height:calc(100vh - 56px);overflow-y:auto;background:none}
@@ -366,8 +358,83 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
  .tavola{height:calc(100vh - 210px)}
  .lettura{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;max-width:1120px;padding-bottom:50px}.ritrovi{margin-top:0}
  dialog.cerca{width:min(760px,90vw);height:auto;max-height:80vh;margin:9vh auto auto}
- dialog.cerca::backdrop{background:#0e1512b0}
+ dialog.cerca::backdrop{background:#0f1416b0}
  .toast{top:28px;margin-left:calc(var(--barra)/2)}
+}
+
+/* ---- v3.0: foto di sfondo ---- */
+.scura{color-scheme:dark;background:var(--foresta);color:#fff;--ink:#fff;--mute:#bac6ca;--line:#3a474d;--fondo:#20282c;--tinta:#2e393e;--salvia:#8fa1a8;--segno:#ff9f66;--acc2:#ff9f66}
+.scura.on{min-height:100svh;margin-bottom:-68px;padding-bottom:68px}
+.sfondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.velo{position:absolute;inset:0}
+.apertura{position:relative;overflow:hidden;margin-top:calc(-1*var(--testa) - env(safe-area-inset-top));padding-top:calc(var(--testa) + env(safe-area-inset-top))}
+.apertura .wrap{position:relative;width:100%}
+.apertura .velo{background:linear-gradient(180deg,#141b1fc7 0,#141b1f33 96px,#141b1f1f 38%,#141b1fa8 60%,#141b1ff2 100%)}
+.apertura.casa{display:flex;align-items:flex-end;min-height:min(44svh,390px)}
+.apertura.casa .wrap{padding-bottom:22px;padding-top:120px}
+.apertura h1{font-size:clamp(39px,10.8vw,72px);font-stretch:112%;font-weight:760;line-height:.98;letter-spacing:-.02em}
+.apertura p{margin:8px 0 0;font-size:16.5px;font-weight:500}
+.apertura .az{background:#fff;color:#1b2326;border-color:#fff}
+.apertura.testa .velo{background:linear-gradient(180deg,#141b1fc7,#141b1f73 45%,#141b1fe0)}
+.apertura.testa .wrap{padding-top:44px;padding-bottom:22px}
+/* la barra in alto resta trasparente finché si vede la foto */
+.top{transition:background-color .2s}
+@media(max-width:999px){body.sufoto .top{background:transparent}}
+#home .blocco:first-child{margin-top:18px}
+#home .casi{grid-template-columns:1fr 1fr;gap:0 18px;margin-top:12px}
+#home .casi h3{font-size:15px;margin-bottom:8px}
+#home .riga{min-height:54px;gap:10px;padding:6px 0;font-size:16.5px;font-stretch:94%;font-weight:600}
+#home .riga .ic{width:22px;height:22px}#home .riga .va{display:none}#home .riga:last-child{border-bottom:0}
+#home .assetto{background:#161c1f}
+.fasce{display:grid;gap:3px}
+.fascia{position:relative;display:flex;align-items:flex-end;min-height:152px;overflow:hidden;color:#fff;text-decoration:none}
+.fascia .velo{background:linear-gradient(180deg,#141b1f14 0,#141b1f6b 40%,#141b1fe6 100%)}
+.fascia .sfondo{transition:transform .5s var(--curva)}
+@media(hover:hover){.fascia:hover .sfondo{transform:scale(1.03)}}
+.fascia>span:last-child{position:relative;padding:40px var(--largo) 14px}
+.fascia b{display:block;font-size:26px;font-weight:720;font-stretch:110%;line-height:1.08;letter-spacing:-.01em}
+.fascia i{display:block;font-style:normal;font-size:18px;font-weight:560;line-height:1.25;margin-top:3px;color:#ffd9c2}
+.fascia:focus-visible{outline-offset:-5px;outline-color:#fff}
+.scura .indice{padding-block:0 56px}
+.scura .titolo{font-size:clamp(46px,12.8vw,72px);font-stretch:112%;font-weight:760;letter-spacing:-.02em}
+.scura .wrap.primo{padding-top:16px;padding-bottom:20px}.scura .sotto{margin:10px 0 0;max-width:46ch;color:#bac6ca;font-size:17px}
+.scura .apertura .sotto{color:#fff}
+.scura .voce:first-child,.scura .indice.pr .voce:nth-child(2){border-top:1px solid var(--line)}
+.scura .voce .fai{color:#ffd9c2;font-size:18px}
+.scura .fasce+.wrap .voce:first-child{border-top:0}
+.scura .pronto{background:#fff;color:#1b2326;border-top:6px solid var(--segnale);margin-block:0 3px;margin-inline:0;padding-top:20px;--ink:#1b2326}
+.scura .pronto h2{font-size:30px;font-weight:720}.scura .pronto p{color:#55626a}.scura .pronto li{border-color:#cbd4d6}
+.scura .pronto li a{font-stretch:96%}
+.cap{background-color:var(--foresta);background-size:900px}
+.cap::before{opacity:.86}
+.cap h2{font-size:clamp(39px,11vw,68px);font-stretch:112%;font-weight:760;letter-spacing:-.02em}
+.cap.foto{background:var(--foresta);margin-top:calc(-1*var(--testa) - env(safe-area-inset-top));padding-top:calc(var(--testa) + env(safe-area-inset-top));overflow:hidden}
+.cap.foto::before{z-index:1;opacity:1;background:linear-gradient(180deg,#141b1fc2 0,#141b1f2e 32%,#141b1f1f 50%,#141b1fe0 100%)}
+.cap.foto .wrap{z-index:2;min-height:min(42svh,316px);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between}
+.back{color:#fff}
+.page:has(.subito) .cap{border-bottom:6px solid var(--segnale)}
+.subito{background:none;border-top:0;margin:14px 0 30px;padding:0}
+.testo .subito h3{font-size:19px;font-weight:680;margin-bottom:10px}
+.page .testo .subito ul{counter-reset:s}
+.page .testo .subito ul>li,.page .testo .subito ul>li:first-child{counter-increment:s;padding:13px 0 13px 34px;font-size:20px;line-height:1.28;font-weight:640;border-top:1px solid var(--line)}
+.page .testo .subito ul>li:last-child{border-bottom:1px solid var(--line)}
+.page .testo .subito ul>li::before{display:block;content:"";position:absolute;left:0;top:25px;width:16px;height:4px;background:var(--segno)}
+:is(#incendi,#orientamento,#mareggiate,#industriale,#piante) .testo .subito ul>li::before{content:counter(s);top:13px;width:auto;height:auto;background:none;color:var(--acc2);font-weight:760}
+.testo>.subito+p{margin-top:0!important}
+@media(min-width:640px){
+ .fasce{grid-template-columns:1fr 1fr}.fascia{min-height:220px}
+ #home .casi{gap:0 40px}#home .riga{font-size:18px}
+}
+@media(min-width:1000px){
+ .scura.on{margin-bottom:0;padding-bottom:0;min-height:100vh}
+ body{padding-bottom:0}
+ .apertura.casa{min-height:min(60vh,560px)}.apertura.testa .wrap{padding-top:90px;padding-bottom:34px}
+ .scura .wrap.primo{padding-top:44px;padding-bottom:28px}
+ .cap.foto .wrap{min-height:min(48vh,400px)}
+ .fascia{min-height:250px}
+ .scura .pronto{padding:28px 40px 34px}
+ .scura .voce .fai{font-size:19px}
+ .top{border-right:1px solid #3a474d}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media print{.top,.bar,.salti,.toast{display:none!important}body{padding:0}}
@@ -395,14 +462,9 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </nav>
 
 <!-- ================= HOME ================= -->
-<section class="page" id="home">
-  <div class="sito">
-    <canvas id="cartaHome" role="img" aria-label="Carta topografica di Genova ponente: costa, curve di livello, quartieri e cime"></canvas>
-    <a class="apri" href="#gps" aria-label="Apri la carta di Genova ponente"></a>
-    <div class="cartiglio"><h1>Sestri Ponente</h1><p id="sitoP">Genova. Tocca la carta per aprirla.</p></div>
-  </div>
+<section class="page scura" id="home">
+  <div class="apertura casa"><img class="sfondo" src="img/sfondi/gazzo.webp" alt="" width="1525" height="452" style="object-position:63% 50%"><div class="velo"></div><div class="wrap"><h1>Sestri Ponente</h1><p id="sitoP">Genova</p><div class="due"><a class="az" href="#gps"><svg class="ic" aria-hidden="true"><use href="#t-current-location"/></svg>Dove sono</a><a class="az" href="#sos"><svg class="ic" aria-hidden="true"><use href="#t-bulb"/></svg>Torcia e SOS</a></div></div></div>
   <div class="wrap">
-    <div class="due"><a class="az" href="#gps"><svg class="ic" aria-hidden="true"><use href="#t-current-location"/></svg>Dove sono</a><a class="az" href="#sos"><svg class="ic" aria-hidden="true"><use href="#t-bulb"/></svg>Torcia e SOS</a></div>
     <section class="blocco"><h2>Che cosa succede?</h2>
       <div class="casi"><div><h3>A una persona</h3><a class="riga" href="#ps-rcp"><svg class="ic" aria-hidden="true"><use href="#t-heartbeat"/></svg>Qualcuno non respira<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#ps-soff"><svg class="ic" aria-hidden="true"><use href="#t-lungs"/></svg>Qualcuno soffoca<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#ps-emo"><svg class="ic" aria-hidden="true"><use href="#t-droplet"/></svg>Perde molto sangue<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#ps-ust"><svg class="ic" aria-hidden="true"><use href="#t-flame"/></svg>Si è ustionato<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#f-male"><svg class="ic" aria-hidden="true"><use href="#t-mushroom"/></svg>Sta male per un fungo<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#p-male"><svg class="ic" aria-hidden="true"><use href="#t-leaf"/></svg>Sta male per una pianta<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a></div><div><h3>Intorno a te</h3><a class="riga" href="#allerta"><svg class="ic" aria-hidden="true"><use href="#t-flood"/></svg>L'acqua sale in strada<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#terremoto"><svg class="ic" aria-hidden="true"><use href="#t-activity"/></svg>La terra trema<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#incendi"><svg class="ic" aria-hidden="true"><use href="#t-trees"/></svg>Vedo fumo o fiamme nel bosco<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#industriale"><svg class="ic" aria-hidden="true"><use href="#t-building-factory-2"/></svg>È scattato un allarme industriale<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#blackout"><svg class="ic" aria-hidden="true"><use href="#t-bulb-off"/></svg>Manca la corrente<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a><a class="riga" href="#orientamento"><svg class="ic" aria-hidden="true"><use href="#t-compass"/></svg>Mi sono perso<svg class="ic va" aria-hidden="true"><use href="#t-chevron-right"/></svg></a></div></div>
     </section>
@@ -425,12 +487,10 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </section>
 
 <!-- ================= INDICI ================= -->
-<section class="page" id="rischi"><div class="wrap indice">
-  <h1 class="titolo">Rischi</h1><p class="sotto">Otto situazioni possibili a Genova e la prima cosa da ricordare per ognuna.</p>
-  <div><a class="voce" href="#allerta"><svg class="ic" aria-hidden="true"><use href="#t-flood"/></svg><b>Allerta meteo e alluvioni</b><span class="fai serif">Sali, non scendere.</span><small>Colori, avvisi, cosa fare prima, durante e dopo</small></a><a class="voce" href="#frane"><svg class="ic" aria-hidden="true"><use href="#t-mountain"/></svg><b>Frane</b><span class="fai serif">Di lato e verso l'alto.</span><small>Segnali da notare e come mettersi al sicuro</small></a><a class="voce" href="#terremoto"><svg class="ic" aria-hidden="true"><use href="#t-activity"/></svg><b>Terremoto</b><span class="fai serif">Riparati finché trema, poi esci.</span><small>Dove ripararsi, cosa fare prima e dopo la scossa</small></a><a class="voce" href="#incendi"><svg class="ic" aria-hidden="true"><use href="#t-trees"/></svg><b>Incendi boschivi</b><span class="fai serif">Mai dalla parte dove va il vento.</span><small>Chi chiamare e da che parte scappare</small></a><a class="voce" href="#mareggiate"><svg class="ic" aria-hidden="true"><use href="#t-ripple"/></svg><b>Mareggiate e maremoto</b><span class="fai serif">Lontano da moli e scogliere.</span><small>I tre segnali del maremoto e gli avvisi di mareggiata</small></a><a class="voce" href="#industriale"><svg class="ic" aria-hidden="true"><use href="#t-building-factory-2"/></svg><b>Incidenti industriali</b><span class="fai serif">Entra e chiudi tutto.</span><small>Depositi di Multedo, rifugio al chiuso ed evacuazione</small></a><a class="voce" href="#blackout"><svg class="ic" aria-hidden="true"><use href="#t-bulb-off"/></svg><b>Blackout</b><span class="fai serif">Frigo chiuso, torce accese.</span><small>Cosa fare senza corrente, cibo in frigo, generatori</small></a><a class="voce" href="#pandemie"><svg class="ic" aria-hidden="true"><use href="#t-virus"/></svg><b>Pandemie</b><span class="fai serif">Telefona prima di andare dal medico.</span><small>Scorte, mani, mascherina, quando chiamare il 112</small></a></div>
-</div></section>
-<section class="page" id="manuale"><div class="wrap indice">
-  <h1 class="titolo">Manuale</h1><p class="sotto">Le tecniche: prima le persone, poi acqua, calore e direzione.</p>
+<section class="page scura" id="rischi"><div class="wrap primo"><h1 class="titolo">Rischi</h1><p class="sotto">Otto situazioni possibili a Genova e la prima cosa da ricordare per ognuna.</p></div>
+  <div class="fasce"><a class="fascia" href="#allerta"><img class="sfondo" src="img/sfondi/sestri.webp" alt="" width="507" height="379" style="object-position:50% 80%" loading="lazy"><span class="velo"></span><span><b>Allerta meteo e alluvioni</b><i>Sali, non scendere.</i></span></a><a class="fascia" href="#incendi"><img class="sfondo" src="img/sfondi/boccadasse.webp" alt="" width="983" height="736" style="object-position:78% 32%" loading="lazy"><span class="velo"></span><span><b>Incendi boschivi</b><i>Mai dalla parte dove va il vento.</i></span></a><a class="fascia" href="#mareggiate"><img class="sfondo" src="img/sfondi/mare.webp" alt="" width="1015" height="675" style="object-position:75% 30%" loading="lazy"><span class="velo"></span><span><b>Mareggiate e maremoto</b><i>Lontano da moli e scogliere.</i></span></a><a class="fascia" href="#frane"><img class="sfondo" src="img/sfondi/puntamartin.webp" alt="" width="1015" height="760" style="object-position:40% 22%" loading="lazy"><span class="velo"></span><span><b>Frane</b><i>Di lato e verso l'alto.</i></span></a></div>
+  <div class="wrap indice"><a class="voce" href="#terremoto"><svg class="ic" aria-hidden="true"><use href="#t-activity"/></svg><b>Terremoto</b><span class="fai">Riparati finché trema, poi esci.</span><small>Dove ripararsi, cosa fare prima e dopo la scossa</small></a><a class="voce" href="#industriale"><svg class="ic" aria-hidden="true"><use href="#t-building-factory-2"/></svg><b>Incidenti industriali</b><span class="fai">Entra e chiudi tutto.</span><small>Depositi di Multedo, rifugio al chiuso ed evacuazione</small></a><a class="voce" href="#blackout"><svg class="ic" aria-hidden="true"><use href="#t-bulb-off"/></svg><b>Blackout</b><span class="fai">Frigo chiuso, torce accese.</span><small>Cosa fare senza corrente, cibo in frigo, generatori</small></a><a class="voce" href="#pandemie"><svg class="ic" aria-hidden="true"><use href="#t-virus"/></svg><b>Pandemie</b><span class="fai">Telefona prima di andare dal medico.</span><small>Scorte, mani, mascherina, quando chiamare il 112</small></a></div></section>
+<section class="page scura" id="manuale"><div class="apertura testa"><img class="sfondo" src="img/sfondi/bosco.webp" alt="" width="1015" height="675" style="object-position:30% 40%" loading="lazy"><div class="velo"></div><div class="wrap"><h1 class="titolo">Manuale</h1><p class="sotto">Le tecniche: prima le persone, poi acqua, calore e direzione.</p></div></div>
   <div class="pronto"><h2><a href="#primosoccorso">Primo soccorso</a></h2><p>Le prime mosse di chiunque, anche senza esperienza. Vai dritto al problema:</p><ul>
     <li><a href="#ps-rcp">Non respira</a></li>
     <li><a href="#ps-pls">Respira ma non risponde</a></li>
@@ -444,17 +504,9 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
     <li><a href="#ps-ana">Allergia grave</a></li>
     <li><a href="#ps-morsi">Vipera e zecche</a></li>
   </ul></div>
-  <div class="lastre">
-    <a class="lastra ampia" href="#fuoco"><span><img src="img/fuoco_str.webp" alt="" loading="lazy" width="1100" height="583"></span><b>Accendere un fuoco</b><small>Posto, materiali, strutture e spegnimento</small></a>
-    <a class="lastra" href="#riparo"><span><img src="img/tettoia.webp" alt="" loading="lazy" width="1100" height="717"></span><b>Riparo</b><small>Dove fermarsi, come restare al caldo, temporali</small></a>
-    <a class="lastra" href="#orientamento"><span><img src="img/bastone.webp" alt="" loading="lazy" width="1100" height="717"></span><b>Orientamento</b><small>Se ti perdi, il nord con il sole e con le stelle</small></a>
-    <a class="lastra" href="#piante"><span><img src="img/piante/corbezzolo.webp" alt="" loading="lazy" width="800" height="600"></span><b>Piante commestibili</b><small>Dieci piante facili da riconoscere e i sosia velenosi</small></a>
-    <a class="lastra" href="#funghi"><span><img src="img/piante/falloide.webp" alt="" loading="lazy" width="800" height="600"></span><b>Funghi</b><small>Funghi mortali, falsi miti, controllo gratuito</small></a>
-  </div>
-  <div style="margin-top:34px"><a class="voce" href="#acqua"><svg class="ic" aria-hidden="true"><use href="#t-droplet"/></svg><b>Acqua potabile</b><span class="fai serif">Limpida non vuol dire sicura.</span><small>Come renderla sicura, le fonti in ordine, le dosi di candeggina</small></a></div>
-</div></section>
-<section class="page" id="pronti"><div class="wrap indice pr">
-  <h1 class="titolo">Pronti</h1><p class="sotto">Quello che si prepara in un giorno tranquillo e gli strumenti da avere in mano quando serve.</p>
+  <div class="fasce"><a class="fascia" href="#fuoco"><img class="sfondo" src="img/sfondi/scintille.webp" alt="" width="1015" height="675" style="object-position:70% 40%" loading="lazy"><span class="velo"></span><span><b>Accendere un fuoco</b><i>Posto, materiali, strutture e spegnimento</i></span></a><a class="fascia" href="#acqua"><img class="sfondo" src="img/sfondi/torrente.webp" alt="" width="1015" height="675" style="object-position:40% 75%" loading="lazy"><span class="velo"></span><span><b>Acqua potabile</b><i>Limpida non vuol dire sicura.</i></span></a><a class="fascia" href="#orientamento"><img class="sfondo" src="img/sfondi/stelle.webp" alt="" width="1015" height="675" style="object-position:55% 60%" loading="lazy"><span class="velo"></span><span><b>Orientamento</b><i>Se ti perdi, il nord con il sole e con le stelle</i></span></a><a class="fascia" href="#riparo"><img class="sfondo" src="img/sfondi/bosco.webp" alt="" width="1015" height="675" style="object-position:60% 40%" loading="lazy"><span class="velo"></span><span><b>Riparo</b><i>Dove fermarsi, come restare al caldo, temporali</i></span></a></div>
+  <div class="wrap indice"><a class="voce" href="#piante"><svg class="ic" aria-hidden="true"><use href="#t-leaf"/></svg><b>Piante commestibili</b><small>Dieci piante facili da riconoscere e i sosia velenosi</small></a><a class="voce" href="#funghi"><svg class="ic" aria-hidden="true"><use href="#t-mushroom"/></svg><b>Funghi</b><small>Funghi mortali, falsi miti, controllo gratuito</small></a></div></section>
+<section class="page scura" id="pronti"><div class="wrap primo"><h1 class="titolo">Pronti</h1><p class="sotto">Quello che si prepara in un giorno tranquillo e gli strumenti da avere in mano quando serve.</p></div><div class="wrap indice pr">
   <div class="dotazione">
   <a class="voce" href="#kit"><svg class="ic" aria-hidden="true"><use href="#t-backpack"/></svg><b>Kit di emergenza</b><small>Lista con scadenze e profili per bambini, anziani, farmaci, animali</small></a>
   <a class="voce" href="#piano"><svg class="ic" aria-hidden="true"><use href="#t-users-group"/></svg><b>Piano di famiglia</b><small>Punti di ritrovo, contatti, chi fa cosa</small></a>
@@ -479,7 +531,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= ALLERTA ================= -->
-<section class="page" id="allerta"><header class="cap" style="--cx:0%;--cy:20%"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Allerta meteo e alluvioni</h2></div></header>
+<section class="page" id="allerta"><header class="cap foto"><img class="sfondo" src="img/sfondi/sestri.webp" alt="" width="507" height="379" style="object-position:50% 80%" loading="lazy"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Allerta meteo e alluvioni</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Acqua in strada adesso</h3><ul><li>Sali ai piani alti, senza ascensore.</li><li>Non scendere in cantina, garage o seminterrato, nemmeno per l'auto.</li><li>Se sei fuori, vai nel punto alto più vicino, lontano da sottopassi, argini e ponti.</li></ul></div>
   <p>A Genova l'allerta serve a <strong>prepararsi prima</strong>: quando la Regione la dichiara, tutti devono seguire le norme di autoprotezione qui sotto.</p>
@@ -582,7 +634,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= FRANE ================= -->
-<section class="page" id="frane"><header class="cap" style="--cx:37%;--cy:73%"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Frane</h2></div></header>
+<section class="page" id="frane"><header class="cap foto"><img class="sfondo" src="img/sfondi/puntamartin.webp" alt="" width="1015" height="760" style="object-position:38% 20%" loading="lazy"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Frane</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Se il terreno si muove</h3><ul><li>Spostati di lato e verso l'alto, mai giù davanti alla frana.</li><li>Se non puoi scappare, rannicchiati e proteggi la testa.</li><li>Al chiuso, riparati sotto un tavolo robusto o vicino a un muro portante.</li></ul></div>
   <figure>
@@ -640,7 +692,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= ACQUA ================= -->
-<section class="page" id="acqua"><header class="cap" style="--cx:33%;--cy:97%"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Acqua potabile</h2></div></header>
+<section class="page" id="acqua"><header class="cap foto"><img class="sfondo" src="img/sfondi/torrente.webp" alt="" width="1015" height="675" style="object-position:45% 75%" loading="lazy"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Acqua potabile</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Prima di bere</h3><ul><li>Fuori dall'acquedotto trattala sempre, anche se è limpida.</li><li>Bollore pieno per 1 minuto, 3 minuti sopra i 2.000 metri circa.</li><li>Se sa di benzina o di chimico, cerca un'altra fonte: bollirla non basta.</li></ul></div>
   <p><strong>A occhio non si può capire se l'acqua è potabile.</strong> L'acqua limpida, fresca e senza odore può contenere batteri, virus e parasiti. Fuori dall'acquedotto, trattala sempre.</p>
@@ -712,7 +764,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= FUOCO ================= -->
-<section class="page" id="fuoco"><header class="cap" style="--cx:70%;--cy:50%"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Accendere un fuoco</h2></div></header>
+<section class="page" id="fuoco"><header class="cap foto"><img class="sfondo" src="img/sfondi/scintille.webp" alt="" width="1015" height="675" style="object-position:70% 45%" loading="lazy"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Accendere un fuoco</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="note"><strong>Legge.</strong> Quando la Regione Liguria dichiara lo stato di grave pericolosità per gli incendi boschivi (di solito in estate) è vietato accendere qualsiasi fuoco vicino ai boschi. Accendilo solo in una vera emergenza, e sempre con le precauzioni qui sotto.</div>
 
@@ -984,7 +1036,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= INCENDI BOSCHIVI ================= -->
-<section class="page" id="incendi"><header class="cap" style="--cx:11%;--cy:79%"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Incendi boschivi</h2></div></header>
+<section class="page" id="incendi"><header class="cap foto"><img class="sfondo" src="img/sfondi/boccadasse.webp" alt="" width="983" height="736" style="object-position:80% 30%" loading="lazy"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Incendi boschivi</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Se vedi fumo o fiamme</h3><ul><li>Chiama subito il 115 o il <a href="tel:112">112</a> e spiega bene dove.</li><li>Spostati di lato rispetto al vento, verso una strada o un corso d'acqua.</li><li>Se il fumo ti raggiunge, stenditi a terra dove non c'è vegetazione.</li></ul></div>
   <p>Le alture di Genova sono piene di bosco e macchia, e d'estate seccano. Se vedi <strong>anche solo fumo</strong> chiama subito il <strong>115</strong> (Vigili del Fuoco) o il <strong>112</strong>: non pensare che qualcuno l'abbia già fatto, e spiega bene dove si trova.</p>
@@ -1039,7 +1091,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= MAREGGIATE E MAREMOTO ================= -->
-<section class="page" id="mareggiate"><header class="cap" style="--cx:48%;--cy:32%"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Mareggiate e maremoto</h2></div></header>
+<section class="page" id="mareggiate"><header class="cap foto"><img class="sfondo" src="img/sfondi/mare.webp" alt="" width="1015" height="675" style="object-position:72% 30%" loading="lazy"><div class="wrap"><a class="back" href="#rischi"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Rischi</a><h2>Mareggiate e maremoto</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Se il mare si ritira o sale in fretta</h3><ul><li>Corri verso un posto alto, lontano dalla riva.</li><li>Non usare l'auto.</li><li>Resta dove sei arrivato: possono arrivare altre onde, più pericolose.</li></ul></div>
   <p>Per vento e mare in Liguria non c'è l'allerta a colori ma un <strong>avviso</strong> di ARPAL. Con l'avviso di mareggiata intensa il Comune di Genova di solito <strong>chiude gli accessi al mare e alle scogliere</strong>, e a volte anche le passeggiate a mare come quelle di Voltri e Nervi.</p>
@@ -1578,7 +1630,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= ORIENTAMENTO ================= -->
-<section class="page" id="orientamento"><header class="cap" style="--cx:7%;--cy:3%"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Orientamento</h2></div></header>
+<section class="page" id="orientamento"><header class="cap foto"><img class="sfondo" src="img/sfondi/stelle.webp" alt="" width="1015" height="675" style="object-position:62% 60%" loading="lazy"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Orientamento</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Se ti sei perso adesso</h3><ul><li>Fermati.</li><li>Chiama il <a href="tel:112">112</a> e detta le <a href="#gps">coordinate</a>.</li><li>Dopo la chiamata non spostarti. Fischia 6 volte in un minuto, poi un minuto di pausa.</li></ul></div>
   <p>Il GPS del telefono funziona anche senza internet: la pagina <a href="#gps">Dove sono</a> ti dà le coordinate da dettare ai soccorsi. Ma la batteria finisce, quindi conviene saper trovare il nord anche senza.</p>
@@ -1671,7 +1723,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 </div></div></section>
 
 <!-- ================= RIPARO ================= -->
-<section class="page" id="riparo"><header class="cap" style="--cx:44%;--cy:56%"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Riparo</h2></div></header>
+<section class="page" id="riparo"><header class="cap foto"><img class="sfondo" src="img/sfondi/bosco.webp" alt="" width="1015" height="675" style="object-position:55% 45%" loading="lazy"><div class="wrap"><a class="back" href="#manuale"><svg class="ic" aria-hidden="true"><use href="#t-arrow-left"/></svg>Manuale</a><h2>Riparo</h2></div></header>
 <div class="corpo"><nav class="salti" aria-label="In questo capitolo"></nav><div class="testo">
   <div class="subito"><h3>Se devi fermarti ora</h3><ul><li>Scegli un punto piano, asciutto e un po' rialzato, mai il letto di un torrente.</li><li>Isolati dal terreno con foglie secche, rami, lo zaino o un telo.</li><li>Metti il lato chiuso contro il vento.</li></ul></div>
   <p>Con freddo, vento e pioggia il corpo si raffredda molto prima di soffrire la sete o la fame: per questo, all'aperto, il riparo viene prima dell'acqua e del cibo. Una regola indicativa: si resiste 3 minuti senza aria, 3 ore senza riparo con il maltempo, 3 giorni senza acqua, 3 settimane senza cibo.</p>
@@ -1915,6 +1967,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
     <li>FEMA / Ready.gov: scorte d'acqua consigliate.</li>
     <li>Piante: Centro Antiveleni di Milano, ATS della Brianza, IZSLER e Ministero della Salute, "Le intossicazioni alimentari" (2016); ATS Val Padana, allerta mandragora (2022) e "Commestibile o velenosa?"; Regione Liguria, L.R. 9/1984 (flora spontanea) e L.R. 17/2014 (funghi); Dermatology Online Journal 29(5), 2023 (fotodermatite da fico).</li>
     <li>Funghi: Ministero della Salute (Ispettorati micologici), Centro Antiveleni di Milano, "I funghi: guida alla prevenzione delle intossicazioni"; Regione Liguria, L.R. 17/2014 (scheda ISPRA 2021).</li>
+    <li>Foto di sfondo, da Wikimedia Commons, rimpicciolite, ritagliate e scurite: <a href="https://commons.wikimedia.org/wiki/File:Panorama_Gazzo2.JPG">Sestri Ponente dal Monte Gazzo</a> di Or kriminal (<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Sestri_da_est.jpg">nuvole su Sestri Ponente</a> di Thorin III (pubblico dominio); <a href="https://commons.wikimedia.org/wiki/File:Spesso_la_mareggiata,_a_volte_la_neve,_oggi_%5E%5Eil_fuoco%5E%5E_-_panoramio.jpg">incendio visto da Boccadasse</a> di patano (<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Genova_mareggiata_2008_-_panoramio.jpg">mareggiata a Genova</a> di patano (<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Punta_Martin_(Genova).jpg">Punta Martin</a> di Superzen (<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rorup,_NSG_Roruper_Holz_--_2021_--_8187-91.jpg">bosco</a> di Dietmar Rabich (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Campfire_and_sparks_in_Anttoora_3.jpg">scintille</a> di kallerna (<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Ruisseau_du_Vialais_-_March_2021_-_B.jpg">torrente</a> di Christian Ferrer (<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>); <a href="https://commons.wikimedia.org/wiki/File:018_Human_looking_at_the_stars_during_Perseids_with_the_Milky_Way_in_the_background_Photo_by_Giles_Laurent.jpg">Via Lattea</a> di Giles Laurent (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>). Le versioni modificate restano con la stessa licenza.</li>
     <li>Icone: Tabler Icons e Healthicons (licenza MIT). Caratteri: Archivo e Source Serif 4 (SIL Open Font License).</li>
     <li>Carta: rilievo NASA SRTM (circa 90 m, anno 2000), da cui sono calcolati curve di livello, impluvi, pendenze e quote. Stazioni: Trainline EU stations (ODbL). Cime: Wikipedia. Aeroporto: OurAirports. Dopo il 2000 costa e porto possono essere cambiati.</li>
   </ul>
@@ -1929,7 +1982,7 @@ mark{background:light-dark(#f3cf9a,#6b4418);color:inherit;padding:0 1px}
 
 <script>
 {
-const VERSION='2.1';
+const VERSION='3.0';
 const $=id=>document.getElementById(id);
 const ic=(n,c='')=>`<svg class="ic ${c}" aria-hidden="true"><use href="#t-${n}"/></svg>`;
 $('ver').textContent=VERSION;
@@ -1942,9 +1995,9 @@ const root=document.documentElement;
 const savedTheme=store.get('gs_theme',null);
 if(savedTheme)root.dataset.theme=savedTheme;
 const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-const setThemeIcon=()=>{$('themeBtn').querySelector('use').setAttribute('href',isDark()?'#t-sun':'#t-moon');document.querySelector('meta[name=theme-color]').content=isDark()?'#0e1512':'#1b3328'};
+const setThemeIcon=()=>{$('themeBtn').querySelector('use').setAttribute('href',isDark()?'#t-sun':'#t-moon');document.querySelector('meta[name=theme-color]').content=isDark()?'#20282c':'#20282c'};
 setThemeIcon();
-$('themeBtn').addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';store.set('gs_theme',root.dataset.theme);setThemeIcon();carte.forEach(c=>c.tema())});
+$('themeBtn').addEventListener('click',()=>{root.dataset.theme=isDark()?'light':'dark';store.set('gs_theme',root.dataset.theme);setThemeIcon();carte.forEach(c=>c.tema());if($(attuale).classList.contains('scura'))toast(isDark()?'Capitoli con tema scuro':'Capitoli con tema chiaro')});
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{setThemeIcon();carte.forEach(c=>c.tema())});
 
 /* ---------- carta: rilievo reale, disegnato su canvas ---------- */
@@ -1960,7 +2013,7 @@ class Carta{
   new ResizeObserver(()=>this.misura()).observe(cv);
   if(viva)this.gesti();
  }
- tema(){const d=isDark();this.c=d?{mare:'#18272b',terra:'#26332b',curva:'#93a58d',dir:'#b9c6af',acqua:'#7fb3bd',costa:'#a9bfb9',testo:'#ece9db',alone:'#1d2823',griglia:'#a9b8a83d',bordo:'#141b18',ombra:.62,am:'#8fbac2'}:{mare:'#cfdad6',terra:'#e9e6d3',curva:'#8b7c55',dir:'#6b5a33',acqua:'#2f7280',costa:'#35564f',testo:'#1b2622',alone:'#efecdc',griglia:'#3a4f4438',bordo:'#efece0',ombra:.42,am:'#2c6470'};this.fatto=null;this.disegna()}
+ tema(){const d=isDark();this.c=d?{mare:'#18272b',terra:'#26332b',curva:'#93a58d',dir:'#b9c6af',acqua:'#7fb3bd',costa:'#a9bfb9',testo:'#ece9db',alone:'#1d2823',griglia:'#bac6ca3d',bordo:'#161c1f',ombra:.62,am:'#8fbac2'}:{mare:'#cfdad6',terra:'#e9e6d3',curva:'#8b7c55',dir:'#6b5a33',acqua:'#2f7280',costa:'#35564f',testo:'#1b2622',alone:'#efecdc',griglia:'#3a4f4438',bordo:'#ffffff',ombra:.42,am:'#2c6470'};this.fatto=null;this.disegna()}
  dati(d){this.W=d.w/d.q;this.H=d.h/d.q;this.misura()}
  u(la,lo){return[(lo-DATI.lo0)/(DATI.lo1-DATI.lo0)*this.W,(DATI.la1-la)/(DATI.la1-DATI.la0)*this.H]}
  geo(px,py){const[ux,uy]=[this.x+px/this.k,this.y+py/this.k];return[DATI.la1-uy/this.H*(DATI.la1-DATI.la0),DATI.lo0+ux/this.W*(DATI.lo1-DATI.lo0)]}
@@ -2093,7 +2146,7 @@ const pronta=fetch('carta/sestri.json').then(r=>{if(!r.ok)throw 0;return r.json(
 
 /* posizione e punti di ritrovo: restano solo sul telefono */
 let pos=store.get('gs_pos',null),punti=store.get('gs_punti',{});
-const cartaHome=new Carta($('cartaHome'),false),carta=new Carta($('cartaGps'),true);
+const carta=new Carta($('cartaGps'),true);
 
 /* ---------- navigazione ---------- */
 const GRUPPI={rischi:['allerta','frane','terremoto','incendi','mareggiate','industriale','blackout','pandemie'],manuale:['primosoccorso','acqua','fuoco','orientamento','riparo','piante','funghi'],pronti:['kit','piano','sos','gps','installa','fonti']};
@@ -2133,7 +2186,7 @@ let vis=null;
 function indice(p){vis=viste.get(p)||null;segui()}
 let attesa=0;
 /* in alto resta il nome dell'app finché si vede il titolo della pagina, poi compare il titolo */
-function testata(){const p=$(attuale),t=p.querySelector('.cap h2,.titolo'),n=innerWidth<1000&&(t?t.getBoundingClientRect().bottom<56:attuale!=='home')?nomi[attuale]:'Sopravvivenza',d=$('dove');if(d.textContent!==n)d.textContent=n}
+function testata(){const p=$(attuale),fo=p.querySelector('.apertura,.cap.foto');document.body.classList.toggle('sufoto',!!fo&&fo.getBoundingClientRect().bottom>70);const t=p.querySelector('.cap h2,.titolo,.apertura h1'),n=innerWidth<1000&&(t?t.getBoundingClientRect().bottom<56:attuale!=='home')?nomi[attuale]:'Sopravvivenza',d=$('dove');if(d.textContent!==n)d.textContent=n}
 function segui(){attesa=0;testata();if(!vis)return;const y=(innerWidth<1000?160:140);let q=null;for(const[h,a]of vis)if(h.getBoundingClientRect().top<=y)q=a;
   if(q&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)q=vis[vis.length-1][1];
   for(const[,a]of vis){const s=a===q;if(s!==a.classList.contains('qui')){a.classList.toggle('qui',s);if(s){const n=a.parentNode;if(n.scrollWidth>n.clientWidth)n.scrollTo({left:a.offsetLeft-24,behavior:calmo.matches?'auto':'smooth'})}}}}
@@ -2317,9 +2370,10 @@ function luce(){
   let a,b;if(alba===null||tram===null){a='Orario del sole non calcolabile';b='A questa latitudine oggi il sole non sorge o non tramonta.'}
   else if(n>=alba&&n<tram){const m=Math.round((tram-n)/6e4),o=m/60|0;a='Luce fino alle '+h(tram);b=`Restano ${o?o+(o===1?' ora':' ore')+(m%60?' e ':''):''}${m%60||!o?m%60+' minuti':''} prima del tramonto.`}
   else{const pr=n<alba?alba:passa(g0+864e5,g0+2*864e5,true);a='È buio';b='Il sole sorge alle '+h(pr)+'.'}
+  $('sitoP').textContent=(pill.classList.contains('ok')?'Pronta senza rete. ':'')+a+'.'+(n<alba||n>=tram?' '+b:'');
   const X=t=>(t-g0)/864e5*240,Y=v=>38-v*.62;let d='';for(let i=0;i<=96;i++){const t=g0+i*9e5;d+=(i?'L':'M')+X(t).toFixed(1)+' '+Y(al(t)).toFixed(1)}
   const sx=X(n),sy=Math.min(58,Y(al(n)));
-  $('luce').innerHTML=`<svg viewBox="0 0 240 60" role="img" aria-label="Altezza del sole durante la giornata"><clipPath id="gio"><rect x="0" y="-20" width="240" height="58"/></clipPath><clipPath id="cre"><rect x="0" y="38" width="240" height="21"/></clipPath><path d="${d}" fill="none" stroke="#ffffff45" stroke-width="1.5" clip-path="url(#cre)"/><path d="${d}" fill="none" stroke="#f3d9a4" stroke-width="2.5" clip-path="url(#gio)"/><path d="M0 38H240" stroke="#ffffff70"/>${[6,12,18].map(q=>`<path d="M${q*10} 38v4" stroke="#ffffff70"/><text x="${q*10}" y="52" fill="#b9c5b6" font-size="9.5" text-anchor="middle">${q}</text>`).join('')}<circle cx="${sx}" cy="${sy}" r="5.5" fill="${al(n)>-.833?'#f3d9a4':'#1b3328'}" stroke="#f3d9a4" stroke-width="2"/></svg><b class="dato">${a}</b><span class="nota">${b}</span>`;
+  $('luce').innerHTML=`<svg viewBox="0 0 240 60" role="img" aria-label="Altezza del sole durante la giornata"><clipPath id="gio"><rect x="0" y="-20" width="240" height="58"/></clipPath><clipPath id="cre"><rect x="0" y="38" width="240" height="21"/></clipPath><path d="${d}" fill="none" stroke="#ffffff45" stroke-width="1.5" clip-path="url(#cre)"/><path d="${d}" fill="none" stroke="#ffd9c2" stroke-width="2.5" clip-path="url(#gio)"/><path d="M0 38H240" stroke="#ffffff70"/>${[6,12,18].map(q=>`<path d="M${q*10} 38v4" stroke="#ffffff70"/><text x="${q*10}" y="52" fill="#bac6ca" font-size="9.5" text-anchor="middle">${q}</text>`).join('')}<circle cx="${sx}" cy="${sy}" r="5.5" fill="${al(n)>-.833?'#ffd9c2':'#20282c'}" stroke="#ffd9c2" stroke-width="2"/></svg><b class="dato">${a}</b><span class="nota">${b}</span>`;
 }
 function situazione(){
   const{tot,done,warn}=contoKit();stampaRegolo($('hKit'),done,tot);
@@ -2329,8 +2383,7 @@ function situazione(){
   const f=planIds.filter(i=>(plan[i]||'').trim()).length;stampaRegolo($('hPiano'),f,planIds.length);
   $('hPianoT').textContent=f===planIds.length?'Piano di famiglia completo':f?`Piano: ${f} voci su ${planIds.length}`:'Piano di famiglia da fare';
   $('hPianoN').textContent=plan.p_ritrovo1?'Ritrovo: '+plan.p_ritrovo1:'Scegliete insieme dove ritrovarvi.';
-  if(pos){$('sitoP').textContent=`Tu: ${pos.la.toFixed(4)} N, ${pos.lo.toFixed(4)} E, ${quando(pos.t)}`}
-  luce();cartaHome.disegna();
+  luce();
 }
 setInterval(()=>{if(attuale==='home'&&!document.hidden)luce()},6e4);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&attuale==='home')situazione()});
@@ -2338,7 +2391,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&attuale==
 /* offline e installazione */
 const pill=$('offPill');
 const off=(i,t,b,n)=>{pill.innerHTML=ic(i)+t;$('hOff').textContent=b;$('hOffN').textContent=n};
-function offlineReady(){pill.classList.add('ok');off('circle-check','Pronta anche offline','Pronta senza rete','Testi, foto e carta sono salvati su questo telefono.')}
+function offlineReady(){pill.classList.add('ok');off('circle-check','Pronta anche offline','Pronta senza rete','Testi, foto e carta sono salvati su questo telefono.');luce()}
 if('serviceWorker' in navigator&&location.protocol==='https:'){
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(offlineReady).catch(()=>off('wifi-off','Uso offline non disponibile','Uso offline non disponibile','Riapri l\'app quando hai rete.'));
 }else off('wifi-off','Offline attivo solo dal sito','Offline solo dal sito','Aprila dal suo indirizzo web per salvarla sul telefono.');

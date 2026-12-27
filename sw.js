@@ -1,7 +1,8 @@
 // Cambia VERSIONE a ogni aggiornamento dell'app
-const VERSIONE='v2.1';
+const VERSIONE='v3.0';
 const FILE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',
  'fonts/archivo-latin-wdth-normal.woff2','fonts/source-serif-4-latin-400-italic.woff2','carta/sestri.json','carta/ombra.webp','carta/curve.svg',
+ 'img/sfondi/boccadasse.webp','img/sfondi/bosco.webp','img/sfondi/gazzo.webp','img/sfondi/mare.webp','img/sfondi/puntamartin.webp','img/sfondi/scintille.webp','img/sfondi/sestri.webp','img/sfondi/stelle.webp','img/sfondi/torrente.webp',
  'img/piante/cicoria.webp','img/piante/cicuta.webp','img/piante/corbezzolo.webp','img/piante/falloide.webp','img/piante/fico.webp','img/piante/fragola.webp','img/piante/malva.webp','img/piante/mandragora.webp','img/piante/mughetto.webp','img/piante/muscaria.webp','img/piante/olivo.webp','img/piante/ortica.webp','img/piante/ortica2.webp','img/piante/piantaggine.webp','img/piante/piantaggine2.webp','img/piante/rosmarino.webp','img/piante/rovo.webp','img/piante/tarassaco.webp','img/piante/tasso.webp','img/allerta.webp',
  'img/bastone.webp',
  'img/dove.webp',
